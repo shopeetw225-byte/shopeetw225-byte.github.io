@@ -1,0 +1,37 @@
+Équipement du jeu complet : 6 emplacements, polir, remodeler, élever
+
+C'est important, alors je le dis trois fois : la progression de la démo ne sera pas reprise dans le jeu complet ! La progression de la démo ne sera pas reprise dans le jeu complet ! La progression de la démo ne sera pas reprise dans le jeu complet !
+
+Bonjour à tous, ici Juanmao.
+
+Le jeu complet sort le 3 décembre ! Plus que 5 jours ! Le Marché de la communauté Steam ouvrira avec le jeu complet~ Si vous avez des idées sur le Marché, laissez-les en commentaire.
+
+Aujourd'hui, l'équipement. Il a été refait presque entièrement pour le jeu complet : si vous avez joué à la démo, vous ne le reconnaîtrez pas.
+
+Ce qui change dans l'équipement
+
+Chaque héros n'avait que trois cases d'ancien équipement - Six emplacements : Arme, Bottes, Plastron, Heaume, Amulette, Anneau
+Chaque pièce a une gamme, un stat principal et quelques stats secondaires.
+〔配图请见 Steam 原文〕
+
+On renforçait l'équipement avec le Renfort des cases, Relancer et les runes - Place à polir, remodeler et élever
+Le polissage révèle des stats secondaires à certains paliers, et une pièce entièrement polie peut être remodelée. Élever augmente la gamme, sans changer l'ensemble, le type ni les stats.
+〔配图请见 Steam 原文〕
+
+Le recyclage était caché dans « Plus » - Deux zones, « Stock » et « À trier » : « À trier » se recycle d'un seul clic, et vous pouvez aussi cocher par gamme
+〔配图请见 Steam 原文〕
+
+La Forge, c'était l'ancien atelier - À gauche, une rangée de panneaux en bois ; choisissez une pièce, et quatre onglets apparaissent en dessous : Détails, Polissage, Remodeler, Élever
+Pour Façonner, on voit d'abord l'aperçu des ensembles ; l'emplacement et le stat principal se choisissent d'un clic, et la silhouette sur l'enclume, à droite, suit vos choix.
+〔配图请见 Steam 原文〕
+
+Sur la page du héros, l'onglet Équip. se résumait à trois cartes - Les six cases forment un cercle, avec l'ensemble écrit au centre ; le tiroir « Changer » indique si la force monte ou baisse
+« Tout retirer » demande d'abord confirmation et indique de combien à combien la force va tomber.
+〔配图请见 Steam 原文〕
+
+Le jeu a encore pas mal de points faibles, j'en suis conscient. Si quelque chose vous gêne ou vous échappe en jouant, n'hésitez pas à râler et à me secouer en commentaire : je lis tout.
+Vous pouvez aussi nous rejoindre sur Discord（https://discord.gg/uEwdWz2h62）.
+
+Si le jeu vous plaît, n'hésitez pas à l'ajouter à votre liste de souhaits. Merci à tous : pour un jeu, c'est vraiment important.
+
+Jouer à la démo gratuite（https://store.steampowered.com/app/5257220/） | Ajouter le jeu complet à votre liste de souhaits（https://store.steampowered.com/app/4855890/）

@@ -1,0 +1,37 @@
+Equipo del juego completo: seis posiciones, Pulido, Remodelar y Elevar
+
+Es importante, así que lo digo tres veces: ¡El progreso de la demo no pasará al juego completo! ¡El progreso de la demo no pasará al juego completo! ¡El progreso de la demo no pasará al juego completo!
+
+¡Hola a todos! Soy Juanmao.
+
+¡El juego completo sale el 3 de diciembre! ¡Quedan 5 días! Con el juego completo se abrirá el Mercado de la Comunidad de Steam~ Si tienes alguna idea sobre el Mercado, déjala en los comentarios.
+
+Hoy toca el equipo. En el juego completo esta parte está rehecha casi por completo; si jugaste la demo, al entrar vas a ver que no se parece en nada.
+
+Qué cambió en el equipo
+
+Cada héroe solo tenía tres huecos de equipo antiguo - Seis posiciones: Arma, Botas, Peto, Yelmo, Amuleto y Anillo
+Cada pieza tiene Grado, un Atributo principal y varios Subatributos.
+〔配图请见 Steam 原文〕
+
+El equipo se mejoraba con Refuerzo de ranuras, Reforjar y Runas - Ahora es Pulido, Remodelar y Elevar
+Al pulir hasta ciertos niveles se revelan los Subatributos, y al pulir al máximo puedes Remodelar; Elevar sube el Grado, y el conjunto, el tipo y los atributos no cambian.
+〔配图请见 Steam 原文〕
+
+Reciclar estaba escondido en «Más» - El inventario se divide en «Almacén» y «Revisar»; lo de «Revisar» se recicla con un solo botón o marcándolo por Grado
+〔配图请见 Steam 原文〕
+
+La Herrería era la antigua forja - A la izquierda, una fila de letreros de madera; al elegir una pieza, abajo aparecen cuatro pestañas: Detalles, Pulido, Remodelar y Elevar
+En «Forjar» primero ves un resumen de conjuntos; la parte y el Atributo principal se eligen con un clic, y la silueta sobre el yunque de la derecha cambia según lo que elijas.
+〔配图请见 Steam 原文〕
+
+La pestaña de equipo de la página del héroe eran tres tarjetas - Las seis casillas forman un círculo con el conjunto escrito en el centro; el panel «Cambiar» marca si la Fuerza sube o baja
+«Quitar todo» pregunta antes y te dice de cuánto a cuánto bajará la Fuerza.
+〔配图请见 Steam 原文〕
+
+El juego todavía tiene bastantes cosas que no están del todo bien, y lo sé. Si algo se siente raro o no se entiende, critícame y exígeme en los comentarios sin cortarte; lo leo todo.
+También puedes unirte a nuestro Discord（https://discord.gg/uEwdWz2h62）.
+
+Si te parece que vale la pena, también te pido que lo añadas a tu lista de deseados. Gracias a todos: para un juego, esto de verdad es muy importante.
+
+Juega la demo gratis（https://store.steampowered.com/app/5257220/） | Añade el juego completo a tu lista de deseados（https://store.steampowered.com/app/4855890/）

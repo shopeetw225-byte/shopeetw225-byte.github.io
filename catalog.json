@@ -21116,6 +21116,494 @@
         }
       ],
       "sourceRevision104": "output/steam-store-auto-sync/daily-20261128/japanese-user-package/recolor-published.json"
+    },
+    {
+      "id": "steam-704412002724873320",
+      "title": "正式版装备更新：六个号位，打磨、重塑、升品",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "announcementNumber": 26,
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28 12:00:18",
+      "dateBasis": "Steam公开 posttime（北京时间）",
+      "status": "已发布 · 十语原文",
+      "summary": "Demo 的进度不会继承到正式版！正式版 12 月 3 日上线，会开启 Steam 社区市场。这篇说正式版的装备更新了什么：六个号位、打磨重塑升品、仓库分区、铁匠铺和英雄页新版面。",
+      "highlights": [
+        "介绍正式版六个装备号位、打磨、重塑与升品。",
+        "正式版12月3日上线；Demo进度不继承，每语配五张实机图。"
+      ],
+      "cover": "https://clan.akamai.steamstatic.com/images/46216320/90699ea851a3a74370c9b4a91d0e074718585c8e.png",
+      "body": "重要的事情说三遍：Demo 的进度不会继承到正式版！Demo 的进度不会继承到正式版！Demo 的进度不会继承到正式版！\n\n各位股东大人，我是倦猫。\n\n游戏正式版将在 12 月 3 日上线，还有 5 天！正式版会开启 Steam 社区市场～对市场有什么想法，欢迎在评论区留言。\n\n今天说装备。这块正式版几乎是整套重做的，玩过 Demo 的朋友进去会发现完全不一样。\n\n装备改了哪些\n\n每人只有三格旧装备 - 六个号位：武器、靴子、胸甲、头盔、护符、戒指\n每件有品级、一条主词条和几条副词条。\n〔配图请见 Steam 原文〕\n\n养装备靠强化栏、重铸和符文 - 改成打磨、重塑、升品\n打磨到一定档位会揭晓副词条，打满能重塑；升品提高品级，套装、种类和词条都不变。\n〔配图请见 Steam 原文〕\n\n分解藏在「更多操作」里 - 仓库分成保留区和待审区，待审区一键分解，还能按品级勾选\n〔配图请见 Steam 原文〕\n\n铁匠铺是旧的锻造房 - 左边一排木牌，选中装备下面就是详情、打磨、重塑、升品四个签\n定向打造先看套装总览，部位和主词条直接点，右边锻台上的剪影会跟着变。\n〔配图请见 Steam 原文〕\n\n英雄页装备分页是三张卡 - 六格排成一圈，中间写套装；换装抽屉标出战力升降\n「全部卸下」会先问一句，写明战力从多少掉到多少。\n〔配图请见 Steam 原文〕\n\n游戏还有不少做得不够好的地方，这个我心里有数。玩着哪里别扭、哪里看不懂，尽管在评论区吐槽、鞭策我，我都会看。\n欢迎加入游戏交流群：1079312948。\n\n如果觉得还不错，也拜托帮忙加个愿望单。谢谢大家，这对一个游戏真的很重要。\n\n免费试玩 Demo（https://store.steampowered.com/app/5257220/）｜给正式版加愿望单（https://store.steampowered.com/app/4855890/）",
+      "translations": {
+        "schinese": {
+          "title": "正式版装备更新：六个号位，打磨、重塑、升品",
+          "summary": "Demo 的进度不会继承到正式版！正式版 12 月 3 日上线，会开启 Steam 社区市场。这篇说正式版的装备更新了什么：六个号位、打磨重塑升品、仓库分区、铁匠铺和英雄页新版面。",
+          "body": "重要的事情说三遍：Demo 的进度不会继承到正式版！Demo 的进度不会继承到正式版！Demo 的进度不会继承到正式版！\n\n各位股东大人，我是倦猫。\n\n游戏正式版将在 12 月 3 日上线，还有 5 天！正式版会开启 Steam 社区市场～对市场有什么想法，欢迎在评论区留言。\n\n今天说装备。这块正式版几乎是整套重做的，玩过 Demo 的朋友进去会发现完全不一样。\n\n装备改了哪些\n\n每人只有三格旧装备 - 六个号位：武器、靴子、胸甲、头盔、护符、戒指\n每件有品级、一条主词条和几条副词条。\n〔配图请见 Steam 原文〕\n\n养装备靠强化栏、重铸和符文 - 改成打磨、重塑、升品\n打磨到一定档位会揭晓副词条，打满能重塑；升品提高品级，套装、种类和词条都不变。\n〔配图请见 Steam 原文〕\n\n分解藏在「更多操作」里 - 仓库分成保留区和待审区，待审区一键分解，还能按品级勾选\n〔配图请见 Steam 原文〕\n\n铁匠铺是旧的锻造房 - 左边一排木牌，选中装备下面就是详情、打磨、重塑、升品四个签\n定向打造先看套装总览，部位和主词条直接点，右边锻台上的剪影会跟着变。\n〔配图请见 Steam 原文〕\n\n英雄页装备分页是三张卡 - 六格排成一圈，中间写套装；换装抽屉标出战力升降\n「全部卸下」会先问一句，写明战力从多少掉到多少。\n〔配图请见 Steam 原文〕\n\n游戏还有不少做得不够好的地方，这个我心里有数。玩着哪里别扭、哪里看不懂，尽管在评论区吐槽、鞭策我，我都会看。\n欢迎加入游戏交流群：1079312948。\n\n如果觉得还不错，也拜托帮忙加个愿望单。谢谢大家，这对一个游戏真的很重要。\n\n免费试玩 Demo（https://store.steampowered.com/app/5257220/）｜给正式版加愿望单（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=schinese"
+        },
+        "tchinese": {
+          "title": "正式版裝備更新：六個號位，打磨、重塑、升品",
+          "summary": "Demo 的進度不會繼承到正式版！正式版 12 月 3 日上線，會開啟 Steam 社群市場。這篇說正式版的裝備更新了什麼：六個號位、打磨重塑升品、倉庫分區、鐵匠鋪和英雄頁新版面。",
+          "body": "重要的事情說三遍：Demo 的進度不會繼承到正式版！Demo 的進度不會繼承到正式版！Demo 的進度不會繼承到正式版！\n\n各位股東大人，我是倦貓。\n\n遊戲正式版將在 12 月 3 日上線，還有 5 天！正式版會開啟 Steam 社群市場～對市場有什麼想法，歡迎在留言區留言。\n\n今天說裝備。這塊正式版幾乎是整套重做的，玩過 Demo 的朋友進去會發現完全不一樣。\n\n裝備改了哪些\n\n每人只有三格舊裝備 - 六個號位：武器、靴子、胸甲、頭盔、護符、戒指\n每件有品級、一條主詞條和幾條副詞條。\n〔配图请见 Steam 原文〕\n\n養裝備靠強化欄、重鑄和符文 - 改成打磨、重塑、升品\n打磨到一定檔位會揭曉副詞條，打滿能重塑；升品提高品級，套裝、種類和詞條都不變。\n〔配图请见 Steam 原文〕\n\n分解藏在「更多操作」裡 - 倉庫分成保留區和待審區，待審區一鍵分解，還能按品級勾選\n〔配图请见 Steam 原文〕\n\n鐵匠鋪是舊的鍛造房 - 左邊一排木牌，選中裝備下面就是詳情、打磨、重塑、升品四個籤\n定向打造先看套裝總覽，部位和主詞條直接點，右邊鍛台上的剪影會跟著變。\n〔配图请见 Steam 原文〕\n\n英雄頁裝備分頁是三張卡 - 六格排成一圈，中間寫套裝；換裝抽屜標出戰力升降\n「全部卸下」會先問一句，寫明戰力從多少掉到多少。\n〔配图请见 Steam 原文〕\n\n遊戲還有不少做得不夠好的地方，這個我心裡有數。玩著哪裡彆扭、哪裡看不懂，儘管在留言區吐槽、鞭策我，我都會看。\n歡迎加入遊戲交流群：1079312948。\n\n如果覺得還不錯，也拜託幫忙加個願望清單。謝謝大家，這對一個遊戲真的很重要。\n\n免費試玩 Demo（https://store.steampowered.com/app/5257220/）｜將正式版加入願望清單（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=tchinese"
+        },
+        "english": {
+          "title": "Full game gear update: six slots, plus Polish, Reshape and Grade Up",
+          "summary": "Demo progress won't carry over! Full game Dec 3 opens the Steam Community Market. Gear is new: six slots, Polish/Reshape/Grade Up, split storage, new Blacksmith and hero page.",
+          "body": "Important enough to say three times: Demo progress will NOT carry over to the full game! Demo progress will NOT carry over to the full game! Demo progress will NOT carry over to the full game!\n\nHi everyone, Juanmao here.\n\nThe full game launches on December 3! Just 5 days to go! The Steam Community Market will open with the full game~ If you have any thoughts about the Market, feel free to leave them in the comments.\n\nToday it's gear. The full game rebuilt this part almost from scratch, so if you've played the Demo, it'll feel completely different.\n\nWhat changed in gear\n\nEach hero had only three old-style gear slots - Six slots: Weapon, Boots, Chestplate, Helm, Amulet and Ring\nEvery piece has a Grade, one Main Stat and a few Substats.\n〔配图请见 Steam 原文〕\n\nGear progression came from Slot Enhancement, Reroll and Runes - Now it's Polish, Reshape and Grade Up\nPolishing to certain steps reveals Substats, and once it's fully polished you can Reshape. Grade Up raises the Grade, while the set, type and stats stay the same.\n〔配图请见 Steam 原文〕\n\nSalvaging was tucked away under “More” - Gear storage is split into Storage and To Review. To Review salvages in one click, or you can tick pieces by Grade\n〔配图请见 Steam 原文〕\n\nThe Blacksmith was the old forge room - A row of wooden signs runs down the left. Select a piece and four tabs sit below it: Details, Polish, Reshape and Grade Up\nCraft opens with a set overview. Click the slot and Main Stat directly, and the silhouette on the anvil to the right changes with your picks.\n〔配图请见 Steam 原文〕\n\nThe hero page's Gear tab was three cards - Six slots form a ring with the set in the middle, and the Change Gear drawer marks Power going up or down\n“Unequip All” asks first, and shows your Power dropping from what to what.\n〔配图请见 Steam 原文〕\n\nThere's still plenty in the game that isn't good enough yet, and I know it. If anything feels awkward or confusing while you play, go ahead and roast me in the comments and keep me on my toes. I read them all.\nYou're also welcome to join us on Discord（https://discord.gg/uEwdWz2h62）.\n\nIf you think it's not bad, I'd really appreciate it if you added the game to your wishlist. Thank you all. It genuinely matters for a game.\n\nPlay the free Demo（https://store.steampowered.com/app/5257220/） | Wishlist the full game（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=english"
+        },
+        "japanese": {
+          "title": "製品版の装備アップデート：6つの部位、研磨・再鍛・昇品",
+          "summary": "Demoの進行状況は製品版に引き継がれません！製品版は12月3日リリース、Steam コミュニティマーケットが開放されます。今回は装備の更新：6つの部位、研磨・再鍛・昇品、倉庫の2区分、鍛冶屋と英雄ページの新レイアウト。",
+          "body": "大事なことなので3回言います：Demoの進行状況は製品版に引き継がれません！Demoの進行状況は製品版に引き継がれません！Demoの進行状況は製品版に引き継がれません！\n\nみなさん、こんにちは。倦猫（Juanmao）です。\n\n製品版は12月3日にリリース。あと5日です！製品版では Steam コミュニティマーケットが開放されます～マーケットについて思うことがあれば、ぜひコメントで教えてください。\n\n今日は装備の話です。製品版ではここをほぼ丸ごと作り直したので、Demoを遊んだ方は入ってみるとまったく別物に感じるはずです。\n\n装備で変わったところ\n\n1人につき旧式の装備枠が3つだけ - 6部位：武器、ブーツ、胸当て、兜、護符、指輪\n装備1つごとに品級、メイン効果1つ、サブ効果がいくつか付きます。\n〔配图请见 Steam 原文〕\n\n装備の育成は強化枠、再鋳造、ルーン - 研磨・再鍛・昇品に一新\n一定の段階まで研磨するとサブ効果が明かされ、研磨しきると再鍛できます。昇品で品級が上がり、セット・種類・効果はそのままです。\n〔配图请见 Steam 原文〕\n\n分解は「その他」の中に隠れていた - 倉庫は保管庫と要確認に分かれ、要確認は一括分解、品級ごとのチェックも可能\n〔配图请见 Steam 原文〕\n\n鍛冶屋は昔の鍛造部屋 - 左に木の札が並び、装備を選ぶと下に詳細・研磨・再鍛・昇品の4つのタブ\n指定鍛造はまずセットの一覧から。部位とメイン効果を直接選ぶと、右の鍛造台のシルエットも合わせて変わります。\n〔配图请见 Steam 原文〕\n\n英雄ページの装備タブはカード3枚 - 6枠が輪になって中央にセットを表示、付け替えドロワーには戦力の上下を表示\n「全部外す」は先に確認が入り、戦力がいくつからいくつに下がるかが書かれます。\n〔配图请见 Steam 原文〕\n\nまだまだ行き届いていないところが多いのは、自分でも分かっています。遊んでいて引っかかるところや分かりにくいところがあれば、遠慮なくコメントでツッコんで、尻を叩いてください。全部読みます。\nDiscord（https://discord.gg/uEwdWz2h62）にもぜひ遊びに来てください。\n\nもし悪くないなと思ってもらえたら、ウィッシュリストに追加していただけるとうれしいです。みなさん、ありがとうございます。ゲームにとって、本当に大事なことなんです。\n\n無料体験版をプレイ（https://store.steampowered.com/app/5257220/） | 製品版をウィッシュリストに追加（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=japanese"
+        },
+        "korean": {
+          "title": "정식판 장비 업데이트: 6개 부위, 연마·재구성·품급 상승",
+          "summary": "데모 진행 상황은 정식판으로 이어지지 않아요! 정식판은 12월 3일 출시, Steam 커뮤니티 장터가 열려요. 이번엔 장비 업데이트: 6개 부위, 연마·재구성·품급 상승, 창고 분리, 새 대장간과 영웅 화면.",
+          "body": "중요해서 세 번 말할게요: 데모 진행 상황은 정식판으로 이어지지 않아요! 데모 진행 상황은 정식판으로 이어지지 않아요! 데모 진행 상황은 정식판으로 이어지지 않아요!\n\n안녕하세요, Juanmao입니다.\n\n정식판이 12월 3일에 출시돼요. 5일 남았어요! 정식판에서는 Steam 커뮤니티 장터가 열려요~ 장터에 대해 하고 싶은 말이 있으면 댓글로 남겨 주세요.\n\n오늘은 장비 이야기예요. 정식판에서 거의 통째로 새로 만든 부분이라, 데모를 해 본 분들도 들어가 보면 완전히 다르다고 느끼실 거예요.\n\n장비, 이렇게 바뀌었어요\n\n한 명당 옛 장비 칸이 세 개뿐이었어요 - 여섯 부위: 무기, 신발, 흉갑, 투구, 부적, 반지\n장비마다 품급, 주옵션 하나, 부옵션 몇 개가 붙어요.\n〔配图请见 Steam 原文〕\n\n장비는 강화 칸, 재련, 룬으로 키웠어요 - 연마, 재구성, 품급 상승으로 바뀌었어요\n일정 단계까지 연마하면 부옵션이 공개되고, 끝까지 연마하면 재구성할 수 있어요. 품급 상승은 품급을 올려 주고, 세트·종류·옵션은 그대로예요.\n〔配图请见 Steam 原文〕\n\n분해는 '더 보기' 안에 숨어 있었어요 - 창고가 '보관함'과 '검토 대기'로 나뉘고, '검토 대기'는 한 번에 일괄 분해할 수 있어요. 품급별로 골라 체크할 수도 있어요\n〔配图请见 Steam 原文〕\n\n대장간은 옛 단조실이었어요 - 왼쪽에 나무 팻말이 한 줄로 서 있고, 장비를 고르면 아래에 상세, 연마, 재구성, 품급 상승 탭 네 개가 나와요\n지정 제작은 먼저 세트 목록을 보고, 부위와 주옵션을 바로 눌러 고르면 돼요. 오른쪽 모루 위의 실루엣이 고른 대로 바뀌어요.\n〔配图请见 Steam 原文〕\n\n영웅 화면의 장비 탭은 카드 세 장이었어요 - 여섯 칸이 원을 그리며 놓이고 가운데에 세트가 적혀 있어요. '교체' 서랍에서는 전투력이 오르는지 내리는지 표시돼요\n'전부 해제'는 먼저 한 번 물어보고, 전투력이 얼마에서 얼마로 떨어지는지 알려 줘요.\n〔配图请见 Steam 原文〕\n\n게임에 아직 부족한 부분이 많다는 건 저도 잘 알고 있어요. 하다가 불편하거나 이해가 안 되는 곳이 있으면 댓글로 마음껏 지적하고 채찍질해 주세요. 전부 읽을게요.\nDiscord（https://discord.gg/uEwdWz2h62）에도 놀러 오세요.\n\n괜찮다고 느끼셨다면 찜 목록에도 추가해 주세요. 모두 감사합니다. 게임 하나에는 정말 중요한 일이에요.\n\n무료 데모 플레이（https://store.steampowered.com/app/5257220/） | 정식판 찜 목록에 추가（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=koreana"
+        },
+        "german": {
+          "title": "Vollversion-Ausrüstung: sechs Plätze, Schliff, Umformen, Aufwerten",
+          "summary": "Demo-Stand wird nicht übernommen! Ab 3.12. Vollversion mit Steam-Community-Markt. Ausrüstung: 6 Plätze, Schliff/Umformen/Aufwerten, geteiltes Lager, neue Schmiede/Heldenseite.",
+          "body": "So wichtig, dass ich es dreimal sage: Der Demo-Fortschritt wird nicht in die Vollversion übernommen! Der Demo-Fortschritt wird nicht in die Vollversion übernommen! Der Demo-Fortschritt wird nicht in die Vollversion übernommen!\n\nHallo zusammen, hier ist Juanmao.\n\nDie Vollversion erscheint am 3. Dezember! Noch 5 Tage! Mit der Vollversion öffnet der Steam-Community-Markt~ Wenn ihr Gedanken zum Markt habt, schreibt sie gern in die Kommentare.\n\nHeute geht es um Ausrüstung. Die ist in der Vollversion fast komplett neu gebaut, wer die Demo gespielt hat, wird sie kaum wiedererkennen.\n\nWas sich bei der Ausrüstung geändert hat\n\nJeder hatte nur drei alte Ausrüstungsplätze - Sechs Plätze: Waffe, Stiefel, Brustpanzer, Helm, Amulett, Ring\nJedes Teil hat eine Güte, einen Hauptwert und ein paar Nebenwerte.\n〔配图请见 Steam 原文〕\n\nAusrüstung wurde über Platzverstärkung, Neuwurf und Runen gestärkt - Jetzt gibt es Schliff, Umformen und Aufwerten\nAb bestimmten Stufen werden Nebenwerte enthüllt, bei vollem Schliff könnt ihr umformen. Aufwerten erhöht die Güte; Set, Art und Werte bleiben gleich.\n〔配图请见 Steam 原文〕\n\nDas Zerlegen steckte unter „Mehr“ - Zwei Bereiche, „Lager“ und „Prüfen“: „Prüfen“ zerlegt ihr mit einem Klick, ihr könnt aber auch nach Güte abhaken\n〔配图请见 Steam 原文〕\n\nDie Schmiede war die alte Schmiedestube - Links eine Reihe Holzschilder; wählt ihr ein Teil aus, gibt es darunter vier Reiter: Details, Schliff, Umformen, Aufwerten\nBeim Fertigen seht ihr zuerst die Set-Übersicht, Platz und Hauptwert klickt ihr direkt an. Die Silhouette auf dem Amboss rechts ändert sich mit eurer Auswahl.\n〔配图请见 Steam 原文〕\n\nDer Reiter „Ausrüstung“ auf der Heldenseite bestand aus drei Karten - Die sechs Plätze liegen im Kreis, in der Mitte steht das Set; die Schublade hinter „Wechseln“ zeigt, ob die Kampfkraft steigt oder sinkt\n„Alles ablegen“ fragt erst nach und zeigt, von wie viel auf wie viel die Kampfkraft fällt.\n〔配图请见 Steam 原文〕\n\nDas Spiel hat noch einige Schwachstellen, das weiß ich selbst. Wenn sich beim Spielen etwas komisch anfühlt oder ihr etwas nicht versteht, meckert ruhig in den Kommentaren und tretet mir in den Hintern. Ich lese alles.\nKommt auch gern auf unseren Discord（https://discord.gg/uEwdWz2h62）.\n\nWenn euch das Spiel gefällt, setzt es doch bitte auch auf eure Wunschliste. Danke euch allen – für ein Spiel ist das wirklich wichtig.\n\nKostenlose Demo spielen（https://store.steampowered.com/app/5257220/） | Vollversion auf die Wunschliste setzen（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=german"
+        },
+        "french": {
+          "title": "Équipement du jeu complet : 6 emplacements, polir, remodeler, élever",
+          "summary": "Progression démo non reprise ! Jeu complet le 3/12 avec le Marché de la communauté Steam. Équip. : 6 emplacements, polir/remodeler/élever, stock en 2, Forge/page héros revues.",
+          "body": "C'est important, alors je le dis trois fois : la progression de la démo ne sera pas reprise dans le jeu complet ! La progression de la démo ne sera pas reprise dans le jeu complet ! La progression de la démo ne sera pas reprise dans le jeu complet !\n\nBonjour à tous, ici Juanmao.\n\nLe jeu complet sort le 3 décembre ! Plus que 5 jours ! Le Marché de la communauté Steam ouvrira avec le jeu complet~ Si vous avez des idées sur le Marché, laissez-les en commentaire.\n\nAujourd'hui, l'équipement. Il a été refait presque entièrement pour le jeu complet : si vous avez joué à la démo, vous ne le reconnaîtrez pas.\n\nCe qui change dans l'équipement\n\nChaque héros n'avait que trois cases d'ancien équipement - Six emplacements : Arme, Bottes, Plastron, Heaume, Amulette, Anneau\nChaque pièce a une gamme, un stat principal et quelques stats secondaires.\n〔配图请见 Steam 原文〕\n\nOn renforçait l'équipement avec le Renfort des cases, Relancer et les runes - Place à polir, remodeler et élever\nLe polissage révèle des stats secondaires à certains paliers, et une pièce entièrement polie peut être remodelée. Élever augmente la gamme, sans changer l'ensemble, le type ni les stats.\n〔配图请见 Steam 原文〕\n\nLe recyclage était caché dans « Plus » - Deux zones, « Stock » et « À trier » : « À trier » se recycle d'un seul clic, et vous pouvez aussi cocher par gamme\n〔配图请见 Steam 原文〕\n\nLa Forge, c'était l'ancien atelier - À gauche, une rangée de panneaux en bois ; choisissez une pièce, et quatre onglets apparaissent en dessous : Détails, Polissage, Remodeler, Élever\nPour Façonner, on voit d'abord l'aperçu des ensembles ; l'emplacement et le stat principal se choisissent d'un clic, et la silhouette sur l'enclume, à droite, suit vos choix.\n〔配图请见 Steam 原文〕\n\nSur la page du héros, l'onglet Équip. se résumait à trois cartes - Les six cases forment un cercle, avec l'ensemble écrit au centre ; le tiroir « Changer » indique si la force monte ou baisse\n« Tout retirer » demande d'abord confirmation et indique de combien à combien la force va tomber.\n〔配图请见 Steam 原文〕\n\nLe jeu a encore pas mal de points faibles, j'en suis conscient. Si quelque chose vous gêne ou vous échappe en jouant, n'hésitez pas à râler et à me secouer en commentaire : je lis tout.\nVous pouvez aussi nous rejoindre sur Discord（https://discord.gg/uEwdWz2h62）.\n\nSi le jeu vous plaît, n'hésitez pas à l'ajouter à votre liste de souhaits. Merci à tous : pour un jeu, c'est vraiment important.\n\nJouer à la démo gratuite（https://store.steampowered.com/app/5257220/） | Ajouter le jeu complet à votre liste de souhaits（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=french"
+        },
+        "spanish": {
+          "title": "Equipo del juego completo: seis posiciones, Pulido, Remodelar y Elevar",
+          "summary": "¡El progreso de la demo no se conserva! 3 dic., con el Mercado de la Comunidad de Steam. Hoy, el equipo: seis posiciones, Pulido/Remodelar/Elevar, almacén, Herrería y héroe.",
+          "body": "Es importante, así que lo digo tres veces: ¡El progreso de la demo no pasará al juego completo! ¡El progreso de la demo no pasará al juego completo! ¡El progreso de la demo no pasará al juego completo!\n\n¡Hola a todos! Soy Juanmao.\n\n¡El juego completo sale el 3 de diciembre! ¡Quedan 5 días! Con el juego completo se abrirá el Mercado de la Comunidad de Steam~ Si tienes alguna idea sobre el Mercado, déjala en los comentarios.\n\nHoy toca el equipo. En el juego completo esta parte está rehecha casi por completo; si jugaste la demo, al entrar vas a ver que no se parece en nada.\n\nQué cambió en el equipo\n\nCada héroe solo tenía tres huecos de equipo antiguo - Seis posiciones: Arma, Botas, Peto, Yelmo, Amuleto y Anillo\nCada pieza tiene Grado, un Atributo principal y varios Subatributos.\n〔配图请见 Steam 原文〕\n\nEl equipo se mejoraba con Refuerzo de ranuras, Reforjar y Runas - Ahora es Pulido, Remodelar y Elevar\nAl pulir hasta ciertos niveles se revelan los Subatributos, y al pulir al máximo puedes Remodelar; Elevar sube el Grado, y el conjunto, el tipo y los atributos no cambian.\n〔配图请见 Steam 原文〕\n\nReciclar estaba escondido en «Más» - El inventario se divide en «Almacén» y «Revisar»; lo de «Revisar» se recicla con un solo botón o marcándolo por Grado\n〔配图请见 Steam 原文〕\n\nLa Herrería era la antigua forja - A la izquierda, una fila de letreros de madera; al elegir una pieza, abajo aparecen cuatro pestañas: Detalles, Pulido, Remodelar y Elevar\nEn «Forjar» primero ves un resumen de conjuntos; la parte y el Atributo principal se eligen con un clic, y la silueta sobre el yunque de la derecha cambia según lo que elijas.\n〔配图请见 Steam 原文〕\n\nLa pestaña de equipo de la página del héroe eran tres tarjetas - Las seis casillas forman un círculo con el conjunto escrito en el centro; el panel «Cambiar» marca si la Fuerza sube o baja\n«Quitar todo» pregunta antes y te dice de cuánto a cuánto bajará la Fuerza.\n〔配图请见 Steam 原文〕\n\nEl juego todavía tiene bastantes cosas que no están del todo bien, y lo sé. Si algo se siente raro o no se entiende, critícame y exígeme en los comentarios sin cortarte; lo leo todo.\nTambién puedes unirte a nuestro Discord（https://discord.gg/uEwdWz2h62）.\n\nSi te parece que vale la pena, también te pido que lo añadas a tu lista de deseados. Gracias a todos: para un juego, esto de verdad es muy importante.\n\nJuega la demo gratis（https://store.steampowered.com/app/5257220/） | Añade el juego completo a tu lista de deseados（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=spanish"
+        },
+        "brazilian": {
+          "title": "Equipamento no jogo completo: seis posições, Polimento, Remodelar e Elevar",
+          "summary": "O progresso da demo não é mantido! 3 dez., com o Mercado da Comunidade Steam. Hoje, equipamento: seis posições, Polimento/Remodelar/Elevar, depósito, Ferraria e herói.",
+          "body": "É importante, então vou falar três vezes: o progresso da demo não vai passar para o jogo completo! O progresso da demo não vai passar para o jogo completo! O progresso da demo não vai passar para o jogo completo!\n\nOlá, pessoal! Aqui é o Juanmao.\n\nO jogo completo chega em 3 de dezembro! Faltam 5 dias! Com o jogo completo, o Mercado da Comunidade Steam vai abrir~ Se tiver alguma ideia sobre o Mercado, deixa nos comentários.\n\nHoje é dia de equipamento. No jogo completo, essa parte foi quase toda refeita; quem jogou a demo vai entrar e ver que está tudo diferente.\n\nO que mudou no equipamento\n\nCada herói tinha só três espaços de equipamento antigo - Seis posições: Arma, Botas, Peitoral, Elmo, Amuleto e Anel\nCada peça tem Grau, um Atributo principal e alguns Subatributos.\n〔配图请见 Steam 原文〕\n\nO equipamento evoluía com Aprimorar espaços, Reforjar e Runas - Agora é Polimento, Remodelar e Elevar\nPolindo até certos níveis, os Subatributos são revelados, e com o polimento no máximo dá para Remodelar; Elevar aumenta o Grau, e conjunto, tipo e atributos continuam iguais.\n〔配图请见 Steam 原文〕\n\nDesmontar ficava escondido em “Mais” - O inventário se divide em “Depósito” e “Revisar”; o que está em “Revisar” é desmontado com um botão só ou marcado por Grau\n〔配图请见 Steam 原文〕\n\nA Ferraria era a forja antiga - À esquerda, uma fileira de placas de madeira; ao escolher uma peça, embaixo aparecem quatro abas: Detalhes, Polimento, Remodelar e Elevar\nEm “Forjar”, primeiro você vê um resumo dos conjuntos; parte e Atributo principal são escolhidos com um clique, e a silhueta na bigorna à direita muda conforme a sua escolha.\n〔配图请见 Steam 原文〕\n\nA aba de equipamento da página do herói eram três cartas - Os seis espaços ficam num círculo, com o conjunto escrito no meio; o painel “Trocar” mostra se a Força sobe ou desce\n“Remover tudo” pergunta antes e mostra de quanto para quanto a Força vai cair.\n〔配图请见 Steam 原文〕\n\nO jogo ainda tem bastante coisa que não está boa o suficiente, e eu sei disso. Se algo estiver esquisito ou difícil de entender, pode reclamar e me cobrar nos comentários sem dó; eu leio tudo.\nTambém dá para entrar no nosso Discord（https://discord.gg/uEwdWz2h62）.\n\nSe você curtiu, também peço uma força: adicione o jogo à sua lista de desejos. Valeu, pessoal, isso faz muita diferença para um jogo.\n\nJogue a demo gratuita（https://store.steampowered.com/app/5257220/） | Adicione o jogo completo à sua lista de desejos（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=brazilian"
+        },
+        "russian": {
+          "title": "Снаряжение в полной версии: шесть позиций, шлифовка, перековка, повышение",
+          "summary": "Прогресс демо не перенесётся! Выход 3 декабря, с Торговой площадкой Steam. Сегодня снаряжение: шесть позиций, шлифовка, перековка, повышение, склад, кузница и герой.",
+          "body": "Это важно, поэтому повторю трижды: прогресс из демо не перенесётся в полную версию! Прогресс из демо не перенесётся в полную версию! Прогресс из демо не перенесётся в полную версию!\n\nВсем привет, это Juanmao.\n\nПолная версия выходит 3 декабря! Осталось 5 дней! В полной версии откроется Торговая площадка Steam~ Если есть мысли насчёт рынка — пишите в комментариях.\n\nСегодня про снаряжение. В полной версии оно переделано почти целиком — кто играл в демо, зайдёт и не узнает.\n\nЧто изменилось в снаряжении\n\nУ каждого героя было всего три слота старого снаряжения - Шесть позиций: Оружие, Сапоги, Нагрудник, Шлем, Амулет и Кольцо\nУ каждой вещи есть Грейд, один Основной стат и несколько Доп. статов.\n〔配图请见 Steam 原文〕\n\nСнаряжение качали через «Усиление слотов», «Переброс» и «Руны» - Теперь это Шлифовка, Перековка и Повышение\nНа определённых ступенях шлифовки открываются доп. статы, а после полной шлифовки можно сделать Перековку; Повышение поднимает Грейд, а комплект, тип и статы остаются теми же.\n〔配图请见 Steam 原文〕\n\nРазбор прятался в меню «Ещё» - Склад делится на вкладки «Склад» и «К проверке»; всё из «К проверке» разбирается одной кнопкой или по отметке Грейда\n〔配图请见 Steam 原文〕\n\nКузница была старой мастерской - Слева ряд деревянных табличек; выберите вещь — и внизу появятся четыре вкладки: «Подробнее», «Шлифовка», «Перековка», «Повышение»\nВ «Ковке» сначала виден обзор комплектов, часть и основной стат выбираются одним щелчком, а силуэт на наковальне справа меняется вместе с выбором.\n〔配图请见 Steam 原文〕\n\nВкладка снаряжения на странице героя состояла из трёх карточек - Шесть ячеек стоят по кругу, в центре написан комплект; в панели «Сменить» видно, растёт или падает Сила\n«Снять всё» сначала переспросит и покажет, с какой до какой упадёт Сила.\n〔配图请见 Steam 原文〕\n\nВ игре ещё много того, что сделано недостаточно хорошо, и я это понимаю. Если где-то неудобно или непонятно — смело ругайте и подгоняйте меня в комментариях, я всё читаю.\nЗаходите и в наш Discord（https://discord.gg/uEwdWz2h62）.\n\nЕсли игра вам понравилась, пожалуйста, добавьте её в список желаемого. Спасибо всем — для игры это правда очень важно.\n\nИграть в бесплатную демоверсию（https://store.steampowered.com/app/5257220/） | Добавить полную версию в список желаемого（https://store.steampowered.com/app/4855890/）",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=russian"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文 · 已发布原文",
+          "url": "assets/steam-704412002724873320-schinese.txt",
+          "type": "text"
+        },
+        {
+          "name": "简体中文 · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/3cb719b803bab5a832dc3aaba2b062d8834e39df.png",
+          "type": "image"
+        },
+        {
+          "name": "简体中文 · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/257bebd27e97bcd64288da0c0e2e4abd6124913b.png",
+          "type": "image"
+        },
+        {
+          "name": "简体中文 · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/28997d80a0920cdca707416d44dbb14494cdf316.png",
+          "type": "image"
+        },
+        {
+          "name": "简体中文 · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/8fde979c13d8e3add90f2c3f3a96a69ccfe7b2c0.png",
+          "type": "image"
+        },
+        {
+          "name": "简体中文 · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/0b250bff2e4ae8ad780206a3692d33854f7e4b10.png",
+          "type": "image"
+        },
+        {
+          "name": "繁體中文 · 已发布原文",
+          "url": "assets/steam-704412002724873320-tchinese.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文 · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/0cb18f8949db874a0853c952b33ec69f91436976.png",
+          "type": "image"
+        },
+        {
+          "name": "繁體中文 · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/1526cf195ceda87850e2a02a5b24222a43065e2c.png",
+          "type": "image"
+        },
+        {
+          "name": "繁體中文 · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/37b55e12c23ea3981847c9d6aae65da6c98d472a.png",
+          "type": "image"
+        },
+        {
+          "name": "繁體中文 · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/aac9872f43627346e8e51bccd3c7e94169511071.png",
+          "type": "image"
+        },
+        {
+          "name": "繁體中文 · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/ad29d7ec2c90e9ff329620bf5b324235c64a9aea.png",
+          "type": "image"
+        },
+        {
+          "name": "English · 已发布原文",
+          "url": "assets/steam-704412002724873320-english.txt",
+          "type": "text"
+        },
+        {
+          "name": "English · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/63b447543f4c665075a9a4bb4ab42e8b08a75181.png",
+          "type": "image"
+        },
+        {
+          "name": "English · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/ed4621cb5aa1c2ea3786262701073edefd479d2a.png",
+          "type": "image"
+        },
+        {
+          "name": "English · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/e5ee857e08441963bbcb9a807325c5f6b27604e3.png",
+          "type": "image"
+        },
+        {
+          "name": "English · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/fd123ae3cd0dfe9eee428810a840e7627c48a678.png",
+          "type": "image"
+        },
+        {
+          "name": "English · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/9a43d0b672acc5632b430b379091491c91ef2fcb.png",
+          "type": "image"
+        },
+        {
+          "name": "日本語 · 已发布原文",
+          "url": "assets/steam-704412002724873320-japanese.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語 · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/c5bd323250565e16932716c853c5758bde1d7f28.png",
+          "type": "image"
+        },
+        {
+          "name": "日本語 · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/abf639455074e179e02315f14ef31eaacb81a6d5.png",
+          "type": "image"
+        },
+        {
+          "name": "日本語 · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/15e7226cb335245189448334596209c19f6b52c7.png",
+          "type": "image"
+        },
+        {
+          "name": "日本語 · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/b67c2d196bb752c5575f3362cad213d047a18c0d.png",
+          "type": "image"
+        },
+        {
+          "name": "日本語 · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/2ad962e1ff06518b9d2f4f9af5ec527b8e1f77cf.png",
+          "type": "image"
+        },
+        {
+          "name": "한국어 · 已发布原文",
+          "url": "assets/steam-704412002724873320-korean.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어 · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/da25ffe243881a8a7f267234ed3ebdbae24a4995.png",
+          "type": "image"
+        },
+        {
+          "name": "한국어 · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/5c1ad69d3ef8bd1c2b5edd0c68d5a27625b06ba3.png",
+          "type": "image"
+        },
+        {
+          "name": "한국어 · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/abe65082aff16038397b3c94daab51842c07246b.png",
+          "type": "image"
+        },
+        {
+          "name": "한국어 · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/93bbc4f2a0967e75cf661d4c7f610b57d9e256dc.png",
+          "type": "image"
+        },
+        {
+          "name": "한국어 · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/5a0c602ff3bc108822dce40435e2e9425fa2361c.png",
+          "type": "image"
+        },
+        {
+          "name": "Deutsch · 已发布原文",
+          "url": "assets/steam-704412002724873320-german.txt",
+          "type": "text"
+        },
+        {
+          "name": "Deutsch · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/98832d3274edf3b7e4e630c5ee05b3410c27ecaa.png",
+          "type": "image"
+        },
+        {
+          "name": "Deutsch · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/3309728c8e47a8d3d81e8ccfb5a9989f5d19e045.png",
+          "type": "image"
+        },
+        {
+          "name": "Deutsch · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/0566577c369364b0ef57e4f8415da5c1bff4e254.png",
+          "type": "image"
+        },
+        {
+          "name": "Deutsch · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/0607d13c6b41e8f4cb2efcf0aedd399dbca1fcd5.png",
+          "type": "image"
+        },
+        {
+          "name": "Deutsch · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/f0a95e3f2069ec789fb91b29c30a2fac8f1e8541.png",
+          "type": "image"
+        },
+        {
+          "name": "Français · 已发布原文",
+          "url": "assets/steam-704412002724873320-french.txt",
+          "type": "text"
+        },
+        {
+          "name": "Français · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/ea45bb6f3415905d6789cb4c139938cbcbf14372.png",
+          "type": "image"
+        },
+        {
+          "name": "Français · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/87c182f82c876aea99c32b55223ac7f33e544c2a.png",
+          "type": "image"
+        },
+        {
+          "name": "Français · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/ce6951123efbbf405bf9b8e3087b3272c81ea9fe.png",
+          "type": "image"
+        },
+        {
+          "name": "Français · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/26841ae8a8bfdfc701aeea2a2179f98d4f37681e.png",
+          "type": "image"
+        },
+        {
+          "name": "Français · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/9cba7894546eb0f038338a3e777f946d8c5752d9.png",
+          "type": "image"
+        },
+        {
+          "name": "Español · 已发布原文",
+          "url": "assets/steam-704412002724873320-spanish.txt",
+          "type": "text"
+        },
+        {
+          "name": "Español · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/a1d1bbf15e55be7c91e299a203f3a4b18ae51930.png",
+          "type": "image"
+        },
+        {
+          "name": "Español · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/bbe94f2564eacb2b22e2c089f394eabde195e824.png",
+          "type": "image"
+        },
+        {
+          "name": "Español · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/8f0782fb654e815924ca44d7e693ef74b44b0791.png",
+          "type": "image"
+        },
+        {
+          "name": "Español · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/50a494851526f323c8d3bbdd2c228a2c248e7e6f.png",
+          "type": "image"
+        },
+        {
+          "name": "Español · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/06baa89feb41681e468442e71e9529d4d24e6c2a.png",
+          "type": "image"
+        },
+        {
+          "name": "Português (Brasil) · 已发布原文",
+          "url": "assets/steam-704412002724873320-brazilian.txt",
+          "type": "text"
+        },
+        {
+          "name": "Português (Brasil) · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/06a3f82b69dde74b4a1a5f5adcb29786c25b4f96.png",
+          "type": "image"
+        },
+        {
+          "name": "Português (Brasil) · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/4d0646cad85757e6b6bc8f7ce8e7c2f39f891fd0.png",
+          "type": "image"
+        },
+        {
+          "name": "Português (Brasil) · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/ff29fada49826460d9f88e101606ea71b3a90d89.png",
+          "type": "image"
+        },
+        {
+          "name": "Português (Brasil) · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/f76a7f41a35488281f6db6ead8892f95dc37e327.png",
+          "type": "image"
+        },
+        {
+          "name": "Português (Brasil) · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/d477b657f84d4de8bf731253b4538e7185e9105f.png",
+          "type": "image"
+        },
+        {
+          "name": "Русский · 已发布原文",
+          "url": "assets/steam-704412002724873320-russian.txt",
+          "type": "text"
+        },
+        {
+          "name": "Русский · 正文图1",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/99b5c854caa28bf2d35ac8d34734269541b5434a.png",
+          "type": "image"
+        },
+        {
+          "name": "Русский · 正文图2",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/93016f4bc7b367e886983e37ec4d12b7ffa10686.png",
+          "type": "image"
+        },
+        {
+          "name": "Русский · 正文图3",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/c65f8b364aeb066d69c50d82697074524d666949.png",
+          "type": "image"
+        },
+        {
+          "name": "Русский · 正文图4",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/0520471b2baeae59a22de48c06305922d87bd53c.png",
+          "type": "image"
+        },
+        {
+          "name": "Русский · 正文图5",
+          "url": "https://clan.akamai.steamstatic.com/images/46216320/5045efc07906a10be50239e2f26305b3d9bf0340.png",
+          "type": "image"
+        }
+      ],
+      "source": "output/steam-news-redo-demo-vs-full-20261126/上传清单/Codex_1128匿名十语公开数据核对_1129.json",
+      "links": [
+        {
+          "platform": "Steam · 简体中文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=schinese",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 繁體中文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=tchinese",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · English",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=english",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 日本語",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=japanese",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 한국어",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=koreana",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Deutsch",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=german",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Français",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=french",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Español",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=spanish",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Português (Brasil)",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=brazilian",
+          "date": "2026-11-28",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Русский",
+          "url": "https://store.steampowered.com/news/app/4855890/view/704412002724873320?l=russian",
+          "date": "2026-11-28",
+          "status": "已发布"
+        }
+      ],
+      "steamArtwork": {
+        "schinese": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/711ec6eca56da59773de8757a8aa87c3017406f4.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/90699ea851a3a74370c9b4a91d0e074718585c8e.png"
+        },
+        "tchinese": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/d79ab82272f3f5b867b73e7ea0b2b37d9c761c50.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/90699ea851a3a74370c9b4a91d0e074718585c8e.png"
+        },
+        "english": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/7ad1ae307a5d3efc8f21a07b66613a00def0dcdd.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        },
+        "japanese": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/d68181214f13e43cbd0467229b63c4ea6ab33a51.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        },
+        "korean": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/3d4cd4c50f3e6c6f5cdf20a867e41b9fc5246bcb.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        },
+        "german": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/ff4b7633337abc5ced1babda9d828e77f2094061.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        },
+        "french": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/8ee837d2c71fd47169b0972cfc362181bb6d116a.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        },
+        "spanish": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/a02928496141659fe823f2d7aef5efeeee380bbb.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        },
+        "brazilian": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/21bb84dbe1354cf29ed4262183a466e30da4d95b.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        },
+        "russian": {
+          "background": "https://clan.akamai.steamstatic.com/images/46216320/86386afe1fc03ebde28cd26e9b1a79ce8ab63850.png",
+          "cover": "https://clan.akamai.steamstatic.com/images/46216320/9e91fb88ce19e5801be850f5bb14e96f726982fa.png"
+        }
+      },
+      "detailNote": "十语公开原文及各语五张实机图；公开页面浏览器渲染验收待核。"
     }
   ]
 }
