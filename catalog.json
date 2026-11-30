@@ -21723,6 +21723,125 @@
       ],
       "source": "output/steam-store-auto-sync/daily-20261130/配图组_详情页GIF_a701/上传清单/Codex_日韩详情页动图上传读回_1130.json",
       "detailNote": "第02节未替换；公开媒体完整解码通过，浏览器实际播放验收待核。"
+    },
+    {
+      "id": "steam-store-zh-gif-20261130-r106",
+      "title": "Steam 详情页动图 · 简繁中文九节（修订106）",
+      "category": "封面与视觉",
+      "group": "详情页图片",
+      "date": "2026-11-30",
+      "dateBasis": "Steam 修订106发布回执和公开素材解码记录",
+      "status": "已发布 · 简体中文、繁体中文",
+      "summary": "简体、繁体中文详情页各更新九节实机动图。",
+      "body": "Steam 修订106更新简体、繁体中文详情页第01、03至10节，每种语言九节；两种语言第02节保持原样。公开接口映射已核对，18段公开媒体完整解码通过；浏览器实际播放验收待独立核查。其他八种语言未在本次修订中更改。",
+      "files": [
+        {
+          "name": "简体中文 · 第01节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/1686b4ab8f30e84e689508295d9303af.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第03节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/57d7b70c2b8463dd673f1f2583db91bb.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第04节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/febce5e8b9503b4ed21658d7bc1133b6.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第05节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/b46a7de9398bad7f29b7047adb9891c7.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第06节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/f0ad848637fd7ae6ae7dcc6d56784f95.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第07节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/5f6c2bb331455029deb1a883c640f8b7.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第08节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/6afcc22254aab9c4dcd1e666e6e849d6.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第09节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/d021a1329441e5b9bba9c2553eeb12e8.mp4?t=1796034878"
+        },
+        {
+          "name": "简体中文 · 第10节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/e34b5b3d12322ab3c6133ad2a6ab5c40.webm?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第01节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/6aab37f0f527377efba569ba53d90b13.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第03节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/56e28ed90c3faedfc33475421a974235.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第04节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/1ab9729bc141f903eb26dcf8012dd5e1.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第05节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/c400272790639077476d89bf49138625.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第06节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/7cdc98d1e0f7c733bb0ee11fb4d2e61b.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第07节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/d5b3847037b941dfa56eb8c3786853f0.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第08节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/874660fe6dc0a22cff3018bb05db0c77.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第09节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/eec288525544e05d3dee30f0df083ad5.mp4?t=1796034878"
+        },
+        {
+          "name": "繁体中文 · 第10节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/536dacc0b5ca0b8a969929d7b874135b.webm?t=1796034878"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Steam · 简体中文",
+          "url": "https://store.steampowered.com/app/4855890/?l=schinese",
+          "date": "2026-11-30",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 繁體中文",
+          "url": "https://store.steampowered.com/app/4855890/?l=tchinese",
+          "date": "2026-11-30",
+          "status": "已发布"
+        }
+      ],
+      "source": "output/steam-store-auto-sync/daily-20261130/配图组_详情页GIF_a701/上传清单/Codex_简繁详情页动图上传读回_1130.json",
+      "detailNote": "第02节未替换；公开媒体完整解码通过，浏览器实际播放验收待核。"
     }
   ]
 }
