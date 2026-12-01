@@ -2168,6 +2168,12 @@
       "category": "Steam商店",
       "text": "发布简体、繁体中文详情页各九节实机动图；第02节保持原样，浏览器播放待核。",
       "url": "/?work=steam-store-zh-gif-20261130-r106"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "Steam商店",
+      "text": "发布十语商店截图第02、03、04、07位，共40张；公开接口顺序已核对。",
+      "url": "/?work=steam-store-screenshots-20261201-r107"
     }
   ]
 }

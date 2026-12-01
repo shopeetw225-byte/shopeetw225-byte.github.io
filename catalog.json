@@ -3,6 +3,283 @@
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
+      "id": "steam-store-screenshots-20261201-r107",
+      "title": "Steam 商店截图 · 十语四处更新（修订107）",
+      "category": "封面与视觉",
+      "group": "详情页图片",
+      "date": "2026-12-01",
+      "dateBasis": "Steam 修订107发布回执及公开接口读回",
+      "status": "已发布 · 十种语言",
+      "summary": "十语商店截图第02、03、04、07位，共更新40张。",
+      "body": "2026年12月1日发布 Steam 商店修订107，十种语言各更新第02、03、04、07位截图，共40张。其余截图及商店字段未改变。公开接口的十语截图顺序已核对，40张 CDN 图片解码并与源图对照通过；Steam 转为 JPEG，未声称逐像素一致。独立浏览器公开页核查待核。",
+      "files": [
+        {
+          "name": "英语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f1c7a546071e6c4fe529e1f172c51f0b49e4d21b/ss_f1c7a546071e6c4fe529e1f172c51f0b49e4d21b.jpg"
+        },
+        {
+          "name": "简体中文 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/5b160c094806afb44d0e5d754c6b68f55ef31527/ss_5b160c094806afb44d0e5d754c6b68f55ef31527.jpg"
+        },
+        {
+          "name": "繁体中文 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/dbf8d804ccc0b1cdddc63ce8f5f5f6c4893b3c84/ss_dbf8d804ccc0b1cdddc63ce8f5f5f6c4893b3c84.jpg"
+        },
+        {
+          "name": "德语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/8ae7a298fddd0159a4ed86319f8e0d21997b4f4b/ss_8ae7a298fddd0159a4ed86319f8e0d21997b4f4b.jpg"
+        },
+        {
+          "name": "韩语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f0389a4efc2625887ab3d9e2f516ff80e083aad8/ss_f0389a4efc2625887ab3d9e2f516ff80e083aad8.jpg"
+        },
+        {
+          "name": "日语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/df035889c34bc774ffba28d629f1ff6c1dee8eef/ss_df035889c34bc774ffba28d629f1ff6c1dee8eef.jpg"
+        },
+        {
+          "name": "法语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f647dcc614d24d488cde5e9f8d747f0cec41ad29/ss_f647dcc614d24d488cde5e9f8d747f0cec41ad29.jpg"
+        },
+        {
+          "name": "西班牙语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/54d31930c18e8716f7744fea6f19ccbe9148e85a/ss_54d31930c18e8716f7744fea6f19ccbe9148e85a.jpg"
+        },
+        {
+          "name": "巴西葡萄牙语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/03d18d6b5dd3a938dec352af61d885681abc487d/ss_03d18d6b5dd3a938dec352af61d885681abc487d.jpg"
+        },
+        {
+          "name": "俄语 · 第02张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/ceb37432682807708b398e796917fb64e958d86a/ss_ceb37432682807708b398e796917fb64e958d86a.jpg"
+        },
+        {
+          "name": "英语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/bdff35b154dafe309682777d681e47480993f2c9/ss_bdff35b154dafe309682777d681e47480993f2c9.jpg"
+        },
+        {
+          "name": "简体中文 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/00a4d9887a87906a054e0bf9dcbf6a4137cf40f8/ss_00a4d9887a87906a054e0bf9dcbf6a4137cf40f8.jpg"
+        },
+        {
+          "name": "繁体中文 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/89e2b0f03516582b84e060c27f53c1dffb496512/ss_89e2b0f03516582b84e060c27f53c1dffb496512.jpg"
+        },
+        {
+          "name": "西班牙语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/66ff2fc6f235e2eb0e1b1f1e0771bb8b26dccc2e/ss_66ff2fc6f235e2eb0e1b1f1e0771bb8b26dccc2e.jpg"
+        },
+        {
+          "name": "法语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/c75ed0b403f20092b7483d431463203ddff5d838/ss_c75ed0b403f20092b7483d431463203ddff5d838.jpg"
+        },
+        {
+          "name": "日语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/48c795b02c0aa24c4b842a87f04c2e9c306172f9/ss_48c795b02c0aa24c4b842a87f04c2e9c306172f9.jpg"
+        },
+        {
+          "name": "韩语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/228faec8bf90315cb42a18853f7a29e129199c96/ss_228faec8bf90315cb42a18853f7a29e129199c96.jpg"
+        },
+        {
+          "name": "德语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/092b9be3ebb9ea303605bea483a95ac265ed3976/ss_092b9be3ebb9ea303605bea483a95ac265ed3976.jpg"
+        },
+        {
+          "name": "俄语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/c112fc356555e12afa3064f61f0fda3875b207a6/ss_c112fc356555e12afa3064f61f0fda3875b207a6.jpg"
+        },
+        {
+          "name": "巴西葡萄牙语 · 第03张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f89c00a1f9fc742a6af723644b86193e79d83743/ss_f89c00a1f9fc742a6af723644b86193e79d83743.jpg"
+        },
+        {
+          "name": "英语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/af0206a7c06367a8e38dcc7c8011c4c37bd1a2c7/ss_af0206a7c06367a8e38dcc7c8011c4c37bd1a2c7.jpg"
+        },
+        {
+          "name": "简体中文 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/1dc9ffa3684b1237bbaf90901a7f80bfcec74ce9/ss_1dc9ffa3684b1237bbaf90901a7f80bfcec74ce9.jpg"
+        },
+        {
+          "name": "繁体中文 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/8e9149c5eef8cf45f6ac5e54b9c711b2589211f7/ss_8e9149c5eef8cf45f6ac5e54b9c711b2589211f7.jpg"
+        },
+        {
+          "name": "巴西葡萄牙语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/a068a8e9fdbde05e62dc4537f0ac141be7d7eaeb/ss_a068a8e9fdbde05e62dc4537f0ac141be7d7eaeb.jpg"
+        },
+        {
+          "name": "法语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/e9e615fde598542cdac5e121e6657e84d84dbf4b/ss_e9e615fde598542cdac5e121e6657e84d84dbf4b.jpg"
+        },
+        {
+          "name": "德语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/7ab7bece8a52996e92b4c1dcf09169b77f615183/ss_7ab7bece8a52996e92b4c1dcf09169b77f615183.jpg"
+        },
+        {
+          "name": "日语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/b74a46afc8a0ccaace193cbefadc8787ef844567/ss_b74a46afc8a0ccaace193cbefadc8787ef844567.jpg"
+        },
+        {
+          "name": "韩语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/8cca330bc22ec4c5e8bcbdb708ed6f35360d1b73/ss_8cca330bc22ec4c5e8bcbdb708ed6f35360d1b73.jpg"
+        },
+        {
+          "name": "俄语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/cb17f574dd6151e26bd6a21884ab3ed6f182dfaa/ss_cb17f574dd6151e26bd6a21884ab3ed6f182dfaa.jpg"
+        },
+        {
+          "name": "西班牙语 · 第04张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/846cc3ca49e91480b918e197ca232f8ab47236f6/ss_846cc3ca49e91480b918e197ca232f8ab47236f6.jpg"
+        },
+        {
+          "name": "英语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/a8eb2d4c985b58eec5d65312966a3574f4000527/ss_a8eb2d4c985b58eec5d65312966a3574f4000527.jpg"
+        },
+        {
+          "name": "繁体中文 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/e4569cd4a9aaa5f7ea77fc2307d46f528c282e7d/ss_e4569cd4a9aaa5f7ea77fc2307d46f528c282e7d.jpg"
+        },
+        {
+          "name": "简体中文 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/b4eb58156b03f32fa6c369fd38ca82738f094c02/ss_b4eb58156b03f32fa6c369fd38ca82738f094c02.jpg"
+        },
+        {
+          "name": "德语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/586316d1f43bfb129005aaea11b4133750cdc910/ss_586316d1f43bfb129005aaea11b4133750cdc910.jpg"
+        },
+        {
+          "name": "日语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/e2fc9a84b83e2e070221d682340b551ca67cced8/ss_e2fc9a84b83e2e070221d682340b551ca67cced8.jpg"
+        },
+        {
+          "name": "法语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/466f8908ef3b672c202ba49d5f2c48a29abe6703/ss_466f8908ef3b672c202ba49d5f2c48a29abe6703.jpg"
+        },
+        {
+          "name": "西班牙语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/04bb7f7c2e36e5c10fc0b0a71c9ef4e679352a3f/ss_04bb7f7c2e36e5c10fc0b0a71c9ef4e679352a3f.jpg"
+        },
+        {
+          "name": "韩语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/10e10c9bcc026d440053aa6382eec004ce70283f/ss_10e10c9bcc026d440053aa6382eec004ce70283f.jpg"
+        },
+        {
+          "name": "巴西葡萄牙语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/2ea6101eed0ae0bdcf97beb47b514f6834f42c58/ss_2ea6101eed0ae0bdcf97beb47b514f6834f42c58.jpg"
+        },
+        {
+          "name": "俄语 · 第07张",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/98d7a157f126e5d0d43a4e97825199cbe071db5a/ss_98d7a157f126e5d0d43a4e97825199cbe071db5a.jpg"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Steam · 简体中文",
+          "url": "https://store.steampowered.com/app/4855890/?l=schinese",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 繁体中文",
+          "url": "https://store.steampowered.com/app/4855890/?l=tchinese",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 英语",
+          "url": "https://store.steampowered.com/app/4855890/?l=english",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 日语",
+          "url": "https://store.steampowered.com/app/4855890/?l=japanese",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 韩语",
+          "url": "https://store.steampowered.com/app/4855890/?l=koreana",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 德语",
+          "url": "https://store.steampowered.com/app/4855890/?l=german",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 法语",
+          "url": "https://store.steampowered.com/app/4855890/?l=french",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 西班牙语",
+          "url": "https://store.steampowered.com/app/4855890/?l=spanish",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 巴西葡萄牙语",
+          "url": "https://store.steampowered.com/app/4855890/?l=brazilian",
+          "date": "2026-12-01",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 俄语",
+          "url": "https://store.steampowered.com/app/4855890/?l=russian",
+          "date": "2026-12-01",
+          "status": "已发布"
+        }
+      ],
+      "source": "output/steam-store-auto-sync/daily-20261201/Codex_十语截图02030407发布读回_1201.json",
+      "detailNote": "公开接口顺序与 CDN 解码已核对；独立浏览器公开页检查待核。"
+    },
+    {
       "id": "work-7",
       "title": "回复评论 · 第一期 玩家回复篇",
       "category": "宣传视频",
