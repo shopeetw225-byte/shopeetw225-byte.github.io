@@ -1,0 +1,53 @@
+Market opens earlier: Supply Boxes now drop after stage 1
+发布日期：2026-12-03 11:23（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411284?l=english
+
+[b]Important enough to say three times: Demo progress will NOT carry over to the full game! Demo progress will NOT carry over to the full game! Demo progress will NOT carry over to the full game![/b]
+
+Hi everyone, Juanmao here.
+
+The full game launches today at 10:00 UTC (2 AM PST / 5 AM EST). The Steam Community Market opens with the full game~ If you have any thoughts about the Market, feel free to leave them in the comments.
+
+Before launch I changed one thing about the Market. A lot of you have been asking, so here's the full story.
+
+[h2][color=yellow]What changed[/color][/h2]
+
+After talking it over with all of you yesterday: tradable Steam items used to start dropping only after stage 800. Now Supply Boxes start dropping as soon as you clear stage 1, so if you want to buy a hero on the Market right away, you don't have to wait.
+[img]https://clan.fastly.steamstatic.com/images/46216320/f719e10c689aa76bda5ac456c056640322ff94c2.png[/img]
+
+[h2][color=yellow]How drops work[/color][/h2]
+
+Supply Boxes drop based on real play time, roughly one every half hour with a server-side cap, even if the game is just left running. Most of what you open is supply gear that goes straight into your game; tradable items like heroes and set pieces are rare. For those, you decide whether to bring them into the game, and anything you leave out can be listed on the Market. Early and late stages drop about the same quality, and stages don't change how strong heroes are.
+[img]https://clan.fastly.steamstatic.com/images/46216320/82506638f761cfd4756d6d122ab48d58794adc6d.png[/img]
+
+[h2][color=yellow]About cheat tools[/color][/h2]
+
+[list]
+[*]Steam items live on Steam's servers. Cheat tools can't create or duplicate them.
+[*]Drops follow real time and have a server-side cap, so speeding up the game won't make them drop faster.
+[*]Bringing an item into the game is confirmed by the server, so the same item can't be both used in-game and sold.
+[*]Editing gold or resources in your own save only affects you. It never turns into tradable items and doesn't touch other players or the Market.
+[*]Every item on the Market comes from normal play. I don't own or sell any items.
+[*]Saves that used cheat tools can't take part in the Arena or leaderboards, and trading will be restricted, so skip them if you want to compete.
+[/list]
+It's still mainly a single-player game. What I can do is make sure gear can't be duplicated and nobody else is affected. If you see anything odd, let me know and I'll look into it.
+[img]https://clan.fastly.steamstatic.com/images/46216320/cbdcca4747241936494c77730bdc09acdfea7530.png[/img]
+
+[h2][color=yellow]What you can play in the full game[/color][/h2]
+
+[b]Just let it run[/b]: Battles are fully automatic, and heroes cast their Signature ability on their own once their Morale is full. If it's in the way, shrink it into a corner mini window or drag it onto another screen, and do other things while it idles.
+[img]https://clan.fastly.steamstatic.com/images/46216320/57d33a484c113179e322b151b6ab563e7c62d33f.gif[/img]
+
+[b]4×4 formations[/b]: Heroes and Guardians go on the same 4×4 board. Positioning affects the fight, so if you lose, try a different setup.
+[img]https://clan.fastly.steamstatic.com/images/46216320/e9d956c547e0feff975679c6200056aeb0b3c1a8.png[/img]
+
+[b]Beat a boss, gain a hero[/b]: The campaign has 2000 stages. Many of the bosses you beat along the way will join your team if you win against them again in Boss Challenges.
+[img]https://clan.fastly.steamstatic.com/images/46216320/b22f24b2d03a86e5dd5fa581c7b9e71efa837ce4.gif[/img]
+
+Coming later: the Nightmare tier and Hard tier, plus the Trial Tower, the Arena and Leaderboards.
+
+[color=lightblue]You're also welcome to join us on [url=https://discord.gg/uEwdWz2h62]Discord[/url].[/color]
+
+See you today at 10:00 UTC in the full game!
+
+[url=https://store.steampowered.com/app/4855890/]Full game store page[/url]

@@ -1,0 +1,53 @@
+Mercado abre mais cedo: Caixas de Suprimentos caem desde a fase 1
+发布日期：2026-12-03 11:23（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411284?l=brazilian
+
+[b]É importante, então vou falar três vezes: o progresso da demo não vai passar para o jogo completo! O progresso da demo não vai passar para o jogo completo! O progresso da demo não vai passar para o jogo completo![/b]
+
+Olá, pessoal! Aqui é o Juanmao.
+
+O jogo completo chega hoje às 07:00 (horário de Brasília)! Com o jogo completo, o Mercado da Comunidade Steam abre~ Se tiver alguma ideia sobre o Mercado, deixa nos comentários.
+
+Antes do lançamento eu mudei uma coisa no Mercado. Muita gente perguntou, então explico tudo aqui.
+
+[h2][color=yellow]O que mudou[/color][/h2]
+
+Depois da conversa de ontem com vocês: antes, os itens Steam negociáveis só começavam a cair a partir da fase 800. Agora as Caixas de Suprimentos começam a cair assim que você vence a fase 1, então quem quer comprar um herói no Mercado logo de cara não precisa esperar.
+[img]https://clan.fastly.steamstatic.com/images/46216320/ae2606342d5436006b10b9690bc8e390d637d1cc.png[/img]
+
+[h2][color=yellow]Como os drops funcionam[/color][/h2]
+
+As Caixas de Suprimentos caem pelo tempo real de jogo, mais ou menos uma a cada meia hora e com limite no servidor, mesmo com o jogo só aberto. Quase tudo que você abre é equipamento de suprimento que vai direto para o jogo; itens negociáveis como heróis e peças de conjunto são raros. Com esses, você decide se leva para o jogo, e o que não levar pode ser anunciado no Mercado. As fases do começo e do fim dão mais ou menos a mesma qualidade, e as fases não mudam a força dos heróis.
+[img]https://clan.fastly.steamstatic.com/images/46216320/6ee2e9d4cb683999e6c2073682232b3f69c373e0.png[/img]
+
+[h2][color=yellow]Sobre ferramentas de trapaça[/color][/h2]
+
+[list]
+[*]Os itens Steam ficam nos servidores da Steam. Ferramentas de trapaça não conseguem criar nem duplicar.
+[*]Os drops seguem o tempo real e têm um limite no servidor, então acelerar o jogo não faz cair mais rápido.
+[*]Levar um item para o jogo é confirmado pelo servidor: o mesmo item não pode ser usado no jogo e vendido.
+[*]Mudar o ouro ou os recursos do seu próprio save só afeta você. Nunca vira item negociável e não mexe com outros jogadores nem com o Mercado.
+[*]Todos os itens do Mercado vêm de jogar normalmente. Eu não tenho nem vendo nenhum item.
+[*]Saves que usaram ferramentas de trapaça não podem participar da Arena nem dos rankings, e as trocas ficam limitadas, então, se quiser competir, não use.
+[/list]
+Continua sendo principalmente um jogo single-player. O que eu posso fazer é garantir que equipamentos não sejam duplicados e que ninguém mais seja afetado. Se notar algo estranho, me avisa que eu verifico.
+[img]https://clan.fastly.steamstatic.com/images/46216320/65278a51f85aafec18ef3670fdc65e3741be240f.png[/img]
+
+[h2][color=yellow]O que dá para jogar no jogo completo[/color][/h2]
+
+[b]É só deixar rodando[/b]: a batalha é totalmente automática e, com a moral cheia, os heróis usam sozinhos a Habilidade exclusiva. Se atrapalhar, reduza para uma minijanela no canto ou leve para outra tela, e faça outras coisas enquanto isso.
+[img]https://clan.fastly.steamstatic.com/images/46216320/2600386a46a33d4830f889200e5d4c0f51e1bbb6.png[/img]
+
+[b]Formação 4×4[/b]: heróis e espíritos guardiões ficam juntos num tabuleiro 4×4. A posição faz diferença na batalha; se perder, tente outra disposição.
+[img]https://clan.fastly.steamstatic.com/images/46216320/18724f3f30e03bb855bac0fba2cfb05313f7160d.png[/img]
+
+[b]Vença um chefe, ganhe um herói[/b]: a campanha tem 2000 fases. Muitos dos chefes derrotados pelo caminho entram na sua equipe se você vencê-los de novo nos Combates de chefe.
+[img]https://clan.fastly.steamstatic.com/images/46216320/bbd02da4335f8002d6bcedd796dcb82934bf65f2.gif[/img]
+
+Mais pra frente também vão abrir o Grau Pesadelo e o Grau Difícil, além da Torre de Desafios, da Arena e dos Rankings.
+
+[color=lightblue]Também dá para entrar no nosso [url=https://discord.gg/uEwdWz2h62]Discord[/url].[/color]
+
+Nos vemos hoje às 07:00 (horário de Brasília) no jogo completo!
+
+[url=https://store.steampowered.com/app/4855890/]Página do jogo completo[/url]
