@@ -1,0 +1,631 @@
+{
+  "source": "腾讯文档正式版推广表",
+  "source_url": "https://docs.qq.com/sheet/DUWFSWEN0QVduZENS",
+  "captured": "2026-12-03",
+  "budget_rmb": 1500,
+  "base_quote_rmb": 1200,
+  "base_quote_note": "群聊所述；新增两篇后正在重算",
+  "payment_status": "待核",
+  "items": [
+    {
+      "type": "资讯",
+      "name": "慕好",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=75f96aa51455&h_src=heyboxapp",
+      "followers": 2400,
+      "date": 12.8,
+      "post": "",
+      "keys": 1,
+      "row": 4
+    },
+    {
+      "type": "资讯",
+      "name": "肥羊",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=3d886952b62b&h_src=heyboxapp",
+      "followers": 6700,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 5
+    },
+    {
+      "type": "资讯",
+      "name": "爱短发",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/88211512",
+      "followers": 28000,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 6
+    },
+    {
+      "type": "资讯",
+      "name": "将你归还人海中",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=d0d667fce181&h_src=heyboxapp",
+      "followers": 3500,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 7
+    },
+    {
+      "type": "资讯",
+      "name": "千千千忆",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=4f0c6804dbaa&h_src=heyboxapp",
+      "followers": 1710,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 8
+    },
+    {
+      "type": "资讯",
+      "name": "符碌哥",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/57953868",
+      "followers": 7500,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 9
+    },
+    {
+      "type": "资讯",
+      "name": "赛伦斯玩游戏",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/78b36b9ad9ef?user_id=78b36b9ad9ef&h_src=heyboxapp",
+      "followers": 1800,
+      "date": 12.3,
+      "post": "",
+      "keys": 1,
+      "row": 10
+    },
+    {
+      "type": "资讯",
+      "name": "小鱼崽丸",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/69677507",
+      "followers": 6700,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 11
+    },
+    {
+      "type": "资讯",
+      "name": "悦悦哇",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=96956a31a460&h_src=heyboxapp",
+      "followers": 10700,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 12
+    },
+    {
+      "type": "资讯",
+      "name": "男神异闻录",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=f05768ac7177&h_src=heyboxapp",
+      "followers": 2400,
+      "date": 12.4,
+      "post": "",
+      "keys": 1,
+      "row": 13
+    },
+    {
+      "type": "资讯",
+      "name": "再逢一场春",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=d16c6c89aad1&h_src=heyboxapp",
+      "followers": 3100,
+      "date": 12.4,
+      "post": "",
+      "keys": 1,
+      "row": 14
+    },
+    {
+      "type": "资讯",
+      "name": "阐释你的梦",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=dc8f6c51d392&h_src=heyboxapp",
+      "followers": 2100,
+      "date": 12.5,
+      "post": "",
+      "keys": 1,
+      "row": 15
+    },
+    {
+      "type": "资讯",
+      "name": "膨胀的大玉米",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=4b366846b5e3&h_src=heyboxapp",
+      "followers": 14500,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 16
+    },
+    {
+      "type": "资讯",
+      "name": "滑稽兽",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=2205684f4b17&h_src=heyboxapp",
+      "followers": 6085,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 17
+    },
+    {
+      "type": "资讯",
+      "name": "初见的时光",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=f88c6a0afd57&h_src=heyboxapp",
+      "followers": 13500,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 18
+    },
+    {
+      "type": "资讯",
+      "name": "努力成为光",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=55b26b1ed13c&h_src=heyboxapp",
+      "followers": 4800,
+      "date": 12.6,
+      "post": "",
+      "keys": 1,
+      "row": 19
+    },
+    {
+      "type": "资讯",
+      "name": "唐影",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=2fd769c780b9&h_src=heyboxapp2850",
+      "followers": 2850,
+      "date": 12.6,
+      "post": "",
+      "keys": 1,
+      "row": 20
+    },
+    {
+      "type": "资讯",
+      "name": "喵喵沫兮",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=52996bb7334e&h_src=heyboxapp",
+      "followers": 8700,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 21
+    },
+    {
+      "type": "资讯",
+      "name": "矫龙",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=585f69173ade&h_src=heyboxapp",
+      "followers": 1550,
+      "date": 12.7,
+      "post": "",
+      "keys": 1,
+      "row": 22
+    },
+    {
+      "type": "资讯",
+      "name": "鸽子纸",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/63621702",
+      "followers": 3720,
+      "date": 12.7,
+      "post": "",
+      "keys": 1,
+      "row": 23
+    },
+    {
+      "type": "资讯",
+      "name": "米迪拉",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=7f8967abb35e&h_src=heyboxapp",
+      "followers": 52000,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 24
+    },
+    {
+      "type": "资讯",
+      "name": "露露鱼",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=e4956b140606&h_src=heyboxapp",
+      "followers": 14000,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 25
+    },
+    {
+      "type": "资讯",
+      "name": "長風丨樹",
+      "profile": "https://xiaoheihe.cn/app/user/profile/92534636",
+      "followers": 3100,
+      "date": 12.3,
+      "post": "",
+      "keys": 1,
+      "row": 26
+    },
+    {
+      "type": "资讯",
+      "name": "无鉴",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=256869c4fd77&h_src=heyboxapp",
+      "followers": 32000,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 27
+    },
+    {
+      "type": "资讯",
+      "name": "Real静水",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=4488687ece9f&h_src=heyboxapp",
+      "followers": 7347,
+      "date": "",
+      "post": "",
+      "keys": 1,
+      "row": 28
+    },
+    {
+      "type": "资讯",
+      "name": "游戏快报",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/66385481",
+      "followers": 1500,
+      "date": "",
+      "post": "",
+      "keys": "",
+      "row": 29
+    },
+    {
+      "type": "测评",
+      "name": "醒清梦",
+      "profile": "xiaoheihe.cn/app/user/profile/83839939",
+      "followers": 4500,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 34
+    },
+    {
+      "type": "测评",
+      "name": "慕好",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=75f96aa51455&h_src=heyboxapp",
+      "followers": 2400,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 35
+    },
+    {
+      "type": "测评",
+      "name": "努力成为光",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=55b26b1ed13c&h_src=heyboxapp",
+      "followers": 4800,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 36
+    },
+    {
+      "type": "测评",
+      "name": "不如摆烂去",
+      "profile": "",
+      "followers": 1600,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 37
+    },
+    {
+      "type": "测评",
+      "name": "此去人间甚远",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=42e16b524ba5&h_src=heyboxapp",
+      "followers": 2000,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 38
+    },
+    {
+      "type": "测评",
+      "name": "阿帅超爱打电动",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/48529343",
+      "followers": 4500,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 39
+    },
+    {
+      "type": "测评",
+      "name": "再逢一场春",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=d16c6c89aad1&h_src=heyboxapp",
+      "followers": 3100,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 40
+    },
+    {
+      "type": "测评",
+      "name": "俺为人民服务",
+      "profile": "https://xiaoheihe.cn/app/user/profile/61338464",
+      "followers": 5600,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 41
+    },
+    {
+      "type": "测评",
+      "name": "懵懵脆脆鲨",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=e28c686c7c0d&h_src=heyboxapp",
+      "followers": 2030,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 42
+    },
+    {
+      "type": "测评",
+      "name": "滑稽兽",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=2205684f4b17&h_src=heyboxapp",
+      "followers": 6085,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 43
+    },
+    {
+      "type": "测评",
+      "name": "直至塔顶",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/69847061",
+      "followers": 18000,
+      "date": 12.7,
+      "post": "",
+      "keys": 2,
+      "row": 44
+    },
+    {
+      "type": "测评",
+      "name": "裂kaii",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=58286a9a95fb&h_src=heyboxapp",
+      "followers": 6100,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 45
+    },
+    {
+      "type": "测评",
+      "name": "君遥",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=c52f683a16ab&h_src=heyboxapp",
+      "followers": 16400,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 46
+    },
+    {
+      "type": "攻略",
+      "name": "慕好",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=75f96aa51455&h_src=heyboxapp",
+      "followers": 2400,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 51
+    },
+    {
+      "type": "攻略",
+      "name": "不如摆烂去",
+      "profile": "",
+      "followers": 1600,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 52
+    },
+    {
+      "type": "攻略",
+      "name": "此去人间甚远",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=42e16b524ba5&h_src=heyboxapp",
+      "followers": 2000,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 53
+    },
+    {
+      "type": "攻略",
+      "name": "男神异闻录",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=f05768ac7177&h_src=heyboxapp",
+      "followers": 4530,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 54
+    },
+    {
+      "type": "攻略",
+      "name": "鸽子纸",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/63621702",
+      "followers": 3720,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 55
+    },
+    {
+      "type": "攻略",
+      "name": "无鉴",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=256869c4fd77&h_src=heyboxapp",
+      "followers": 32000,
+      "date": 12.8,
+      "post": "",
+      "keys": 2,
+      "row": 56
+    },
+    {
+      "type": "攻略",
+      "name": "君遥",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=c52f683a16ab&h_src=heyboxapp",
+      "followers": 16400,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 57
+    },
+    {
+      "type": "攻略",
+      "name": "裂kaii",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=58286a9a95fb&h_src=heyboxapp",
+      "followers": 6100,
+      "date": "",
+      "post": "",
+      "keys": 2,
+      "row": 58
+    },
+    {
+      "type": "合集",
+      "name": "肥羊",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=3d886952b62b&h_src=heyboxapp",
+      "followers": 6700,
+      "date": 12.3,
+      "post": "",
+      "keys": "",
+      "row": 63
+    },
+    {
+      "type": "合集",
+      "name": "慕好",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=75f96aa51455&h_src=heyboxapp",
+      "followers": 2400,
+      "date": 12.3,
+      "post": "",
+      "keys": "",
+      "row": 64
+    },
+    {
+      "type": "合集",
+      "name": "長風丨樹",
+      "profile": "1",
+      "followers": 3100,
+      "date": "12.10.",
+      "post": "",
+      "keys": "",
+      "row": 65
+    },
+    {
+      "type": "合集",
+      "name": "米迪拉",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=7f8967abb35e&h_src=heyboxapp",
+      "followers": 52000,
+      "date": 12.4,
+      "post": "",
+      "keys": "",
+      "row": 66
+    },
+    {
+      "type": "合集",
+      "name": "露露鱼",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=e4956b140606&h_src=heyboxapp",
+      "followers": 14000,
+      "date": 12.4,
+      "post": "",
+      "keys": "",
+      "row": 67
+    },
+    {
+      "type": "合集",
+      "name": "膨胀的大玉米",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=4b366846b5e3&h_src=heyboxapp",
+      "followers": 14500,
+      "date": 12.5,
+      "post": "",
+      "keys": "",
+      "row": 68
+    },
+    {
+      "type": "合集",
+      "name": "初见的时光",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=f88c6a0afd57&h_src=heyboxapp",
+      "followers": 13500,
+      "date": 12.5,
+      "post": "",
+      "keys": "",
+      "row": 69
+    },
+    {
+      "type": "合集",
+      "name": "四柳一目",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=55411090&h_src=heyboxapp",
+      "followers": 2600,
+      "date": 12.5,
+      "post": "",
+      "keys": "",
+      "row": 70
+    },
+    {
+      "type": "合集",
+      "name": "鸽子纸",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/63621702",
+      "followers": 3720,
+      "date": 12.6,
+      "post": "",
+      "keys": "",
+      "row": 71
+    },
+    {
+      "type": "合集",
+      "name": "不改柯易叶",
+      "profile": "https://web.xiaoheihe.cn/bbs/user_profile_share?user_id=97156175&h_src=writer",
+      "followers": 5200,
+      "date": 12.4,
+      "post": "",
+      "keys": "",
+      "row": 72
+    },
+    {
+      "type": "合集",
+      "name": "游戏快报",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/66385481",
+      "followers": 1500,
+      "date": 12.7,
+      "post": "",
+      "keys": "",
+      "row": 73
+    },
+    {
+      "type": "合集",
+      "name": "符碌哥",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/57953868",
+      "followers": 7600,
+      "date": 12.8,
+      "post": "",
+      "keys": "",
+      "row": 74
+    },
+    {
+      "type": "合集",
+      "name": "喵喵沫兮",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=52996bb7334e&h_src=heyboxapp",
+      "followers": 8700,
+      "date": 12.3,
+      "post": "",
+      "keys": "",
+      "row": 75
+    },
+    {
+      "type": "合集",
+      "name": "懵懵脆脆鲨",
+      "profile": "https://www.xiaoheihe.cn/bbs/user_profile_share?user_id=e28c686c7c0d&h_src=heyboxapp",
+      "followers": 2030,
+      "date": 12.9,
+      "post": "",
+      "keys": "",
+      "row": 76
+    },
+    {
+      "type": "合集",
+      "name": "文",
+      "profile": "https://www.xiaoheihe.cn/app/user/profile/65305216",
+      "followers": "1.9w",
+      "date": "12.10.",
+      "post": "",
+      "keys": "",
+      "row": 77
+    }
+  ]
+}
