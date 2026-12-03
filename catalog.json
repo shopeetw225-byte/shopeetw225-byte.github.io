@@ -492,6 +492,12 @@
           "url": "https://store.steampowered.com/news/app/4855890/view/704412637438411284?l=russian",
           "date": "2026-12-03",
           "status": "已发布"
+        },
+        {
+          "platform": "小黑盒 · 市场改动",
+          "url": "https://www.xiaoheihe.cn/app/bbs/link/198429839",
+          "date": "2026-12-03",
+          "status": "已发布"
         }
       ],
       "source": "output/steam-news-1203-market-stage1/steam_1203市场改第一关公告公开页核对_1203.md",
