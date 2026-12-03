@@ -23510,6 +23510,358 @@
         }
       },
       "detailNote": "按 Steam 12月1日已公开版本归档，含十语原文和每语四张本语实机图。正文保留公开版本，制作草稿不混入公告归档。"
+    },
+    {
+      "date": "2026-12-03",
+      "dateBasis": "Steam 修订110发布回执及十语公开媒体核对",
+      "status": "已发布 · 历史版本",
+      "group": "Steam 视频",
+      "id": "steam-store-pv-v2-20261203-r110",
+      "title": "Steam 宣传 PV v2 · 修订110",
+      "category": "宣传视频",
+      "summary": "更新第二支宣传片，简繁中文与其余八语分别对应已核实的视频。",
+      "body": "这是 2026-12-03 修订110的历史画面；其中开箱演示已被后续出货版本更新。 影片 ID：简中 257534918、繁中 257534919、其他八语 257533972；原有第一支预告片保留。",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/034611276852aea5502386dc44369ae23f27368f/ss_034611276852aea5502386dc44369ae23f27368f.600x338.jpg?t=1796292114",
+      "files": [
+        {
+          "name": "简体中文／繁體中文",
+          "type": "video",
+          "url": "assets/steam-r110-pv-zh.mp4"
+        },
+        {
+          "name": "English／其他八种语言",
+          "type": "video",
+          "url": "assets/steam-r110-pv-en.mp4"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateBasis": "Steam 修订110发布回执及十语公开媒体核对",
+      "status": "已发布 · 历史版本",
+      "group": "详情页图片",
+      "id": "steam-store-screenshots-20261203-r110",
+      "title": "Steam 商店截图 · 修订110",
+      "category": "封面与视觉",
+      "summary": "十语更新第 04、06、07 张商店截图，共 30 张。",
+      "body": "这是 2026-12-03 修订110的历史画面；其中开箱演示已被后续出货版本更新。",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/034611276852aea5502386dc44369ae23f27368f/ss_034611276852aea5502386dc44369ae23f27368f.600x338.jpg?t=1796292114",
+      "files": [
+        {
+          "name": "简体中文 · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/034611276852aea5502386dc44369ae23f27368f/ss_034611276852aea5502386dc44369ae23f27368f.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "简体中文 · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/5d93451a9c6861ba1ffbac594af5387cfda1017e/ss_5d93451a9c6861ba1ffbac594af5387cfda1017e.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "繁體中文 · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/2c16995400bbc5e97f622eb18a46816af6d0bee7/ss_2c16995400bbc5e97f622eb18a46816af6d0bee7.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "繁體中文 · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/3ffbfb3a078902a656ad27111d88afcda930667f/ss_3ffbfb3a078902a656ad27111d88afcda930667f.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "English · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/5737b9d39b9339a6fc963210e88f304af8dfea3b/ss_5737b9d39b9339a6fc963210e88f304af8dfea3b.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "English · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/4ebea44099f98356c33bc7c26ea74791cb3eeaa0/ss_4ebea44099f98356c33bc7c26ea74791cb3eeaa0.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "日本語 · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/04ba0c5d9bb877470a58db179cb9ae02fa356ac3/ss_04ba0c5d9bb877470a58db179cb9ae02fa356ac3.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "日本語 · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/a77b27c5bbe19c4934f199a4cb78ab803fa86c86/ss_a77b27c5bbe19c4934f199a4cb78ab803fa86c86.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "한국어 · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/d1c5fe96a20561eb0da1ada9f790bf4df4f28f37/ss_d1c5fe96a20561eb0da1ada9f790bf4df4f28f37.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "한국어 · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f3e15ab44a63e926cf4c3fbbaf11e13c389491ce/ss_f3e15ab44a63e926cf4c3fbbaf11e13c389491ce.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Deutsch · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/4ecc71888deb17ced3c13a5b3b662a6cacc9e9ec/ss_4ecc71888deb17ced3c13a5b3b662a6cacc9e9ec.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Deutsch · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/a6c43ac08cdc26ca42bdb7bb60ea9137eb867565/ss_a6c43ac08cdc26ca42bdb7bb60ea9137eb867565.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Français · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/04af053996a123356c112acc22aad2f1fdec9ef6/ss_04af053996a123356c112acc22aad2f1fdec9ef6.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Français · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/da5f6d392e4987548be83c6acd16b8be45034286/ss_da5f6d392e4987548be83c6acd16b8be45034286.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Español · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/af361dce6ed12940ba9338b34e67f46d137f74b5/ss_af361dce6ed12940ba9338b34e67f46d137f74b5.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Español · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f4a096a4e68cd2666330d432c8e6d5446f08231b/ss_f4a096a4e68cd2666330d432c8e6d5446f08231b.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Português do Brasil · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/8d3f6d48e4890586c0a20e94a55f5304a882abb9/ss_8d3f6d48e4890586c0a20e94a55f5304a882abb9.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Português do Brasil · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/8d18598482f66756e688b4eafac8702fa3bcdee5/ss_8d18598482f66756e688b4eafac8702fa3bcdee5.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Русский · 截图 04",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/fde83b80dc331a703bd2e22ee657ac7537f032cf/ss_fde83b80dc331a703bd2e22ee657ac7537f032cf.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Русский · 截图 07",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/c6f365fc89a41f87b833eb82fb0f8c182306f87d/ss_c6f365fc89a41f87b833eb82fb0f8c182306f87d.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Deutsch · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/06b211700430d9480707c5801526646cd04a05c0/ss_06b211700430d9480707c5801526646cd04a05c0.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "English · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/40b73d1e10d4395047bc28ff6df99ded45523fa3/ss_40b73d1e10d4395047bc28ff6df99ded45523fa3.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Español · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/526260231f8018fe8bf9455003921c2e7991f78d/ss_526260231f8018fe8bf9455003921c2e7991f78d.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Français · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/5ae966466cea9668f8c6fba7f83ac48421aa54ad/ss_5ae966466cea9668f8c6fba7f83ac48421aa54ad.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "日本語 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/b642118aa6aedaa4d8c7a21cb616042af2fe0a13/ss_b642118aa6aedaa4d8c7a21cb616042af2fe0a13.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "한국어 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/6f2c028925c99d67868cf16f42d1c6d2c136ae19/ss_6f2c028925c99d67868cf16f42d1c6d2c136ae19.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Português do Brasil · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/a4440180c57aa20ee2b3ed3e44901545d372e739/ss_a4440180c57aa20ee2b3ed3e44901545d372e739.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "Русский · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/23d7b999234e46250201f879a1579c039e86651f/ss_23d7b999234e46250201f879a1579c039e86651f.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "简体中文 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f8480389d1d4f21b20f8a588bd9d4aeccbc1d92b/ss_f8480389d1d4f21b20f8a588bd9d4aeccbc1d92b.600x338.jpg?t=1796292114"
+        },
+        {
+          "name": "繁體中文 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/91cfdc14c73381a5d12525f5adfbf7763ae779e3/ss_91cfdc14c73381a5d12525f5adfbf7763ae779e3.600x338.jpg?t=1796292114"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateBasis": "Steam 修订110发布回执及十语公开媒体核对",
+      "status": "已发布 · 历史版本",
+      "group": "详情页图片",
+      "id": "steam-store-detail-gif-20261203-r110",
+      "title": "Steam 详情页动图 · 修订110",
+      "category": "封面与视觉",
+      "summary": "十语更新第 03、04、05 节详情页动图，共 30 个。",
+      "body": "这是 2026-12-03 修订110的历史画面；其中开箱演示已被后续出货版本更新。",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/034611276852aea5502386dc44369ae23f27368f/ss_034611276852aea5502386dc44369ae23f27368f.600x338.jpg?t=1796292114",
+      "files": [
+        {
+          "name": "Português do Brasil · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/01ad48b2bfd21fc3dfc8578f7dbe63d4.webm?t=1796292114"
+        },
+        {
+          "name": "English · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/cabf49ce291ddc4114ebbaddf5cb676a.webm?t=1796292114"
+        },
+        {
+          "name": "Français · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/f8ac40ce41b8147ff2380875d42f8c35.webm?t=1796292114"
+        },
+        {
+          "name": "Deutsch · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/6e13f4fdf518d7d7ab5aa3d76b623b1f.webm?t=1796292114"
+        },
+        {
+          "name": "日本語 · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/29ebdf299dfd0f00116a45fcd15e7598.webm?t=1796292114"
+        },
+        {
+          "name": "한국어 · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/836dd230bdcd7f39633426751db519da.webm?t=1796292114"
+        },
+        {
+          "name": "Русский · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/b0a7d64275c01b6d5a4c3b789a8cd77a.webm?t=1796292114"
+        },
+        {
+          "name": "简体中文 · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/27b1b39917da7d42439ebd68e587bee9.webm?t=1796292114"
+        },
+        {
+          "name": "Español · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/5e611008eadbe8551986ed6f9b407c04.webm?t=1796292114"
+        },
+        {
+          "name": "繁體中文 · 第 03 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/ca5af5e58fc673f958902de5f72f6a1f.webm?t=1796292114"
+        },
+        {
+          "name": "Português do Brasil · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/15f3e779265c1e48f2b218fa59aaba2e.webm?t=1796292114"
+        },
+        {
+          "name": "English · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/484653f9bd58874dcbb970c0dd43a0d1.webm?t=1796292114"
+        },
+        {
+          "name": "Français · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/3e3e518a09f337a7f0ca49f1998b552b.webm?t=1796292114"
+        },
+        {
+          "name": "Deutsch · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/8cd1347383ac8bbdc9843728450cfe76.webm?t=1796292114"
+        },
+        {
+          "name": "日本語 · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/d10abcf1184a95b29bc0a1f52ac12491.webm?t=1796292114"
+        },
+        {
+          "name": "한국어 · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/2ae576b72ff6dd8713adc2e0bd7e7596.webm?t=1796292114"
+        },
+        {
+          "name": "Русский · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/0d890e4f963d13513f9f33c67a043b36.webm?t=1796292114"
+        },
+        {
+          "name": "简体中文 · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/943a172986120d58d7ea754314d93a60.webm?t=1796292114"
+        },
+        {
+          "name": "Español · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/2445bdfcbd592bdff14fb501ad9d5750.webm?t=1796292114"
+        },
+        {
+          "name": "繁體中文 · 第 04 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/b3b027566b6512e16ee995818cd003a7.webm?t=1796292114"
+        },
+        {
+          "name": "Português do Brasil · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/f1706012cec0afb13f1dfe888144bc1d.webm?t=1796292114"
+        },
+        {
+          "name": "English · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/fc6372195ea966d07b0e450bd0f2ddde.webm?t=1796292114"
+        },
+        {
+          "name": "Français · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/a00baeabc1b8fd2d0408ded00b319280.webm?t=1796292114"
+        },
+        {
+          "name": "Deutsch · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/399b53d8591d77fbb6c262c4f1a3b9c3.webm?t=1796292114"
+        },
+        {
+          "name": "日本語 · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/2f97a450860cf212948b99b964046b17.webm?t=1796292114"
+        },
+        {
+          "name": "한국어 · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/014ed9b2de3354a29a99c2ffd521b6c2.webm?t=1796292114"
+        },
+        {
+          "name": "Русский · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/c691c08d53f3220e140ebaff4b5aa49f.webm?t=1796292114"
+        },
+        {
+          "name": "简体中文 · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/12d498c98dceb8dd2bf5dd93530500c1.webm?t=1796292114"
+        },
+        {
+          "name": "Español · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/9b3265a5823487b272a4d713593778b3.webm?t=1796292114"
+        },
+        {
+          "name": "繁體中文 · 第 05 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/c78398b5eefa0ec8fca0fc999bb9d4f4.webm?t=1796292114"
+        }
+      ]
     }
   ]
 }
