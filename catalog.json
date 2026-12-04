@@ -23862,6 +23862,45 @@
           "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/c78398b5eefa0ec8fca0fc999bb9d4f4.webm?t=1796292114"
         }
       ]
+    },
+    {
+      "id": "steam-store-spirit-gif-20261205-r115",
+      "title": "Steam 详情页守护灵动图 · 修订115",
+      "category": "封面与视觉",
+      "group": "详情页图片",
+      "date": "2026-12-05",
+      "dateBasis": "Steam 修订115发布回执及五语公开播放核对",
+      "status": "已发布",
+      "summary": "德文、法文、西班牙文、巴西葡萄牙文和俄文的第 07 节动图更新为各语言实机画面。",
+      "body": "五种语言的守护灵段落从共用英文画面更新为对应语言画面；其他语言及详情页段落保留。",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/034611276852aea5502386dc44369ae23f27368f/ss_034611276852aea5502386dc44369ae23f27368f.600x338.jpg?t=1796292114",
+      "files": [
+        {
+          "name": "Deutsch · 第 07 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/d742b494e19273812db67db69adb9a51.webm?t=1796422874"
+        },
+        {
+          "name": "Français · 第 07 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/a2e1e9b535e2110a4e09af61e3a3f72c.webm?t=1796422874"
+        },
+        {
+          "name": "Español · 第 07 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/1a1cfb6cbfb7e9cc84e04d3c111ece6f.webm?t=1796422874"
+        },
+        {
+          "name": "Português do Brasil · 第 07 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/6aeb1e5fa0f0e7ca6e29f7e7f75628e9.webm?t=1796422874"
+        },
+        {
+          "name": "Русский · 第 07 节",
+          "type": "video",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/extras/016435720c621d1b37c653cbdeed338e.webm?t=1796422874"
+        }
+      ]
     }
   ]
 }
