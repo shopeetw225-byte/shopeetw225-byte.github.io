@@ -23975,6 +23975,192 @@
           "status": "已发布"
         }
       ]
+    },
+    {
+      "id": "steam-store-media-20261206-r117",
+      "title": "Steam 商店宣传片与截图 · 修订117",
+      "category": "宣传视频",
+      "group": "Steam 视频",
+      "date": "2026-12-06",
+      "dateBasis": "Steam 修订117发布和十语公开播放、截图核对回执",
+      "status": "已发布 · 十种语言",
+      "summary": "更新第二支宣传片，以及十语第 03、06 张商店截图。",
+      "body": "第二支宣传片简体和繁体中文使用中文母版，其他八种语言使用英文母版；十语第 03、06 张截图使用对应语言画面。第一支预告片、正文和详情页动图保持原样。",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/72cb864669e3e87d0e68212b1b751a5680161e84/ss_72cb864669e3e87d0e68212b1b751a5680161e84.1920x1080.jpg?t=1796518635",
+      "files": [
+        {
+          "name": "简体中文／繁體中文 · 第二支预告片",
+          "type": "video",
+          "url": "assets/steam-r117-pv-zh.mp4"
+        },
+        {
+          "name": "English／其他八种语言 · 第二支预告片",
+          "type": "video",
+          "url": "assets/steam-r117-pv-en.mp4"
+        },
+        {
+          "name": "简体中文 · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/72cb864669e3e87d0e68212b1b751a5680161e84/ss_72cb864669e3e87d0e68212b1b751a5680161e84.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "简体中文 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/8d83658bac2151092d697274985552eb1d1cf05f/ss_8d83658bac2151092d697274985552eb1d1cf05f.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "繁體中文 · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/c9b02f69e7cf491e9418ee7a5c50e22ab5674e0f/ss_c9b02f69e7cf491e9418ee7a5c50e22ab5674e0f.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "繁體中文 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f0e8d17de8c75aa841c300823764909bb8dd6b36/ss_f0e8d17de8c75aa841c300823764909bb8dd6b36.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "English · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/f8a9f5a760bbe06db27476e9523150fea485e7f2/ss_f8a9f5a760bbe06db27476e9523150fea485e7f2.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "English · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/1e586dfe7e1fe41f9f17a7fea208be001b10f6e6/ss_1e586dfe7e1fe41f9f17a7fea208be001b10f6e6.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "日本語 · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/4361d595c1888ed69b4c8d33e268f10d628bd272/ss_4361d595c1888ed69b4c8d33e268f10d628bd272.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "日本語 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/eabbb262e1c851f9038b4ab6ec29563430fa0c73/ss_eabbb262e1c851f9038b4ab6ec29563430fa0c73.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "한국어 · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/9748031b84098fae73c583d0143e8c396d5dbb7e/ss_9748031b84098fae73c583d0143e8c396d5dbb7e.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "한국어 · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/41e381f0258de093ad7a978a707cb754870a4c38/ss_41e381f0258de093ad7a978a707cb754870a4c38.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Deutsch · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/8bb525c339470accd06da5bc4ae8cca9d1880063/ss_8bb525c339470accd06da5bc4ae8cca9d1880063.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Deutsch · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/3af622828beded5ee768aaaa6a020782b3769713/ss_3af622828beded5ee768aaaa6a020782b3769713.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Français · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/a19c05f8fc54e543838d94dabf38850ae5e7fcbd/ss_a19c05f8fc54e543838d94dabf38850ae5e7fcbd.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Français · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/431712892a4eb671ca984e540390c0b156f715ba/ss_431712892a4eb671ca984e540390c0b156f715ba.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Español · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/32d816f3730f4f3bf0e76e13c66865a3b0e1bb43/ss_32d816f3730f4f3bf0e76e13c66865a3b0e1bb43.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Español · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/d116da4220c8963ff41838c7f8c29b8d5324afc6/ss_d116da4220c8963ff41838c7f8c29b8d5324afc6.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Português do Brasil · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/ffea9ae30e1d0fbe09f54072c63149d548a4ec25/ss_ffea9ae30e1d0fbe09f54072c63149d548a4ec25.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Português do Brasil · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/7cb2528c2854bfe078ff883529332cb4a4c6557b/ss_7cb2528c2854bfe078ff883529332cb4a4c6557b.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Русский · 截图 03",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/e359b9d02d08f09cd2d6d1fd3d60b10baf9300eb/ss_e359b9d02d08f09cd2d6d1fd3d60b10baf9300eb.1920x1080.jpg?t=1796518635"
+        },
+        {
+          "name": "Русский · 截图 06",
+          "type": "image",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855890/b301a510e26c46852d49c3c05bf1b5a164fa9704/ss_b301a510e26c46852d49c3c05bf1b5a164fa9704.1920x1080.jpg?t=1796518635"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Steam · 简体中文",
+          "url": "https://store.steampowered.com/app/4855890/?l=schinese",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 繁體中文",
+          "url": "https://store.steampowered.com/app/4855890/?l=tchinese",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · English",
+          "url": "https://store.steampowered.com/app/4855890/?l=english",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 日本語",
+          "url": "https://store.steampowered.com/app/4855890/?l=japanese",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · 한국어",
+          "url": "https://store.steampowered.com/app/4855890/?l=koreana",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Deutsch",
+          "url": "https://store.steampowered.com/app/4855890/?l=german",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Français",
+          "url": "https://store.steampowered.com/app/4855890/?l=french",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Español",
+          "url": "https://store.steampowered.com/app/4855890/?l=spanish",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Português do Brasil",
+          "url": "https://store.steampowered.com/app/4855890/?l=brazilian",
+          "date": "2026-12-06",
+          "status": "已发布"
+        },
+        {
+          "platform": "Steam · Русский",
+          "url": "https://store.steampowered.com/app/4855890/?l=russian",
+          "date": "2026-12-06",
+          "status": "已发布"
+        }
+      ]
     }
   ]
 }
