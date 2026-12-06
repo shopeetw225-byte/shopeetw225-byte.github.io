@@ -24161,6 +24161,135 @@
           "status": "已发布"
         }
       ]
+    },
+    {
+      "id": "hero-montage-20261201",
+      "title": "英雄剪辑 · 22位英雄",
+      "category": "宣传视频",
+      "group": "平台视频",
+      "date": "2026-12-01",
+      "dateBasis": "B站及 YouTube 公开记录",
+      "summary": "《放置事务所》22位英雄剪辑。",
+      "body": "英雄剪辑独立归档。",
+      "files": [
+        {
+          "name": "英文横屏压缩预览",
+          "type": "video",
+          "url": "assets/hero-montage-20261201-preview.mp4",
+          "source": "视频制作/其他/游戏英雄/成片/英文横屏版_英雄剪辑.mp4"
+        }
+      ],
+      "cover": "assets/hero-montage-20261201-poster.jpg",
+      "platformLinkKey": "hero-montage-20261201",
+      "links": [
+        {
+          "platform": "B站",
+          "url": "https://www.bilibili.com/video/BV1Mv1azBEti/",
+          "date": "2026-12-01",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "抖音",
+          "url": "https://www.douyin.com/video/7714265038592199986",
+          "date": "2026-12-01",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "小红书",
+          "url": "https://www.xiaohongshu.com/user/profile/69b258e9000000003402db68/6b0e935500000000290274d8?xsec_token=ABzK3_y1xz8YUZSqzqbo5gUx3liAioVlNGaCRq0bRy5KU=&xsec_source=pc_user",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=SB2ynVviVX4",
+          "date": "2026-12-01",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/Feng21671868/status/2127696513493274768",
+          "date": "2026-12-01",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "Threads",
+          "url": "https://www.threads.com/@wtty2252026/post/DgZk_b_jxMQ",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        }
+      ],
+      "source": "视频制作/其他/游戏英雄/成片/英文横屏版_英雄剪辑.mp4",
+      "sourceSha256": "e1154e463b26535756610d68f2ffb1c600bbd3738cc5b08939e73f8fa2c88e63"
+    },
+    {
+      "id": "platform-launch-pv-20261203",
+      "title": "正式版宣传 PV",
+      "category": "宣传视频",
+      "group": "平台视频",
+      "date": "2026-12-03",
+      "dateBasis": "B站公开作品发布日期",
+      "summary": "《放置事务所》正式版宣传片。",
+      "body": "平台发布版本的压缩预览。",
+      "files": [
+        {
+          "name": "简中横屏压缩预览",
+          "type": "video",
+          "url": "assets/platform-launch-pv-20261203-preview.mp4",
+          "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4"
+        }
+      ],
+      "cover": "assets/platform-launch-pv-20261203-cover.jpg",
+      "platformLinkKey": "platform-launch-pv-20261203",
+      "links": [
+        {
+          "platform": "B站",
+          "url": "https://www.bilibili.com/video/BV1ThkrzHEEg/",
+          "date": "2026-12-03",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "抖音",
+          "url": "https://www.douyin.com/video/7715012179870698787",
+          "date": "2026-12-03",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "小红书",
+          "url": "https://www.xiaohongshu.com/user/profile/69b258e9000000003402db68/6b113aa9000000002903d54e?xsec_token=AB8SU285k4B0bR9WrAwRAQkl7WljNfPyM6vCxLGAdZ-IQ=&xsec_source=pc_user",
+          "date": "2026-12-03",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=jvamdgUTll0",
+          "date": "2026-12-03",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/Feng21671868/status/2128425740156961052",
+          "date": "2026-12-03",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        },
+        {
+          "platform": "Threads",
+          "url": "https://www.threads.com/@wtty2252026/post/DgeznDOCZgc",
+          "status": "已公开",
+          "source": "本人账号公开作品核查"
+        }
+      ],
+      "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
+      "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
     }
   ]
 }

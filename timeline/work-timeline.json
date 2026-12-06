@@ -2221,6 +2221,18 @@
       "category": "Steam商店",
       "text": "更新第二支宣传片及十语两张商店截图。",
       "url": "/?work=steam-store-media-20261206-r117"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "视频发布",
+      "text": "发布英雄剪辑。",
+      "url": "/?work=hero-montage-20261201"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "视频发布",
+      "text": "发布正式版宣传片。",
+      "url": "/?work=platform-launch-pv-20261203"
     }
   ]
 }
