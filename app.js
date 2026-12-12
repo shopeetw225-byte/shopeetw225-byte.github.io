@@ -22,7 +22,7 @@ let creatorCount=null;
 let data,category='工作记录',group='',view='grid',query='',order='desc';
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
 const date=s=>s?s.replaceAll('-','.'):'日期待核';
-const byDate=(a,b,asc=false)=>(!a.date)-(!b.date)||(!a.date&&!b.date?0:asc?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
+const byDate=(a,b,asc=false)=>(!a.date)-(!b.date)||(!a.date&&!b.date?0:(asc?1:-1)*((a.date||'').localeCompare(b.date||'')||((a.publishedAt&&b.publishedAt)?a.publishedAt.localeCompare(b.publishedAt):0)));
 const routes={'工作记录':'work-log','全部作品':'all','宣传视频':'videos','封面与视觉':'visuals','Steam 公告':'announcements','文案':'copy','推广合作':'creators','海外宣发平台':'overseas-platforms','宣传相关事项':'promotion-notes','方案与记录':'plans'};
 function setCategory(c){category=c;group='';view=c==='宣传视频'?'episodes':'grid';if(c==='宣传视频')group='平台视频';query='';$('#search').value='';document.body.classList.remove('nav-open');$('#menu-toggle').setAttribute('aria-expanded','false');render();$(c==='推广合作'?'#creator-workspace':c==='工作记录'?'#work-log':'#collection').scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#'+routes[c])}
 function setGroup(g){group=g;view='grid';render();$('#collection').scrollIntoView({behavior:'smooth',block:'start'})}
