@@ -1,0 +1,72 @@
+v1.0.5 Update — More Gear Drops, Hero Reset, Steam Guardian Spirits In-Game
+发布日期：2026-12-05 11:47（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438412334?l=german
+
+Hello, Agency Directors!
+
+Thank you for all the feedback since launch. v1.0.5 also includes everything from v1.0.3. The highlights: idle looting feels better, you can redo a hero you built the wrong way, and your saves are safer.
+
+[h2]✨ What's New in v1.0.5[/h2]
+[list]
+[*][b]More gear drops[/b]: Gear drops are greatly increased while the game is open and running chained battles.
+[*][b]Hero Reset[/b]: A new [b]Reset[/b] button at the bottom of the hero Overview tab. It unequips all of that hero's gear and returns their hero level and skill levels to the start. It refunds [b]100%[/b] of the resources you actually spent on that hero, including their Exclusive Weapon. Heroes on a dispatch must come back before they can be reset.
+[*][b]Steam Guardian Spirits in-game[/b]: The three Steam Guardian Spirits can now be brought in from your Steam inventory once the Guardian Spirit system unlocks at Stage 200. Each save can hold one of each. Duplicates add copies that you turn into [b]Imprints[/b] on the Guardian Spirit page, up to 10, with each one making the spirit stronger. Imprinting costs no in-game currency.
+[*][b]Save safety[/b]: Fixed a problem where an error during startup could overwrite your save with a blank fortress. A blank new game can no longer replace a save that has progress.
+[*][b]Steam tab[/b]: Fixed "Bring into Game" (single or multi-select) and "Retry" being rejected, or bringing in 0 items, when another Steam request was in flight. They now wait for that request to finish first.
+[/list]
+
+[h2]🎁 New Player Gift[/h2]
+[list]
+[*]Get [b]20 Supply Crates[/b] the first time you enter the game (once per account). Existing players receive them too.
+[/list]
+
+[h2]📦 Supply Crates & Steam Items[/h2]
+[list]
+[*]Crate odds adjusted: the three Guardian Spirits have left the crate pool, and Steam Heroes and set pieces now drop more often.
+[*]Duplicate Steam Heroes and gear now become [b]Tokens[/b] you can imprint yourself at the Forge (with a guided first imprint).
+[*]Unboxing results now list everything you received, including auto-collected common gear, one card per item instead of "×N".
+[*]With more than 10 crates, you can now [b]Open 10[/b] at once.
+[*]New [b]Unboxing Log[/b] tab: see what every batch of crates gave you.
+[*]Fixed the brief "Opened 0 crates" flash when opening.
+[/list]
+
+[h2]🧭 Tutorial[/h2]
+[list]
+[*]"Skip Tutorial" moved to the top-right corner and now asks for confirmation.
+[*]Steps you've already done are no longer re-taught, and the guide no longer points at buttons you can't use.
+[*]The guiding hand backs off: click elsewhere to dismiss it; it reminds you again after a pause, at most 3 times per step.
+[*]The tutorial no longer asks you to spend resources.
+[*]Story scenes are now off by default and can be turned on in Settings.
+[/list]
+
+[h2]⚔️ Combat & Balance[/h2]
+[list]
+[*]"Recommended Lineup" now picks one hero for each of the four roles, then by power, for a more balanced team.
+[*]Per-turn Morale cap raised.
+[*]The signature dispel of five Berserker / Warlock heroes now hits all enemies.
+[*]Hero skill descriptions now show the same trigger counts as actual combat.
+[*]Market: Chapter Material sell price reduced to one quarter.
+[/list]
+
+[h2]🛠 UI & Controls[/h2]
+[list]
+[*]Research Line page: new [b]Cancel Queue[/b] button with a full refund.
+[*]Hero skill tab: new [b]Skill Range[/b] button showing ally/enemy grid coverage.
+[*]"Possible Drops" on the Campaign map is now always visible.
+[*]Battle reports, rating conditions and idle conditions have been rewritten for clarity.
+[/list]
+
+[h2]🐞 Bug Fixes[/h2]
+[list]
+[*]Fixed two mini-window freezes (empty-lineup battle; shrinking to the mini-window during a tutorial dialog).
+[*]When chained battles stop in the mini-window, its frame now pulses so it's not mistaken for a freeze.
+[*]Fixed the battle mini-window disappearing when dragged.
+[*]Fixed a half-second hitch on the first tab click after returning from idle.
+[*]Fixed the screen freezing when rapidly queuing research or completing multiple levels at once in the Academy.
+[*]Fixed unresponsive Tavern recruit, one-click dispatch and commission board buttons.
+[*]Fixed a brief stutter after ultimate skills.
+[*]Fixed long item names disappearing from the Market list.
+[/list]
+
+Questions or issues? Let us know in the discussion forums — we read everything!
+Happy looting 🏰

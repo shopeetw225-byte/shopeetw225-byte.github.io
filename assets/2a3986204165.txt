@@ -1,0 +1,61 @@
+v1.0.9 Update: No More Weekly Crafting Limit, Pity Page Redesign
+发布日期：2026-12-10 16:06（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504123982?l=english
+
+[h2]Crafting & Gear[/h2]
+[list]
+[*]Crafting no longer has a weekly limit and now costs gold, Crystal Ore and salvage materials. Your first craft during the tutorial is free.
+[*]The warehouse has been redesigned: tick gear to salvage directly, or salvage in one click by conditions. Steam gear now has its own background color.
+[*]The auto-salvage threshold now rises together with the minimum drop grade. Gear of the stage's highest grade is never salvaged.
+[*]Auto Loadout target window redesigned: pick a set on the left, and see the result live on the right.
+[*]The Exclusive Gear upgrade popup now shows the actual cost.
+[*]The equipment drawer opens faster. Fixed when explanations for greyed-out buttons appear on the equipment page.
+[*]Crafting now lets you switch heroes to check suitability.
+[*]Equipment page: slots show their grade, tools are grouped into a list panel, and the two salvage buttons are now separate.
+[*]The six gear slots on the hero page now use the warehouse tile style and show their Sigils level.
+[/list]
+[h2]Steam Gear[/h2]
+[list]
+[*]New: [b]Refining.[/b] Spend Refining Stones and gold on a Steam set piece to reroll its sub-stats, then switch between results freely. Refining Stones will be added to Steam Supply Boxes later; we'll announce it when they arrive.
+[*]Steam set pieces gain an extra sub-stat at the 10th seal.
+[*]When sealing, you can now tick other Steam pieces of the same model as material.
+[*]The Steam tab now refreshes your inventory automatically.
+[*]"Steam Market" has moved to the top right of the Steam tab, and Supply Box tiers now update right away.
+[/list]
+[h2]Pity & Named Dispatch[/h2]
+[list]
+[*]The Armory "Pity" page has been redesigned: see every pity track on one page, and how many more drops until each guaranteed one.
+[*]Changing your named target now uses a long scroll that slides out from the right, and set entries show their set effects.
+[*]The Named Dispatch plaque has moved to the Pity page. The tavern's pity card now takes you straight to the Pity page.
+[*]On Normal-tier maps, "Possible drops" now correctly shows the piece you named (this was only a display error; actual drops were always correct).
+[*]Tidied up the ordering and line wrapping of the Named Dispatch scroll.
+[*]In an era's "Possible drops", your named piece now has a red-ringed badge and updates as soon as you change your named target.
+[/list]
+[h2]Combat & Balance[/h2]
+[list]
+[*]All healers now give the whole team damage reduction for the first round at the start of battle.
+[*]Raised the allied speed cap.
+[*]Idle gold no longer depends on battle speed, and maps now show your idle income per hour.
+[*]Tavern dispatches now give far more Legend Recruit Coupons. Even after you've recruited every hero, you keep getting them as long as any seal still has coupons unpaid.
+[*]Fixed units summoned mid-battle being untouchable and the battle never ending.
+[*]The Ironhive Forge-King no longer summons Iron Bees.
+[*]Easy tier: enemies from Stage 1001 onward have more HP, rising toward the end. Idle farming is not affected.
+[*]Hard tier now unlocks all ten eras at once after you clear main Stage 2000.
+[*]Auto-advance now moves on to the next era after finishing one.
+[*]Heroes with all seals complete now cost less to deploy.
+[*]Fixed the gold calculation when replaying the final stage.
+[/list]
+[h2]Interface[/h2]
+[list]
+[*]Guardians page redesigned: the deploy bar is removed, deployed Guardians get a wax seal, and the portrait is bigger. Removed the Guardians red dot.
+[*]Added a Guardian frame to the formation screen.
+[*]The "Idle Finds" plaque at the top right of the battle page now uses item tiles with rarity backgrounds.
+[*]Unified the style of selected buttons and tidied up vertical title layouts. The research slip now only appears on the Fortress page.
+[*]Wild Spirit Eggs now work the same way as Wild Tokens.
+[*]Tidied up the wording on the 5-star seal card.
+[*]The research slip can now be closed.
+[/list]
+[h2]Performance[/h2]
+[list]
+[*]Faster opening and switching on several screens.
+[/list]

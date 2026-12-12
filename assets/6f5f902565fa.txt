@@ -1,0 +1,42 @@
+El Mercado abre antes: las Cajas de suministros caen desde la etapa 1
+发布日期：2026-12-03 12:33（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411291?l=spanish
+
+[b]Es importante, así que lo digo tres veces: ¡El progreso de la demo no pasará al juego completo! ¡El progreso de la demo no pasará al juego completo! ¡El progreso de la demo no pasará al juego completo![/b]
+
+¡Hola a todos! Soy Juanmao.
+
+¡El juego completo sale hoy a las 11:00 (CET)! Con el juego completo se abre el Mercado de la Comunidad de Steam~ Si tienes alguna idea sobre el Mercado, déjala en los comentarios.
+
+Antes del lanzamiento cambié una cosa del Mercado. Muchos lo han preguntado, así que lo explico todo aquí.
+
+[h3][color=yellow]Qué cambia[/color][/h3]
+
+Tras lo que hablamos ayer: antes, los objetos de Steam intercambiables solo empezaban a caer a partir de la etapa 800. Ahora las Cajas de suministros empiezan a caer en cuanto superas la etapa 1, así que si quieres comprar un héroe en el Mercado desde el principio, no tienes que esperar.
+[img]https://clan.fastly.steamstatic.com/images/46216320/98fca710f5717f33d975e11a1fdef95ecea24842.png[/img]
+
+[h3][color=yellow]Cómo caen[/color][/h3]
+
+Las Cajas de suministros caen según el tiempo real de juego, más o menos una cada media hora y con un límite en el servidor, aunque solo dejes el juego abierto. Casi todo lo que abres es equipo de suministro que entra directamente en el juego; los objetos intercambiables como héroes y piezas de conjunto son raros. Con esos, tú decides si los metes en el juego, y lo que no metas se puede poner en el Mercado. Las etapas del principio y del final dan más o menos la misma calidad, y las etapas no cambian lo fuertes que son los héroes.
+[img]https://clan.fastly.steamstatic.com/images/46216320/035932bbf4cdab5e35d25911a2898ee6e3c4698e.png[/img]
+
+[h3][color=yellow]Sobre las herramientas de trampas[/color][/h3]
+
+[list]
+[*]Los objetos de Steam están en los servidores de Steam. Las herramientas de trampas no pueden crearlos ni duplicarlos.
+[*]Las caídas van por tiempo real y tienen un límite en el servidor, así que acelerar el juego no hace que caigan más rápido.
+[*]Meter un objeto en el juego lo confirma el servidor: el mismo objeto no se puede usar en el juego y vender a la vez.
+[*]Cambiar el oro o los recursos de tu propia partida solo te afecta a ti. Nunca se convierte en objetos intercambiables ni afecta a otros jugadores ni al Mercado.
+[*]Todos los objetos del Mercado salen de jugar con normalidad.
+[*]Las partidas con herramientas de trampas no pueden participar en la Arena ni en las clasificaciones, y tendrán el intercambio limitado, así que si quieres competir, no las uses.
+[/list]
+Sigue siendo sobre todo un juego para un jugador. Lo que puedo hacer es que el equipo no se pueda duplicar y que no afecte a nadie más. Si ves algo raro, avísame y lo revisaré.
+[img]https://clan.fastly.steamstatic.com/images/46216320/5256d06d66c50dc5bb7a2ce2991e91ac3a3efd76.png[/img]
+
+¿Quieres algún modo de juego nuevo o hay algo incómodo? Cuéntamelo en los comentarios o en Discord; lo leo todo.
+
+[color=lightblue]También puedes unirte a nuestro [url=https://discord.gg/uEwdWz2h62]Discord[/url].[/color]
+
+¡Nos vemos hoy a las 11:00 (CET) en el juego completo!
+
+[url=https://store.steampowered.com/app/4855890/]Página del juego completo[/url]

@@ -1,0 +1,199 @@
+O que vem por aí em Idle Agency, e como cheguei até aqui
+发布日期：2026-12-12 12:54（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125379?l=brazilian
+
+Queridos acionistas, eu sou o Juanmao
+
+No anúncio da primeira semana os planos ficaram bem curtos, então desta vez fiz um anúncio separado para contar tudo com mais detalhe
+Além disso, fazia tempo que eu queria agradecer vocês direito, e aproveitar para contar por que fiz este jogo e como ele foi saindo aos pouquinhos
+Ficou meio comprido, leiam só as partes que interessarem
+
+[h2][color=yellow]1. Primeiro, obrigado[/color][/h2]
+Do lançamento em 3 de dezembro até agora, foram mais de 3000 cópias vendidas, e para um iniciante como eu fazendo o primeiro jogo, é um número que eu nem imaginava
+Antes do lançamento eu não tinha segurança nenhuma, no pior cenário quase ninguém compraria e pelo menos eu teria feito um jogo para deixar rodando no idle (no máximo eu jogo sozinho ==)
+
+Fazer jogo é passar quase o tempo todo na frente do computador, escrever um pouco, deixar no idle um tempinho, mudar mais um pouco, e às vezes eu ia até meia-noite sem saber se alguém ia jogar aquilo
+Em 8 de outubro saiu a Demo, e a primeira vez que vi desconhecidos jogando o meu jogo, e ainda discutindo na comunidade como montar a formação, foi uma sensação muito estranha, como se o jogo finalmente não fosse só coisa minha
+Quanto mais perto da versão completa, mais nervoso eu ficava. Na noite antes do lançamento quase não dormi, pensando se ia dar algum problemão (e deu mesmo 233333)
+Em 3 de dezembro a versão completa saiu, fiquei no painel atualizando sem parar, e quando o primeiro pedido entrou eu fiquei paralisado
+[img]{STEAM_CLAN_IMAGE}/46216320/1f3af436842f2051cda6c85ced9a7131c31b5a3a.png[/img]
+Aí os problemas foram aparecendo um atrás do outro, a arte virando quadrados brancos em alguns PCs, o tutorial ainda obrigatório, e naqueles dias eu fiquei muito aflito, com medo de que a primeira impressão de todo mundo fosse que o jogo era malfeito (＞﹏＜)
+No caminho encontrei muitos problemas e caí em muitas armadilhas (enxuga as lágrimas), mas finalmente está começando a ficar apresentável
+
+Desde o lançamento a comunidade não parou, gente reportando bug, gente dando sugestão, gente perguntando como montar a formação e como equipar
+[img]{STEAM_CLAN_IMAGE}/46216320/69d5bd4add3797aa92a4b22cebb61dd54f1ccb81.png[/img]
+Naqueles dias eu basicamente corrigia enquanto lia a comunidade, e mal soltava uma versão já chegavam problemas novos. Fiquei tão ocupado que muita mensagem ficou sem resposta (juro que não estava ignorando ninguém de propósito 0.0), então desde já peço desculpas
+
+Tem muita gente para agradecer
+Obrigado a cada acionista que comprou o jogo, por apoiar com dinheiro um jogo feito com IA por um autor iniciante (obrigado por não torcerem o nariz)
+Obrigado aos acionistas que reportaram bugs na comunidade, muitos problemas eu sozinho nunca ia achar testando, só fiquei sabendo o que estava quebrado porque vocês me contaram
+Obrigado aos acionistas que deixaram análise positiva, ver gente com mais de cem horas, mais de duzentas horas, me emocionou de verdade
+E obrigado também a quem deixou análise negativa, li cada uma. O salto de dificuldade, caixas de suprimentos dando coisa inútil, usar sempre os mesmos heróis, descrições de itens que ninguém entende, tudo isso virou a minha lista de mudanças (e a lista só cresce ==)
+E obrigado aos amigos que vieram ajudar. Fazer jogo sozinho não é nada fácil, e no que eu não dava conta chamei amigos para dar uma força, sem eles eu não teria aguentado esta semana
+
+[h2][color=yellow]2. Planos[/color][/h2]
+Esta parte tem dois blocos, o que com certeza vai ser feito fica em Prévia, e o que ainda estou pensando fica em Cronograma
+
+[h3][color=yellow]Prévia[/color][/h3]
+① Grau Pesadelo, uma linha de fases mais difícil que o Grau Difícil
+② Arena, sua formação contra as de outros acionistas
+③ Torre de Desafios, um desafio andar por andar separado da linha principal
+④ Sistema de tenentes
+⑤ Mais equipamentos e heróis vão continuar chegando
+
+Abaixo eu falo um pouco mais de cada um, quase tudo já está sendo feito na versão de desenvolvimento (é bastante falatório, aguentem aí kkkk)
+Já aviso, vou continuar mudando e pensando, e no lançamento pode não ficar assim, vejam como uma direção
+Tudo isso só vai sair na versão completa, a Demo não vai ter, e na versão completa ainda não está ativado, vai sair quando estiver pronto e testado
+
+[color=yellow]Grau Pesadelo[/color]
+Hoje, na placa de troca de grau do mapa do capítulo, o espaço do Pesadelo está trancado e diz Em breve, é exatamente isso que ele está esperando (só mais um pouquinho, já estou fazendo 0.0)
+Pesadelo é mais um grau acima do Grau Difícil, e assim como o Grau Difícil tem a sua própria linha de progresso, é preciso subir desde a primeira fase, uma por uma. Ao vencer o trecho Pesadelo no Desafio da era, o Pesadelo daquela era é liberado
+[img]{STEAM_CLAN_IMAGE}/46216320/df5b2d277f536d2fa359b87f848ecd612f958966.png[/img]
+Desta vez a dificuldade sobe de outro jeito, a vida dos inimigos não fica só empilhando, agora cada batalha traz dois problemas ao mesmo tempo, por exemplo um grupo fraco contra dano físico e outro fraco contra magia, e ainda é preciso levar penalidades suficientes para os dois grupos, então uma formação só dificilmente dá conta de tudo
+No Pesadelo a Moral não volta sozinha a cada turno, o especial tem que ser conquistado na luta, e o controle em área no Pesadelo só controla um alvo, então segurar o campo inteiro com um combo de controle vai ser mais difícil (galera do controle, não me xinguem ainda 0.0)
+Cada fase do Pesadelo, igual à linha principal e ao Grau Difícil, tem avaliação de C a SSS, e SSS só se terminar em um turno. Cada capítulo também tem marcos, e juntando avaliação suficiente dá para pegar uma recompensa única
+Concluindo todo o Grau Difícil, o multiplicador da renda do farm chega hoje no máximo a quatro vezes, e concluindo todo o Pesadelo vai subir para seis vezes, como um pequeno prêmio para quem concluir
+Ele continua trancado porque nos testes ficou fácil demais, e eu não queria que vocês pegassem as recompensas da 1ª vitória numa versão muito frouxa. A dificuldade do Pesadelo vou medir quando os tenentes estiverem prontos e as equipes de vocês mais fortes, por isso ele vem depois dos tenentes
+
+[color=yellow]Sistema de tenentes[/color]
+Os tenentes abrem depois de vencer a fase 2000 da linha principal. Cada herói de cinco estrelas em campo pode levar um tenente, no máximo dez por equipe, e o protagonista não leva tenente nem vira tenente
+Tenente é um herói que não está em campo naquela equipe, e os de cinco estrelas e os heróis Steam também podem ser
+O tenente não entra em campo, não ocupa espaço e não apanha, e conforme a sua Patente passa parte dos atributos base para quem o leva. Com Patente baixa passa um pouco mais da metade, com Patente alta um pouco mais de quatro quintos, a vida conta só sete décimos e a velocidade não é passada
+Com o tenente na Patente 10 ou mais, o titular ainda pode pegar emprestada uma das passivas pessoais dele, com dois quintos do efeito. Habilidade exclusiva, aura, arte inicial e afins não são emprestadas
+O custo de um tenente conta pela metade, arredondando para baixo. Custo quatro vira dois, custo três e dois viram um, e quem custa um sai de graça como tenente. O custo dos tenentes entra junto com o dos heróis em campo no teto de custo
+Ou seja, tenente não precisa ser treinado à parte, não tem material novo nem equipamento exclusivo, a força depende de quanto você já treinou aquele herói, e os heróis que você treinou e nunca entravam em campo finalmente servem para alguma coisa (pessoal do banco, hora de trabalhar)
+Cada uma das cinco formações tem os seus, resetar um herói mantém a relação de tenente, os tenentes não geram nenhum item Steam, e dá para preencher tudo sem comprar heróis Steam
+
+[color=yellow]Torre de Desafios[/color]
+A Torre de Desafios é separada da linha principal, uma fase por andar e trinta andares por capítulo. Os primeiros vinte capítulos seguem os temas dos capítulos um a vinte da linha principal, e lugares e chefes que você já viu voltam de outro jeito
+[img]{STEAM_CLAN_IMAGE}/46216320/dc83f875eb2d109c624b10034664fdfb84376440.png[/img]
+A primeira volta tem 600 andares, e depois continua subindo, a torre não tem topo. A altura que você alcança depende da força da sua formação, dá para dizer que é o lugar para ver o quanto você treinou bem
+Todo andar é batalha de chefe, começa com um a quatro inimigos, poucos mas todos duros de derrubar. Cada torre se divide em três trechos, Normal, Difícil e Pesadelo, cada vez mais difíceis, e os trechos de cima trazem problemas como os do Grau Difícil e do Pesadelo
+As recompensas da torre são diferentes das da linha principal. A linha principal dá ouro, experiência, peças de conjunto e materiais de capítulo, a torre não dá nenhuma dessas quatro e em troca dá baús da Torre
+Tem três tipos de baús da Torre, e em cada capítulo cada dez andares dão um tipo. O Baú de Maestria dá experiência de Maestria do conjunto e peças de conjunto daquele capítulo, o Baú de Insígnias dá Insígnias de heróis que você já completou, e o Baú Espiritual dá ovos espirituais e Essência espiritual. Na torre também tem equipamento lendário e Espíritos guardiões lendários exclusivos para farmar
+Dá para subir andares ou ficar parado num andar farmando no idle. Os dez andares onde você para definem qual baú você farma, parecido com a linha principal (cansou de subir, deixa no idle, é jogo idle, né)
+Subindo, se nos andares que não são Muralha a equipe toda sobrevive e termina em três turnos, você pula de uma vez até antes da próxima Muralha. Os andares pulados contam como vencidos e as recompensas da 1ª vitória são dadas, mas baú só sai se você lutar
+Os andares dez, vinte e trinta de cada capítulo são Muralhas, sempre precisam ser lutados de verdade e não dá para pular
+
+[color=yellow]Arena[/color]
+A Arena tem duas divisões. No Ilimitado vale tudo, equipamentos e heróis Steam inclusive, e no Padrão o nível e os equipamentos são igualados num mesmo padrão, então o que conta é a formação e as posições
+[img]{STEAM_CLAN_IMAGE}/46216320/990f8ddcab6ab18f701bde1d128194a3b178bea2.png[/img]
+O fluxo é mais ou menos assim, na página da Arena você escolhe uma formação como defesa, escolhe a divisão e envia, e depois vai procurar adversários
+O Padrão é ranking global, o servidor te dá três adversários conforme a sua posição e você escolhe um, dá para trocar de leva algumas vezes por dia, e não dá para escolher o adversário você mesmo
+O Ilimitado é principalmente para jogar contra amigos, e também dá para escolher gente do Hall da Fama
+E toda semana ainda tem um chefe da arena, todo mundo enfrenta o mesmo chefe com a própria formação e compara a pontuação, e o chefe da arena muda de problema toda semana
+Todas as batalhas são automáticas. Primeiro roda no seu computador para você ver, o resultado fica como pendente, o servidor roda de novo com a mesma formação e a mesma semente, e o que sai de lá é o resultado oficial
+Quem defendeu, na próxima vez que abrir a Arena, vê quem atacou recentemente e se ganhou ou perdeu, e toda batalha pode ser reassistida
+As recompensas são só visuais, títulos, molduras e coisas que não aumentam a força, dadas pela participação, a posição só muda a cor da moldura, não dá recursos nem itens Steam, subir no ranking não te deixa mais forte, e trapacear não traz vantagem nenhuma
+A Arena funciona por temporadas, no fim de cada uma saem molduras e títulos, e o save não é resetado (essa coisa de servidor eu também estou aprendendo enquanto faço)
+
+[color=yellow]Rankings[/color]
+Os rankings acompanham a Arena e a Torre de Desafios, e são várias tabelas diferentes
+Na Arena, o Padrão tem o ranking global, o Ilimitado é mais o ranking de amigos, e ainda tem um Hall da Fama para ver as formações dos outros
+A Torre de Desafios tem o ranking da torre, que mede quem sobe mais alto. São duas tabelas, uma conta tudo e a outra só conta resultados sem itens Steam, e os acionistas que não usam itens Steam têm o mesmo resultado nas duas
+O ranking da torre só reconhece as Muralhas. Ao chegar numa Muralha, o servidor roda a batalha de novo com a mesma formação, e só entra no ranking se ganhar. No mesmo andar, fica na frente quem fez em menos turnos
+Os andares que você sobe offline também contam como subidos, só que para entrar no ranking é preciso esperar a próxima conexão para fazer a certificação pendente, e as certificações têm limite diário
+Cada Muralha também registra um senhor do andar, quem venceu aquele andar em menos turnos. Todo mundo pode ver a formação dele e reassistir para ver como ele fez, e se não quiser mostrar a sua formação dá para desativar
+As posições nos rankings também só mudam a cor da moldura e os títulos, não dão recursos. No fim da temporada só se faz o fechamento, e nem os andares nem os rankings são zerados
+Tudo isso só vale depois que o servidor roda de novo e confirma que está tudo certo, então assim como a Arena ainda está em teste
+
+[color=yellow]Bonecos de treino[/color]
+Os bonecos são um pedacinho que tirei primeiro da Arena. Você bate em bonecos de treino que não revidam, com vida enorme, impossíveis de derrubar
+[img]{STEAM_CLAN_IMAGE}/46216320/595b4df10020baaa9cd15912b12172d1dd6dbc51.png[/img]
+Dá para escolher um, quatro ou doze bonecos, de três tipos, sem defesa, defesa física alta e defesa mágica alta, e toda semana todo mundo bate no mesmo grupo de bonecos
+São sempre dez turnos, e a pontuação é o dano total desses dez turnos
+Serve para testar quanto dano a sua formação realmente faz, se é melhor em alvo único ou em área, se sofre contra defesa física ou mágica alta, um teste e você já sabe, e batendo antes e depois de trocar equipamento ou posição dá para ver a diferença
+Cada combinação pode contar para o ranking ou ser só treino. As que contam têm limite diário, e a página mostra o seu melhor resultado naquela combinação
+Antes da primeira vez aparece um aviso de que a sua formação e os seus equipamentos são enviados para ajustar o balanceamento. Quanto mais vocês baterem, mais base eu tenho para ajustar os números (então quando os bonecos abrirem, por favor vão lá dar umas pancadas kkkk)
+Os bonecos não mostram a batalha, no fim o resultado aparece na mesma página. A página e o servidor já estão sendo feitos, e ainda estão em teste interno
+
+[color=yellow]Mais equipamentos e heróis[/color]
+Vou continuar adicionando equipamentos e heróis, e as formações vão ter cada vez mais combinações possíveis
+Qualquer novidade vai estar nos anúncios de atualização
+
+[h3][color=yellow]Cronograma, vou decidir conforme o andamento[/color][/h3]
+Sistema de gemas, aprimoramento de equipamentos, habilidades de sinergia para alguns heróis de cinco estrelas, evolução própria para o protagonista
+Esses ainda estou pensando, podem não ser feitos, e se vão ser feitos e qual vem primeiro depende de como as coisas forem (não me apressem ainda 233333)
+Refinar equipamentos já saiu primeiro na 1.0.9, as peças de conjunto Steam podem sortear de novo os atributos secundários gastando Pedra de Refino e ouro, e a Pedra de Refino eu pretendo colocar mais para frente nas Caixas de Suprimentos Steam, vou anunciar separado quando abrir
+[img]{STEAM_CLAN_IMAGE}/46216320/db7f33712bc5e5845c5001e2935ad5c4bb6bed70.png[/img]
+Conta nos comentários qual você quer que saia primeiro
+
+[h2][color=yellow]3. Por que fiz este jogo[/color][/h2]
+Eu mesmo jogo muito jogo idle, e gosto principalmente de jogos de progressão com números muito bem desenhados, ver os números subindo aos pouquinhos vicia demais
+Meu passatempo favorito depois do trabalho é deixar algo farmando, antes de dormir deixo o avanço automático ligado, e a primeira coisa que faço ao acordar é ver até qual fase chegou
+[img]{STEAM_CLAN_IMAGE}/46216320/d56c545f94d041f340210bd87f5ba890fee8bf37.png[/img]
+
+Quanto mais eu jogava, menos aguentava gacha e anúncio
+Em outros jogos idle, para pegar um acelerador eu tinha que ver trinta segundos de anúncio, e depois de algumas vezes não aguentei mais (em trinta segundos dá para passar várias fases)
+Em jogo de gacha, juntei recurso por muito tempo e um giro de dez veio todo errado (até hoje dói lembrar), e depois disso não quis mais chegar perto de gacha
+[img]{STEAM_CLAN_IMAGE}/46216320/18bd3af36652912e223543273972061b74f21ae6.png[/img]
+E ainda tem o anúncio que aparece no meio do farm, e quando você trava pedem para pagar, principalmente em alguns jogos online, que no fim acabam cansando
+
+Então pensei, por que não faço um eu mesmo?
+Um jogo idle de compra única, sem pressão para gastar, que dá para deixar farmando para sempre e aberto no canto enquanto você faz outra coisa, sem atrapalhar
+
+[h2][color=yellow]4. Como este jogo foi feito[/color][/h2]
+Nesta parte quero ser sincero com vocês
+Sou um iniciante total e este é meu primeiro jogo. Desde o começo não pensei em esconder que faço o jogo com IA, sinceramente não tenho capacidade de fazer um jogo sem IA (não tem por que fingir ==)
+Este jogo eu fiz junto com a IA, e depois de pronto deixo no idle várias e várias vezes para testar, e o que não está divertido eu mudo de novo
+Do começo até o lançamento, foram alguns meses no total
+[img]{STEAM_CLAN_IMAGE}/46216320/5bba07ccb90743a1f256ac4d442353293b8b8b77.png[/img]
+
+Muita coisa do design veio dos meus próprios hábitos de jogador
+Tenho a maior preguiça de comparar equipamento peça por peça, então fiz o Equipar auto., um clique e ele equipa o melhor para você
+[img]{STEAM_CLAN_IMAGE}/46216320/91cb0f656e8230b71a7728dead2cfea069ffcee1.png[/img]
+Tenho memória ruim e nem eu lembro o que cada edifício libera em cada nível, então coloquei estrelas de marco nos botões de melhoria
+Eu mesmo já travei no Salão da Agência, juntei ouro para melhorar a Mina de Ouro e ao clicar descobri que o Salão não estava no nível (o meu próprio jogo me travou kkkk)
+[img]{STEAM_CLAN_IMAGE}/46216320/0fe67cc08c2163cb48b687daa1da747dc1d2fc07.png[/img]
+E uma vez me ferrei, passei um fim de semana inteiro fora, voltei e os quatro edifícios de produção estavam todos parados, por isso depois fiquei muito atento a se o idle e o offline funcionam bem
+Quando estou programando também deixo o meu jogo aberto no canto no idle, escrevo um pouco, dou uma olhada e os recursos subiram de novo, e nessa hora sinto que este jogo talvez dê mesmo para jogar
+
+Na época da Demo recebi muito feedback dos jogadores, também postei vários vídeos de devlog, e fui fazendo o jogo enquanto ouvia a opinião de vocês
+[img]{STEAM_CLAN_IMAGE}/46216320/851ac39e2dc3fac8e9cd5b751d2a9606a4633ab7.png[/img]
+A versão completa abriu o Mercado da Comunidade Steam, no idle caem Caixas de Suprimentos Steam, e os heróis e peças de conjunto que saem podem ser usados no jogo ou negociados no Mercado
+[img]{STEAM_CLAN_IMAGE}/46216320/1e6279e579fc2b8d7f43dcc9735406750f1a5b36.png[/img]
+O teste de verdade começou depois do lançamento, 5 atualizações em 6 dias (na velocidade máxima). Corrigi a arte virando quadrados brancos em alguns PCs, o tutorial não é mais obrigatório, o Grau Difícil e o Grau Normal foram abertos, a batalha ganhou pausa, o inventário ganhou Desmontar em lote, e na 1.0.9 ainda tirei o limite semanal do Forjar e reformulei a página de Garantia
+Cada mudança está nos anúncios de atualização, e vou continuar corrigindo o que vocês apontarem
+[img]{STEAM_CLAN_IMAGE}/46216320/28083f312a129bf071c034f7024f97474348f402.png[/img]
+
+[h2][color=yellow]5. Todo dia corrigindo um monte de bugs grandes e pequenos[/color][/h2]
+Desde o lançamento, quase todo dia estou corrigindo um monte de bugs grandes e pequenos, para que todo mundo possa jogar numa boa
+[img]{STEAM_CLAN_IMAGE}/46216320/f4582d8171b7e424d7ed8f038d65bf0517f518ee.png[/img]
+Todo dia ao acordar vejo primeiro se tem erro novo na comunidade e nos comentários, o que dá para reproduzir corrijo no mesmo dia, testo eu mesmo e solto a versão, e à noite olho de novo se apareceu problema novo
+
+Os grandes foram alguns
+Logo no lançamento uns acionistas disseram que em alguns PCs com Windows a arte e as imagens grandes viravam quadrados brancos, ou simplesmente sumiam. Descobri que antes do lançamento eu tinha trocado a compressão das imagens para economizar memória de vídeo, e algumas placas de vídeo não aguentaram (economizei memória, perdi a arte). Na 1.0.2 voltei tudo para a configuração original e resolveu
+Também teve o problema do save, quando dava erro no meio da inicialização, uma fortaleza em branco podia sobrescrever o save original. Quando vi isso levei um baita susto. Foi corrigido na 1.0.5, e agora um jogo novo em branco não sobrescreve mais um save com progresso
+Com um save já existente, o botão principal da tela de título podia fazer você clicar sem querer em apagar o save e recomeçar, também corrigido na 1.0.6
+Ao cancelar contratos, os que já tinham vencido eram cancelados junto e a recompensa não era dada, na 1.0.6 eles passaram a ser concluídos normalmente
+
+Os pequenos foram ainda mais
+A janelinha de batalha sumia ao ser arrastada, minimizar a batalha com uma formação vazia travava tudo, a tela dava uma engasgada depois do especial, o recrutamento da Taverna e o Envio automático não respondiam, abrir caixas às vezes piscava e abria 0 caixas, e nomes de itens longos sumiam na lista de Cotações. Tudo isso foi corrigido junto na 1.0.5 (listando assim até eu acho absurdo)
+A 1.0.7 corrigiu a paginação dos contratos da Taverna que às vezes não respondia ao clique, e a força por posição na página de formação aparecendo com dois sinais de mais
+A 1.0.8 corrigiu o Departamento de Gestão de Produção travando um espaço ao coletar materiais, transformou em peitorais de verdade dois equipamentos lendários que estavam no espaço de grevas por engano (a calça que vocês usaram por dias era na verdade uma camisa kkkk), e algumas texturas que apareciam escuras
+A partir da 1.0.6, o relatório de problemas inclui o nome da placa de vídeo, a versão do driver e o uso de memória de vídeo, para facilitar investigar problemas de imagem
+
+Eu sei que um travamento ou uma tela branca já acabam com a vontade de jogar, então o que dá para corrigir eu tento corrigir no mesmo dia
+Muitos bugs eu nunca acharia testando sozinho, foi tudo graças a vocês reportando na comunidade, então obrigado mais uma vez (vocês têm o olho muito mais afiado que o meu)
+Tem mais um monte de probleminhas que não vou listar um por um, cada correção está nos anúncios de atualização
+
+[h2][color=yellow]6. Como me senti nesses dias[/color][/h2]
+Sinceramente, esta semana teve muito altos e baixos
+Naqueles dias do lançamento, ver as vendas subindo aos poucos me deixou muito feliz
+Depois vi que tinha bastante reembolso também, e gente dizendo que não quer jogar jogo feito com IA, e isso doeu (enxuga as lágrimas)
+[img]{STEAM_CLAN_IMAGE}/46216320/37b60ebf80469e51424eccc9075cf93712273112.png[/img]
+Entendo muito bem quem vê IA e não quer jogar, isso eu não tenho como mudar ╮(╯▽╰)╭ O que eu posso fazer é fazer um jogo bom, para quem quiser jogar se divertir
+Como posso dizer, quando vejo análise negativa fico chateado um tempo, mas lendo com calma, muitas estão certas, a dificuldade tem mesmo um salto, as descrições dos itens são mesmo difíceis de entender, então é só mudar
+E quando depois de mudar vejo um acionista dizendo que agora está bem mais divertido, fico muito feliz
+[img]{STEAM_CLAN_IMAGE}/46216320/5e28eca13c5b6ce5edef49cbebd2f25166c9a9c9.png[/img]
+
+As análises na Steam ainda estão mistas, e sei que ainda tem muita coisa que não está boa
+Ainda vão aparecer bugs, o balanceamento vai ser ajustado aos poucos, e algumas funções que vocês esperam há muito tempo eu ainda não terminei
+O que posso garantir é que vou continuar atualizando, não vou terminar e sumir (mesmo se quisesse, não teria coragem kkkk)
+
+[h2][color=yellow]7. Para fechar[/color][/h2]
+Espero que vocês gostem do jogo (｀・ω・´)
+Dúvidas ou sugestões, é só falar direto nos comentários ou na comunidade, eu leio tudo
+Se quiserem algum modo de jogo ou algo estiver chato de usar, podem falar também
+
+Obrigado a todos, e se achar o jogo legal, siga e deixe uma análise positiva!

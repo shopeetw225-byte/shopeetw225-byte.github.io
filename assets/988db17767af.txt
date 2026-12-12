@@ -1,0 +1,199 @@
+La suite d'Idle Agency, et comment j'ai fabriqué ce jeu petit à petit
+发布日期：2026-12-12 12:54（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125379?l=french
+
+Chers actionnaires, ici Juanmao
+
+Dans l'annonce de la première semaine, la partie sur la suite était un peu courte, alors cette fois je fais un post à part pour la détailler
+Et puis ça fait longtemps que je cherche l'occasion de vous remercier comme il faut, et d'en profiter pour raconter pourquoi j'ai fait ce jeu et comment il s'est construit petit à petit
+C'est un peu long, lisez juste les parties qui vous intéressent
+
+[h2][color=yellow]1. D'abord, merci[/color][/h2]
+Depuis la sortie le 3 décembre, il s'est vendu plus de 3000 exemplaires, et pour un débutant comme moi qui fait son premier jeu, c'est un chiffre que je n'aurais jamais imaginé
+Avant la sortie, je n'étais pas du tout sûr de moi, et dans le pire des cas je me disais que presque personne ne l'achèterait et que je me serais juste fait un jeu à laisser tourner pour moi (au pire j'y joue tout seul ==)
+
+Faire un jeu, c'est surtout être devant l'ordi, écrire un peu, laisser tourner un moment, corriger encore un peu, et parfois je corrigeais jusqu'à minuit sans savoir si quelqu'un allait vraiment y jouer
+Le 8 octobre, la démo est sortie, et pour la première fois j'ai vu des inconnus jouer à mon jeu et discuter dans la communauté de comment monter leur formation. C'était une sensation bizarre, comme si ce jeu n'était enfin plus seulement mon affaire à moi
+Plus la version complète approchait, plus je stressais, la veille de la sortie j'ai à peine dormi, je me demandais sans arrêt si un gros problème allait tomber (et il est bel et bien tombé 233333)
+Le 3 décembre, la version complète est sortie, j'étais collé au back-office à rafraîchir sans arrêt, et quand j'ai vu la première commande arriver, je suis resté figé
+[img]{STEAM_CLAN_IMAGE}/46216320/b036c172a6a457db918f6686b850270c5a99f49b.png[/img]
+Puis les problèmes sont sortis un par un, sur certains PC les illustrations devenaient des carrés blancs, et le tutoriel était encore obligatoire. Ces jours-là j'étais vraiment angoissé, j'avais peur que votre première impression soit que ce jeu est mal fait (＞﹏＜)
+En route, j'ai rencontré plein de problèmes et je suis tombé dans plein de pièges (essuie ses larmes), mais ça commence enfin à ressembler à quelque chose
+
+Depuis la sortie, la communauté n'a jamais cessé de bouger, certains signalent des bugs, d'autres proposent des idées, d'autres demandent comment placer leur formation ou assortir leur équipement
+[img]{STEAM_CLAN_IMAGE}/46216320/ffcff98be6424e3cfe996733d70ab2c44bd54954.png[/img]
+Ces jours-là, je corrigeais en lisant la communauté, et à peine une version finie, de nouveaux problèmes arrivaient. J'étais tellement débordé que je n'ai pas pu répondre à beaucoup de messages (je ne vous ignorais vraiment pas exprès 0.0), alors d'abord, pardon
+
+Il y a tellement de monde à remercier
+Merci à chaque actionnaire qui a acheté le jeu et qui a bien voulu payer pour soutenir un jeu fait avec l'IA par un débutant (merci de ne pas faire les difficiles)
+Merci aux actionnaires qui signalent des bugs dans la communauté. Beaucoup de problèmes, je ne les trouve jamais en testant moi-même, c'est parce que vous me les signalez dans la communauté que je sais ce qui est cassé
+Merci aux actionnaires qui ont laissé un avis positif. Quand je vois des gens à plus de cent heures, plus de deux cents heures de jeu, ça me touche vraiment
+Et merci aussi aux actionnaires qui ont laissé un avis négatif. Je les ai tous lus, saut de difficulté, caisses de ravitaillement qui donnent des trucs inutiles, toujours les mêmes héros utilisés, descriptions d'objets incompréhensibles, tout ça est devenu ma liste de choses à corriger (et la liste s'allonge ==)
+Merci aussi aux amis venus m'aider. Faire un jeu seul, c'est vraiment pas facile, et là où je n'arrivais pas à suivre, j'ai appelé des amis en renfort. Sans eux, je n'aurais pas tenu cette semaine
+
+[h2][color=yellow]2. La suite[/color][/h2]
+Cette partie est coupée en deux, ce qui est sûr va dans Annonces, ce que j'envisage encore va dans Planning
+
+[h3][color=yellow]Annonces[/color][/h3]
+① Étapes Cauchemar, une ligne d'étapes plus dure que le Palier difficile
+② Arène, votre formation contre celles des autres actionnaires
+③ Tour des épreuves, un défi étage par étage à part de la ligne principale
+④ Système d'adjoints
+⑤ D'autres équipements et héros vont continuer d'arriver
+
+Ci-dessous, je papote un peu plus sur chaque point, la plupart sont déjà en cours dans la version de développement (ça fait beaucoup de blabla, soyez indulgents lol)
+Je préviens, je vais encore changer et réfléchir, ce ne sera pas forcément comme ça à la sortie, prenez ça comme une direction
+Tout ça arrivera uniquement dans la version complète, pas dans la démo, et ce n'est pas encore ouvert dans la version complète non plus, ça sortira une fois fini et testé
+
+[color=yellow]Étapes Cauchemar[/color]
+En ce moment, sur le panneau de palier de la carte des chapitres, la case Cauchemar est verrouillée avec écrit bientôt disponible, c'est exactement ça qu'elle attend (encore un peu de patience, c'est en cours 0.0)
+Cauchemar est un palier de plus au-dessus du Palier difficile, avec sa propre progression comme le Palier difficile, donc il faut tout remonter depuis le début étape par étape, et battre la partie Cauchemar de l'épreuve d'ère ouvre le Palier Cauchemar de cette ère
+[img]{STEAM_CLAN_IMAGE}/46216320/d8d5e5a4508be33d2674acea355a1cd75a1696f6.png[/img]
+Cette fois la difficulté monte autrement, la vie des ennemis ne grimpe pas bêtement, à la place un combat pose deux problèmes à la fois, par exemple un groupe faible au physique et un groupe faible à la magie, et il faut aussi assez de malus pour les deux groupes, une seule formation aura du mal à tout couvrir
+En Cauchemar, le moral ne remonte pas tout seul à chaque tour, les ultimes, il faut les gagner en combattant, et le contrôle de zone ne bloque qu'une seule cible en Cauchemar, donc verrouiller tout le terrain avec un seul set de contrôle sera difficile (fans du contrôle, ne m'insultez pas tout de suite 0.0)
+Chaque étape Cauchemar a, comme la ligne principale et le Palier difficile, une note de C à SSS, le SSS ne tombe que si on finit en un tour, et chaque chapitre a des jalons, avec assez de notes on récupère une récompense unique
+Finir tout le Palier difficile donne aujourd'hui au maximum un multiplicateur de gains idle de quatre, et finir tout le Cauchemar le montera à six, une petite récompense pour ceux qui vont au bout
+S'il est resté verrouillé, c'est parce qu'en test il était trop facile, et je ne voulais pas que vous rafliez toutes les récompenses de premier passage avec une version trop molle. La difficulté du Cauchemar devra être réglée une fois les adjoints prêts et vos équipes plus fortes, c'est pour ça qu'il passe après les adjoints
+
+[color=yellow]Système d'adjoints[/color]
+Les adjoints s'ouvrent après l'étape 2000 de la ligne principale, chaque héros 5 étoiles déployé peut emmener un adjoint, dix au maximum par équipe, et le protagoniste n'en emmène pas et n'en devient pas un
+Un adjoint, c'est un héros qui n'est pas déployé dans cette équipe, les héros 5 étoiles et les héros Steam peuvent l'être aussi
+Un adjoint ne combat pas, ne prend pas de case et ne se fait pas taper, il donne une partie de ses stats de base au héros qui l'emmène selon son rang, un peu plus de la moitié à rang bas, plus des huit dixièmes à rang haut, la vie compte pour sept dixièmes, la vitesse n'est pas partagée
+Quand l'adjoint atteint le rang 10 ou plus, le héros qui l'emmène peut aussi lui emprunter un passif personnel, compté à quatre dixièmes de son effet, mais la spécialité, les auras et l'art d'ouverture ne se prêtent pas
+Un adjoint coûte la moitié, arrondie vers le bas, 4 de coût devient 2, 3 et 2 deviennent 1, et un héros à 1 de coût est gratuit en adjoint. Le coût des adjoints compte avec celui des héros déployés dans le plafond de coût
+Autrement dit, pas besoin d'élever les adjoints à part, pas de nouveau matériau, pas d'équipement dédié, leur force dépend juste de jusqu'où vous avez monté ce héros, et les héros que vous aviez entraînés sans jamais les déployer servent enfin à quelque chose (le banc de touche, au boulot)
+Les cinq formations se configurent chacune de leur côté, réinitialiser un héros garde ses liens d'adjoint, les adjoints ne rapportent aucun objet Steam, et on peut remplir toutes les places sans acheter de héros Steam
+
+[color=yellow]Tour des épreuves[/color]
+La Tour des épreuves est séparée de la ligne principale, un étage par étape, trente étages par chapitre, et les vingt premiers chapitres reprennent les thèmes des chapitres un à vingt de la ligne principale, les lieux et les boss que vous connaissez reviennent sous une autre forme
+[img]{STEAM_CLAN_IMAGE}/46216320/7b3228021d3e010cc8f3485b509d9883462a0556.png[/img]
+Le premier cycle fait 600 étages, puis ça continue vers le haut, la tour n'a pas de sommet, jusqu'où vous montez dépend de la force de votre formation, en gros c'est l'endroit où on voit à quel point on s'est bien entraîné
+Chaque étage est un combat de boss, avec un à quatre ennemis au départ, peu nombreux mais chacun coriace. Une tour a trois sections, normale, difficile et Cauchemar, plus on monte plus c'est dur, et les sections du haut apportent des problèmes comme ceux du Palier difficile et du Cauchemar
+Les récompenses de la tour ne sont pas celles de la ligne principale, qui donne or, expérience, pièces d'ensemble et matériaux de chapitre, la tour ne donne aucun des quatre et donne à la place des coffres de tour
+Il existe trois coffres de tour, et dans chaque chapitre un type tombe tous les dix étages. Le Coffre de maîtrise donne de l'expérience de Maîtrise de panoplie et les pièces d'ensemble du chapitre, le Coffre d'insignes donne des jetons des héros que vous avez déjà au complet, le Coffre spirituel donne des œufs d'esprit et de l'essence d'esprit, et la tour a aussi de l'équipement légendaire et des esprits gardiens légendaires exclusifs à farmer
+On peut monter les étages ou rester sur un étage pour farmer en idle, selon la dizaine d'étages où vous restez, vous farmez un coffre de tour différent, un peu comme dans la ligne principale (fatigué de grimper, on laisse tourner, c'est un jeu idle après tout)
+Quand on monte, si on finit un étage hors Muraille avec tout le monde en vie et en trois tours, on saute d'un coup jusque devant la prochaine Muraille, les étages sautés comptent comme passés et les récompenses de premier passage sont versées, mais les coffres de tour, il faut combattre pour les avoir
+Les étages dix, vingt et trente de chaque chapitre sont des étages Muraille, il faut toujours vraiment les combattre, impossible de les sauter
+
+[color=yellow]Arène[/color]
+L'Arène a deux catégories, en Illimité on peut tout amener, équipement Steam et héros Steam compris, en Standard le niveau et l'équipement sont ramenés au même standard, et ce qui compte c'est la formation et le placement
+[img]{STEAM_CLAN_IMAGE}/46216320/8ce568b2a5811732eefbcda6d6e52588cfc0e0fd.png[/img]
+Le déroulé, en gros, c'est choisir une formation comme défense sur la page de l'Arène, choisir la catégorie, l'envoyer, puis aller chercher des adversaires
+Standard est un classement mondial, le serveur vous propose trois adversaires selon votre rang, vous en choisissez un, on peut en changer quelques fois par jour, mais on ne peut pas désigner son adversaire
+En Illimité, on se bat surtout contre ses amis, et on peut aussi choisir quelqu'un dans le Panthéon
+En plus, chaque semaine il y a un Boss d'arène, tout le monde affronte le même boss avec sa propre formation pour comparer les scores, et le Boss d'arène change de problème chaque semaine
+Les combats sont automatiques, ils se jouent d'abord sur votre machine pour vous les montrer, le résultat est noté en attente, puis le serveur relance le combat avec la même formation et la même graine, et c'est ce résultat-là qui est officiel
+Celui qui défend voit la prochaine fois qu'il ouvre l'Arène qui l'a attaqué récemment et s'il a gagné ou perdu, et chaque combat peut être revu
+Les récompenses sont seulement des apparences, des titres, des couleurs de cadre et d'autres choses qui n'ajoutent pas de force, données selon la participation, le classement change seulement la couleur du cadre, sans ressources ni objets Steam, être haut classé ne rend pas plus fort, et tricher ne rapporte rien
+L'Arène fonctionne par saisons, en fin de saison on reçoit cadres et titres, et la sauvegarde n'est pas réinitialisée (les serveurs, j'apprends aussi en le faisant)
+
+[color=yellow]Classements[/color]
+Les classements suivent l'Arène et la Tour des épreuves, il y en a plusieurs
+En Arène, le Standard a le classement mondial, l'Illimité surtout le classement des amis, et dans le Panthéon on peut voir les formations des autres
+La Tour des épreuves a un classement de tour, qui compare qui monte le plus haut. Il y en a deux, l'un compte tout, l'autre seulement les résultats sans objets Steam, et un actionnaire qui n'utilise pas d'objets Steam a le même résultat dans les deux
+Le classement de tour ne compte que les étages Muraille, quand on en atteint un, le serveur relance le combat avec la même formation et seule une victoire entre au classement, et à étage égal, celui qui a mis le moins de tours passe devant
+Les étages montés hors ligne comptent normalement, mais n'entrent au classement qu'après une certification à la prochaine connexion, et les certifications sont limitées par jour
+Chaque étage Muraille garde aussi un seigneur d'étage, c'est-à-dire la personne qui l'a passé en le moins de tours. Tout le monde peut voir sa formation et lancer le replay pour voir comment il a joué, et si vous ne voulez pas montrer votre formation, vous pouvez le désactiver
+Les places au classement ne changent elles aussi que la couleur du cadre et les titres, sans ressources, et la fin de saison fait juste le décompte, les étages et les classements ne sont pas remis à zéro
+Tout ça ne compte qu'après relance et vérification par le serveur, donc comme l'Arène, c'est encore en test
+
+[color=yellow]Mannequins[/color]
+Les mannequins, c'est un petit morceau sorti en premier de l'Arène, on tape sur des mannequins d'entraînement qui ne rendent pas les coups, avec tellement de vie qu'ils ne tombent pas
+[img]{STEAM_CLAN_IMAGE}/46216320/aedb12f3f11e9e0dec2860e2084a15c241f9ed94.png[/img]
+On peut choisir un, quatre ou douze mannequins, il y en a trois types, sans défense, haute défense physique et haute défense magique, et chaque semaine tout le monde tape sur le même groupe de mannequins
+Le combat dure toujours dix tours, et le score vient des dégâts totaux sur ces dix tours
+Ça sert à tester combien de dégâts votre formation fait vraiment, si elle est meilleure en cible unique ou en zone, si elle souffre contre la haute défense physique ou magique, un essai et vous savez, et en tapant avant et après un changement d'équipement ou de placement, on voit aussi la différence
+Pour chaque combinaison, on choisit si elle compte au classement ou si c'est juste de l'entraînement, les essais au classement sont limités par jour, et la page affiche votre meilleur score pour cette combinaison
+Avant le premier essai, un message explique que votre formation et votre équipement seront envoyés pour servir à l'équilibrage, plus vous tapez, plus j'ai de quoi régler les chiffres (donc quand les mannequins ouvriront, venez taper dessus, lol)
+Les mannequins n'affichent pas le combat, le résultat s'affiche directement sur la même page, la page et le serveur sont tous deux en cours et encore en test interne
+
+[color=yellow]Plus d'équipements et de héros[/color]
+Équipements et héros vont continuer d'arriver, et les possibilités de formation vont s'élargir
+Tout ce qui est nouveau sera écrit dans les annonces de mise à jour
+
+[h3][color=yellow]Planning, à trancher selon l'avancement[/color][/h3]
+Système de gemmes, raffinage de l'équipement, compétences de synergie pour certains héros 5 étoiles, évolution à part pour le protagoniste
+J'y réfléchis encore, ce n'est pas sûr que ça se fasse, et quoi faire et dans quel ordre dépendra de la suite (pas la peine de me presser tout de suite 233333)
+L'affinage de l'équipement est déjà arrivé en 1.0.9, les pièces d'ensemble Steam peuvent retirer un jeu de stats secondaires avec des pierres d'affinage et de l'or, les pierres d'affinage devraient plus tard entrer dans les caisses de ravitaillement Steam, et il y aura une annonce à part à ce moment-là
+[img]{STEAM_CLAN_IMAGE}/46216320/2c1396f358c0bb2fb64ba787cdf6d194e791c1df.png[/img]
+Dites-moi en commentaire ce que vous voulez voir ouvrir en premier
+
+[h2][color=yellow]3. Pourquoi j'ai fait ce jeu[/color][/h2]
+Je suis moi-même un gros joueur de jeux idle, surtout des jeux de progression aux chiffres finement pensés, voir les nombres grimper petit à petit, c'est vraiment addictif
+Après le travail, mon passe-temps préféré c'est de laisser tourner un jeu pour farmer, avant de dormir je lance l'Avancée auto, et le matin la première chose que je fais c'est regarder jusqu'à quelle étape c'est allé
+[img]{STEAM_CLAN_IMAGE}/46216320/c1c676c4873ce2e6c9091577caf7a5df20dcc866.png[/img]
+
+Mais plus je jouais, moins je supportais le gacha et les pubs
+Avant, dans d'autres jeux idle, il fallait regarder trente secondes de pub pour un boost, au bout de quelques fois je n'en pouvais plus (en trente secondes on passe plusieurs étapes)
+Dans un jeu gacha, j'ai économisé longtemps et tout raté sur un tirage de dix (ça me fait encore mal rien que d'y penser), et depuis je touche à peine au gacha
+[img]{STEAM_CLAN_IMAGE}/46216320/d2383d9060fd9e3ea0a9ff0364f03010b1ff7e4e.png[/img]
+Et puis les pubs en plein farm, et quand on bloque, on vous pousse à payer, surtout dans certains jeux en ligne, à force on se lasse
+
+Alors je me suis dit, pourquoi pas en faire un moi-même
+Un jeu idle à achat unique, sans pression à la dépense, qu'on peut laisser farmer pour toujours et ouvert dans un coin sans qu'il dérange
+
+[h2][color=yellow]4. Comment ce jeu a été fait[/color][/h2]
+Sur cette partie, je veux être franc avec vous
+Je suis un pur débutant et c'est mon premier jeu, je n'ai jamais eu l'intention de cacher que je le fais avec l'IA, honnêtement je n'ai pas le niveau pour faire un jeu sans elle (il n'y a vraiment pas de quoi frimer ==)
+Ce jeu, je l'ai fait en collaboration avec l'IA, puis je l'ai laissé tourner moi-même encore et encore, et là où ce n'était pas fun, je corrigeais
+Du début jusqu'à la sortie, ça a pris en tout quelques mois
+[img]{STEAM_CLAN_IMAGE}/46216320/5bba07ccb90743a1f256ac4d442353293b8b8b77.png[/img]
+
+Beaucoup de choix de design viennent de mes propres habitudes de joueur
+Comparer les équipements un par un, ça me saoule, alors j'ai fait Équiper auto, un clic et l'équipement est mis en place
+[img]{STEAM_CLAN_IMAGE}/46216320/a89702ef4bb9a7f9628ae01ce36fc7267bb1df0b.png[/img]
+J'ai une mauvaise mémoire et je ne me souviens même pas quel bâtiment débloque quoi à quel niveau, alors j'ai mis des étoiles de jalon sur les boutons d'amélioration
+Moi aussi je me suis fait bloquer par le Grand hall de l'agence, assez d'or pour monter la mine d'or, je clique et seulement là je vois que le hall n'a pas suivi (bloqué dans mon propre jeu, lol)
+[img]{STEAM_CLAN_IMAGE}/46216320/1a9fb9fc012e57c9e28f4b1454fddd1a50cb6367.png[/img]
+Et une fois je suis parti tout un week-end en balade, en rentrant mes quatre bâtiments de production étaient à l'arrêt, depuis je fais très attention à ce que l'idle et le hors ligne soient pratiques
+Même quand je code, je laisse mon jeu tourner à côté, j'écris un peu, je jette un œil, et les ressources ont encore monté, à ce moment-là je me dis que ce jeu est peut-être vraiment jouable
+
+Pendant la démo, j'ai reçu plein de retours de joueurs, et j'ai sorti plusieurs vidéos devlog, en écoutant vos avis tout en avançant
+[img]{STEAM_CLAN_IMAGE}/46216320/64f8bd23cd39075d0cd08e2928b183967c937add.png[/img]
+La version complète a le Marché de la communauté Steam, en idle on obtient des caisses de ravitaillement Steam, et les héros et pièces d'ensemble qu'elles contiennent s'utilisent en jeu ou s'échangent sur le Marché
+[img]{STEAM_CLAN_IMAGE}/46216320/16fb93f84bf1ebdd15b439ef8a2fb99aa369baa0.png[/img]
+La vraie épreuve, c'était après la sortie, 5 mises à jour en 6 jours (doigts à fond), correction des illustrations en carrés blancs sur certains PC, tutoriel plus obligatoire, ouverture du Palier difficile et du Palier normal, pause en combat, Recycler en lot dans l'entrepôt, et en 1.0.9 la limite hebdomadaire de Façonner a sauté et la page Garantie a été refaite
+Ce qui change à chaque fois est écrit dans les annonces de mise à jour, et je continue de corriger les problèmes que vous remontez
+[img]{STEAM_CLAN_IMAGE}/46216320/e8fe688f49f33aa2aeaa8cfbb6075d78397e5f0d.png[/img]
+
+[h2][color=yellow]5. Un tas de bugs, petits et gros, à corriger chaque jour[/color][/h2]
+Depuis la sortie, je corrige presque chaque jour un tas de bugs, petits et gros, pour que tout le monde puisse jouer avec plaisir
+[img]{STEAM_CLAN_IMAGE}/46216320/e8fd8697b1f28f940ce30886863d94e8d75d1937.png[/img]
+Le matin, je regarde d'abord la communauté et les commentaires pour voir s'il y a de nouvelles erreurs, ce qui se reproduit, je le corrige le jour même, je teste une fois moi-même et je sors une version, et le soir je regarde encore s'il y a de nouveaux problèmes
+
+Il y en a eu quelques gros
+Dès la sortie, des actionnaires ont signalé que sur certains PC Windows les illustrations et grandes images devenaient des carrés blancs ou disparaissaient carrément. En creusant, j'avais changé avant la sortie de méthode de compression d'image pour économiser de la mémoire vidéo, et certaines cartes graphiques ne suivaient pas (mémoire vidéo économisée, illustrations perdues), c'est seulement en revenant aux anciens réglages en 1.0.2 que c'était réglé
+Il y a eu aussi un problème de sauvegarde, si une erreur arrivait pendant le lancement, une forteresse vide pouvait écraser la sauvegarde d'origine. Quand j'ai vu ça, j'ai vraiment eu peur, c'est corrigé en 1.0.5, et maintenant une nouvelle partie vide n'écrase plus une sauvegarde avec de la progression
+Quand une sauvegarde existait déjà, le bouton principal de l'écran titre pouvait se cliquer par erreur comme supprimer la sauvegarde et recommencer, c'est aussi corrigé en 1.0.6
+En annulant un envoi, les envois déjà arrivés à échéance étaient annulés avec, sans récompense, depuis la 1.0.6 ils sont réglés normalement
+
+Les petits sont encore plus nombreux
+La mini-fenêtre de combat disparaissait quand on la déplaçait, réduire en mini-fenêtre avec une équipe vide figeait le jeu, l'image saccadait un instant après une ultime, le recrutement à la Taverne et Envoi auto ne réagissaient pas, l'ouverture de caisses affichait parfois 0 caisse ouverte en un éclair, les noms trop longs disparaissaient de la liste des cours, tout ça a été corrigé d'un coup en 1.0.5 (rien qu'à les lister, je trouve ça absurde)
+La 1.0.7 a corrigé la pagination des envois de la Taverne qui parfois ne répondait pas, et la force des positions sur la page Équipe qui affichait deux signes plus
+La 1.0.8 a corrigé la collecte de matériaux à la Direction de la production qui bloquait sur une case, deux équipements légendaires rangés par erreur dans l'emplacement des jambières sont devenus de vrais plastrons (le pantalon que vous portiez depuis des jours était en fait un haut, lol), et certaines textures trop sombres
+Depuis la 1.0.6, Signaler un problème joint le nom de la carte graphique, la version du pilote et l'utilisation de la mémoire vidéo, pour trouver plus facilement les problèmes d'affichage
+
+Je sais qu'un blocage, un écran blanc, et l'envie de jouer s'envole, alors tout ce que je peux corriger, j'essaie de le corriger le jour même
+Beaucoup de bugs, je ne peux pas les trouver seul, c'est grâce à vos signalements dans la communauté, alors encore merci (vous avez l'œil bien plus que moi)
+Il y a encore plein de petits soucis en vrac que je ne liste pas un par un, ce qui est corrigé à chaque fois est écrit dans les annonces de mise à jour
+
+[h2][color=yellow]6. Mon état d'esprit ces temps-ci[/color][/h2]
+Pour être honnête, cette semaine a été pleine de hauts et de bas
+Les premiers jours, voir les ventes monter petit à petit m'a rendu vraiment heureux
+Puis j'ai vu pas mal de remboursements, et des gens qui disent qu'ils ne veulent pas jouer à un jeu fait avec l'IA, et ça m'a fait de la peine (essuie ses larmes)
+[img]{STEAM_CLAN_IMAGE}/46216320/37b60ebf80469e51424eccc9075cf93712273112.png[/img]
+Je comprends très bien que certains n'aient pas envie de jouer dès qu'ils voient IA, je ne peux rien y changer ╮(╯▽╰)╭ Ce que je peux faire, c'est bien faire le jeu, pour que ceux qui veulent y jouer s'amusent
+Comment dire, quand je vois un avis négatif, ça me déprime un moment, mais en lisant bien, beaucoup ont raison, le saut de difficulté est bien là, les descriptions d'objets sont vraiment dures à comprendre, alors on corrige
+Et quand après ça un actionnaire dit que c'est bien plus fun maintenant, ça me rend vraiment content
+[img]{STEAM_CLAN_IMAGE}/46216320/8321c6502d2614b7427ecfe7adaa3149c1d47b2c.png[/img]
+
+Les évaluations Steam sont toujours moyennes, je sais qu'il y a encore plein de choses pas assez bien faites
+Il y aura encore des bugs, l'équilibrage va se régler petit à petit, et certaines fonctions que vous attendez depuis longtemps ne sont pas encore prêtes
+Ce que je peux promettre, c'est que je vais continuer les mises à jour et que je ne vais pas filer une fois le jeu fini (même si je voulais, je n'en aurais pas le cœur, lol)
+
+[h2][color=yellow]7. Pour finir[/color][/h2]
+J'espère que le jeu vous plaira (｀・ω・´)
+Questions ou suggestions, dites-le directement en commentaire ou dans la communauté, je lis tout
+Si vous voulez un mode de jeu ou si quelque chose n'est pas pratique, n'hésitez pas à le dire
+
+Merci à tous, et si le jeu vous plaît, pensez à nous suivre et à laisser une évaluation positive !

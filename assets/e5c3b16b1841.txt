@@ -1,0 +1,199 @@
+What's next for Idle Agency, and how I got here
+发布日期：2026-12-12 12:54（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125379?l=english
+
+Hi shareholders, I'm Juanmao
+
+The roadmap in the launch week announcement was pretty short, so this time I'm doing a separate post to go into more detail
+I've also been wanting a chance to properly thank everyone, and to talk a bit about why I made this game and how it came together little by little
+It's a bit long, so feel free to just read the parts you're interested in
+
+[h2][color=yellow]1. First, thank you[/color][/h2]
+Since launching on December 3, it has sold over 3,000 copies. For a total beginner making his first game, that's a number I never even dreamed of
+Before launch I really had no idea how it would go. Worst case, hardly anyone buys it and I've made myself a game I can leave idling (I'd just play it myself ==)
+
+Most of making a game is sitting in front of the computer, writing a bit, idling a while, tweaking a bit more, sometimes until midnight, without knowing if anyone will ever play it
+The Demo went live on October 8, and for the first time I saw strangers playing my game and even discussing lineups in the community. It felt strange in a good way, like the game was finally not just my own thing
+The closer the full release got, the more nervous I was. I barely slept the night before launch, just wondering if something big would break (and something did 233333)
+On December 3 the full version launched, I sat on the backend refreshing nonstop, and when the first order came in I just froze
+[img]{STEAM_CLAN_IMAGE}/46216320/e9b7713ccaa7d6dc82f739f7605df60a3561cc36.png[/img]
+Then the problems started popping up one by one. Character art turned into white blocks on some PCs, and the tutorial was still forced. I was really anxious those days, scared that everyone's first impression would be that the game was badly made (＞﹏＜)
+I hit a lot of problems and fell into a lot of pits along the way (wipes tears), but it's finally starting to look decent
+
+Since launch the community has been really lively. People report bugs, make suggestions, and ask how to set up lineups and gear
+[img]{STEAM_CLAN_IMAGE}/46216320/85da7db199c0db88ef40f6ca5b00c15f44454e5d.png[/img]
+Those days I was basically reading the community and fixing things at the same time, and as soon as one version was out new issues came in. I got so busy I couldn't reply to a lot of messages (I really wasn't ignoring anyone on purpose 0.0), so sorry about that
+
+There are so many people to thank
+Thank you to every shareholder who bought the game and was willing to pay for a game made with AI by a beginner (thanks for not holding it against me)
+Thank you to the shareholders who reported bugs in the community. I could never have caught a lot of these in my own testing, and I only knew what was broken because you told me
+Thank you to the shareholders who left positive reviews. Seeing people idle for over a hundred hours, over two hundred hours, really moved me
+And thank you to the shareholders who left negative reviews. I read every single one. The difficulty spike, supply boxes giving useless stuff, using the same few heroes over and over, item descriptions being hard to understand, all of these became my list of things to fix (and the list keeps getting longer ==)
+Also thank you to the friends who came to help. Making a game alone is really hard, and for a lot of the parts I couldn't handle I called in friends. I couldn't have made it through this week without them
+
+[h2][color=yellow]2. What's next[/color][/h2]
+This part has two sections, things that are confirmed go under Coming up, and things I'm still considering go under On the schedule
+
+[h3][color=yellow]Coming up[/color][/h3]
+① Nightmare tier, a stage line harder than the Hard tier
+② Arena, fight other shareholders' lineups with your own
+③ Trial Tower, a floor by floor challenge separate from the main line
+④ Deputy system
+⑤ More gear and heroes will keep being added
+
+Below I'll ramble a bit more about each one. Most of it is already being worked on in the dev build (it's a lot of rambling, so bear with me lol)
+To be clear, I'll keep changing and rethinking things, so the final release may not look exactly like this. Just take it as the general direction
+All of this will only be in the full version, not the Demo, and it isn't turned on in the full version yet either. It'll come out once it's built and tested
+
+[color=yellow]Nightmare tier[/color]
+Right now, on the tier switch sign on the Chapter Map, the Nightmare slot is locked and says Coming Soon. That's what it's waiting for (hang on, I'm on it 0.0)
+Nightmare is one more tier on top of the Hard tier. Like the Hard tier, it has its own separate stage progress that you push from the very first stage, and once you beat the Nightmare section of an epoch trial, that era's Nightmare opens
+[img]{STEAM_CLAN_IMAGE}/46216320/f9d5c8110a4bed211c9f20ce9c2d5eb1574bb843.png[/img]
+This time it gets harder in a different way. Enemy HP won't just keep stacking up. Instead each battle asks two questions at once, like one group weak to physical and one weak to magic, and you also need to bring enough of both kinds of debuffs, so one lineup can't easily cover everything
+In Nightmare, Morale doesn't regenerate every round on its own, so you have to earn your ultimates, and area crowd control can only hold one target in Nightmare, so locking down the whole field with one control setup will be harder (control build shareholders, please don't yell at me yet 0.0)
+Like the main line and the Hard tier, every Nightmare stage has a C to SSS rating, and you only get SSS by finishing in one round. Each chapter also has Milestones, and once you collect enough ratings you can claim one-time rewards
+Clearing the whole Hard tier currently gives an idle reward multiplier of up to four times, and clearing all of Nightmare will raise it to six times, a little reward for the shareholders who clear it
+The reason it's been locked is that it was too easy in earlier testing, and I didn't want everyone collecting all the first clear rewards on a soft version first. Nightmare's difficulty needs to be tuned after deputies are done and everyone's teams get stronger, so it comes after deputies
+
+[color=yellow]Deputy system[/color]
+Deputies unlock after you clear stage 2000 of the main line. Each 5-star hero on the field can bring one deputy, up to ten per team, and the protagonist neither brings one nor serves as one
+A deputy is any hero not fielded in that team, and 5-star and Steam heroes can be deputies too
+Deputies don't go on the field, don't take a slot, and don't get hit. Based on their Rank, they share part of their base stats with the hero they back up, a bit over half at low Rank and over four fifths at high Rank. HP counts at seven tenths, and Speed isn't shared
+Once a deputy reaches Rank 10 or higher, the main hero can also borrow one of their personal passives at four tenths of the effect. Signature abilities, Auras, and Opening arts aren't borrowed
+A deputy costs half, rounded down, so 4 cost becomes 2, 3 and 2 cost become 1, and a 1 cost deputy is free. Deputy cost counts toward the cost cap together with the heroes on the field
+In other words, deputies don't need extra investment. No new materials, no exclusive gear, how strong they are just depends on how far you've built that hero. Heroes you built but never fielded finally get to be useful (time for everyone on the bench to clock in)
+Each of the five formations has its own setup, deputy links stay even if you reset a hero, and deputies don't produce any Steam items, so you can fill every deputy slot without buying Steam heroes
+
+[color=yellow]Trial Tower[/color]
+The Trial Tower is separate from the main line, with one stage per floor and thirty floors per chapter. The first twenty chapters follow the themes of main line chapters one to twenty, so places and bosses you've seen in the main line come back in a different way
+[img]{STEAM_CLAN_IMAGE}/46216320/b44c6aaf92b3ce9735739d3986151b8d32e7829c.png[/img]
+The first run is six hundred floors, and after that it keeps going up. The tower has no top, and how high you climb depends on how strong your lineup is. You could say it's a place to see how well you've built your team
+Every floor is a boss fight with one to four enemies at the start. Fewer enemies, but each one is tough. A tower has three sections, Normal, Hard and Nightmare, it gets harder the higher you go, and the later sections bring the same kind of challenges as the Hard tier and Nightmare
+Tower rewards are different from the main line. The main line gives gold, XP, set pieces and chapter materials, but the tower gives none of those four and gives tower caches instead
+There are three kinds of tower caches, and each chapter drops one kind for every ten floors. Mastery Caches give Set Mastery XP and set pieces from that chapter, Token Caches give Hero Tokens for heroes you've already completed, and Spirit Caches give Spirit Eggs and Spirit Essence. The tower also has its own Legendary gear and Legendary Guardians to farm
+You can push floors, or stop on one floor and idle there. Whichever block of ten floors you stop in decides which tower cache you farm, much like the main line (tired of climbing, just idle, it's an idle game after all)
+When pushing floors, if you clear a floor that isn't a chapter wall floor within three rounds with everyone alive, you jump straight to just before the next chapter wall floor. Skipped floors count as cleared and their first clear rewards are still given, but tower caches only come from floors you actually fight
+The tenth, twentieth and thirtieth floors of each chapter are chapter wall floors. You always have to actually fight those, and they can't be skipped
+
+[color=yellow]Arena[/color]
+The Arena has two divisions. In Unlimited you can bring anything, Steam gear and Steam heroes included. Standard brings level and gear to the same baseline, so it's all about lineup and positioning
+[img]{STEAM_CLAN_IMAGE}/46216320/443c49c9db6f76e4ca7b436618d5f50b8a5b8d5a.png[/img]
+The flow goes roughly like this. Pick a formation on the Arena page as your defense team, choose a division and upload it, then go find opponents
+Standard is a global ranking. The server gives you three opponents based on your rank, you pick one to fight, you can refresh a few times a day, and you can't choose opponents yourself
+Unlimited is mainly for fighting friends, and you can also pick people from the Hall of Fame
+There's also a weekly Arena Boss, where everyone fights the same boss with their own lineup and compares scores. The Arena Boss's challenge changes every week
+Battles are fully automatic. Your machine plays it out for you first and the result is marked as pending, then the server reruns it with the same lineup and seed, and that run is the official result
+Next time the defending player opens the Arena, they can see who recently attacked them and whether they won or lost, and every match can be replayed
+Rewards are only looks, titles and frames that don't add any power, given for taking part. Rank only changes your frame, there are no resources and no Steam items, ranking high doesn't make you stronger, and cheating gets you nothing
+The Arena runs in seasons, frames and titles are handed out at season end, and saves are never reset (I'm learning this server stuff as I go)
+
+[color=yellow]Leaderboards[/color]
+Leaderboards come with the Arena and the Trial Tower, and there are a few different boards
+Arena Standard has a global ranking board, Unlimited mainly uses the friends board, and there's a Hall of Fame where you can look at other people's lineups
+The Trial Tower has tower boards that compare who climbs highest. There are two, one counts everything and one only counts runs without Steam items, so for shareholders who don't use Steam items both boards show the same result
+Tower boards only count chapter wall floors. When you reach one, the server reruns it with the same lineup and you only make the board if you win. On the same floor, fewer rounds ranks higher
+Floors you push offline still count as pushed, but they only make the board after you get back online and they're certified, and certifications are limited per day
+Each chapter wall floor also records a Floor Lord, the person who cleared it in the fewest rounds. Everyone can see their lineup and hit Replay to see how they did it, and if you don't want others seeing your lineup you can turn that off
+Board ranks also only change frames and titles, no resources. At season end it just settles, and floors and boards are not wiped
+All of this only counts after the server reruns it and confirms it's fine, so like the Arena it's still in testing
+
+[color=yellow]Training Dummies[/color]
+Training Dummies are a small piece split off from the Arena first. You hit training dummies that don't fight back and have so much HP they can't die
+[img]{STEAM_CLAN_IMAGE}/46216320/8b83820f2230f0df022392c1a9892eb349a3c1d6.png[/img]
+You can pick one, four or twelve dummies, in three types, no defense, high physical defense and high magic defense, and every week everyone hits the same set of dummies
+It's always ten rounds, and your score is the total damage over those ten rounds
+You can use it to test how much damage your lineup really does, whether it's better at single target or AoE, and whether it struggles against high physical or magic defense. One try and you'll know, and hitting it before and after changing gear or positions shows the difference too
+For each combo you can choose to count it for the rankings or just practice. Ranked attempts are limited per day, and the page shows your own best score for that combo
+Before your first try there's a short note that your lineup and gear will be uploaded for balancing. The more everyone plays, the more I have to go on when tuning numbers (so once dummies open, please go whack them a lot lol)
+Dummies don't show the battle, the result just appears on the same page when it's done. Both the page and the server side are in the works and in internal testing
+
+[color=yellow]More gear and heroes[/color]
+Gear and heroes will keep coming, and there'll be more and more ways to build lineups
+Anything new will be in the update announcements
+
+[h3][color=yellow]On the schedule, depending on progress[/color][/h3]
+Gems, gear refining, synergy skills for some 5-star heroes, and separate growth for the protagonist
+These are still being considered and may not happen. Whether they get made and which comes first depends on how things go (please don't rush me yet 233333)
+Gear Refine already went in first in 1.0.9. Steam set pieces can spend Refining Stones and gold to reroll a set of substats, and I plan to add Refining Stones to Steam supply boxes later, with a separate announcement when that opens
+[img]{STEAM_CLAN_IMAGE}/46216320/ad6421b0b2234323ed438ae6649709694e304f9a.png[/img]
+Tell me in the comments which one you want first
+
+[h2][color=yellow]3. Why I made this game[/color][/h2]
+I'm a heavy idle game player myself, and I especially love growth games with really clever number design. Watching the numbers climb bit by bit is seriously addictive
+My favorite thing after work is leaving something running to farm loot. I turn on auto push before bed, and the first thing I do the next morning is check what stage it reached
+[img]{STEAM_CLAN_IMAGE}/46216320/a8727934a55d11cf9d4c579487ff3d529e4aa735.png[/img]
+
+But the more I played, the less I could stand gacha and ads
+In other idle games I used to play, you had to watch a thirty second ad just to claim a speed boost, and after a few times I couldn't take it anymore (thirty seconds is enough to idle through several stages)
+In gacha games, I once blew resources I'd saved for ages on a ten pull that missed completely (it still hurts to think about), and after that I didn't really want to touch gacha anymore
+[img]{STEAM_CLAN_IMAGE}/46216320/0bbacb62c1ee44f0779ed71b4281934eba67dfb6.png[/img]
+Then there are ads popping up halfway through idling, and games that want you to pay when you get stuck, especially some online games. Playing them just wears you out
+
+So I thought, why not make one myself
+A buy-once idle game that never pushes you to spend, that you can leave farming forever, and that sits in the corner without bothering you while you slack off
+
+[h2][color=yellow]4. How this game got made[/color][/h2]
+I want to be honest with everyone in this part
+I'm a total beginner at making games, and this is my first one. From the start I never planned to hide that I made it with AI. I really don't have the skills to make a game without AI (nothing to pretend about here ==)
+I made this game together with AI, then idled it over and over myself to test it, and whatever wasn't fun I changed again
+From starting it to launch, it took about a few months all in all
+[img]{STEAM_CLAN_IMAGE}/46216320/5bba07ccb90743a1f256ac4d442353293b8b8b77.png[/img]
+
+A lot of the design came from my own gaming habits
+I can't be bothered comparing gear piece by piece, so I made Auto Loadout, one click and your gear is set
+[img]{STEAM_CLAN_IMAGE}/46216320/8cc06663ed2f78c12826550dda908b72e67214fb.png[/img]
+My memory is bad and I can never remember which building unlocks what at which level, so I put Milestone stars on the upgrade buttons
+I've been stuck on the Agency Hall myself. I saved up enough gold to upgrade the Gold Mine, clicked, and only then found out the Hall hadn't caught up (got stuck in my own game lol)
+[img]{STEAM_CLAN_IMAGE}/46216320/6dddbbdef6f8510b8ca51330c3dc018e02de485c.png[/img]
+I also learned the hard way once. I went out for a whole weekend day, came back, and all four production buildings had stopped. That's why I care so much about how well idling and offline progress work
+When I'm writing code I keep my own game running on the side, and when I glance back after a while and see the resources have gone up again, that's the moment I feel like this game might actually be playable
+
+During the Demo I got a lot of feedback from players, and I also posted several devlog videos, building the game while listening to everyone
+[img]{STEAM_CLAN_IMAGE}/46216320/53551ec210809471b485a8125c04ae671a42df50.png[/img]
+The full version opened the Steam Community Market. Idling drops Steam supply boxes, and the heroes and set pieces inside can be used in game or traded on the Market
+[img]{STEAM_CLAN_IMAGE}/46216320/ba103bd9f1a642376ed4cfc5dd0c175bf2b0a6e2.png[/img]
+The real test came after launch. 5 updates in 6 days (hands at max speed). Fixed character art turning into white blocks on some PCs, made the tutorial no longer forced, opened the Hard tier and Normal tier, added pause to battles, added Batch Salvage to the Warehouse, and in 1.0.9 removed the weekly cap on Craft and redesigned the Pity page
+Every change is listed in the update announcements, and I'll keep working on the issues everyone brings up
+[img]{STEAM_CLAN_IMAGE}/46216320/44fa7093f3d6b40bc1df5fcb7e6e5d906d002643.png[/img]
+
+[h2][color=yellow]5. Fixing a pile of bugs big and small every day[/color][/h2]
+Since launch I've been fixing a pile of bugs big and small almost every day, trying to make sure everyone can play happily
+[img]{STEAM_CLAN_IMAGE}/46216320/ea5d7f3e5def003f982259a6e6c7795ed05a7ed4.png[/img]
+Every morning I first check the community and the comments for new error reports. If I can reproduce it, I fix it that day, test it myself, ship a version, and check again in the evening for new issues
+
+There were a few big ones
+Right after launch, shareholders said character art and large images turned into white blocks or disappeared on some Windows PCs. It turned out that before launch I'd switched to a different image compression method to save VRAM, and some graphics cards couldn't handle it (saved VRAM, lost the art). 1.0.2 switched everything back to the original settings and fixed it
+There was also a save issue. If something went wrong during startup, a blank fortress could overwrite your original save. I was honestly shocked when I saw that. Fixed in 1.0.5, and now a blank new game will no longer overwrite a save with progress
+When you already had a save, the main button on the title screen could be misclicked into deleting your save and starting over. Also fixed in 1.0.6
+When canceling Commissions, ones that had already finished got canceled too and their rewards weren't given. 1.0.6 changed it so they settle as normal
+
+There were even more small ones
+The Battle Mini Window vanishing as soon as you dragged it, the game freezing when shrinking an empty formation battle into the mini window, the screen stuttering after an ultimate, Tavern recruiting and Auto dispatch not responding, box opening sometimes flashing that it opened 0 boxes, and long item names disappearing in the Prices list, all fixed together in 1.0.5 (even listing them out feels ridiculous)
+1.0.7 fixed Tavern Commission tabs sometimes not being clickable, and positional power on the formation page showing two plus signs
+1.0.8 fixed material collection getting stuck on one slot in the Production Management Dept., changed two Legendary items that were wrongly placed in the leg armor slot into real Chestplates (turns out the pants I'd been wearing for days were a shirt lol), and fixed some textures looking too dark
+Starting from 1.0.6, Bug reports include your graphics card name, driver version and VRAM usage, to help track down graphics related issues
+
+I know one freeze or one white screen is enough to ruin someone's mood, so I try to fix whatever I can on the same day
+A lot of bugs are things I could never find in my own testing, and I only know about them because everyone reports them in the community. Thank you again (your eyes are way sharper than mine)
+There are also a bunch of random little fixes I won't list one by one, and every fix is in the update announcements
+
+[h2][color=yellow]6. How I've been feeling lately[/color][/h2]
+Honestly, this week has been a real emotional rollercoaster
+In the first few days after launch, watching sales slowly go up made me really happy
+Later I saw quite a few refunds too, and people saying they don't want to play a game made with AI, and that honestly hurt (wipes tears)
+[img]{STEAM_CLAN_IMAGE}/46216320/37b60ebf80469e51424eccc9075cf93712273112.png[/img]
+I totally get that some people see AI and don't want to play, and that's not something I can change ╮(╯▽╰)╭ What I can do is make the game good, so the people who want to play have fun
+How do I put it, negative reviews bum me out for a while too, but when I read them carefully a lot of them are right. The difficulty spike is real, and the item descriptions really are hard to understand, so I'll just fix them
+Then after the fixes, seeing shareholders say it's way more fun now makes me really happy
+[img]{STEAM_CLAN_IMAGE}/46216320/ff09283570f4becfd9f68661171390a68a8bdf0a.png[/img]
+
+The Steam reviews are still Mixed right now, and I know there's still a lot I haven't done well enough
+There will still be bugs, balance still needs slow tuning, and there are features people have waited a long time for that I still haven't made
+What I can promise is that I'll keep updating, and I won't just finish and run (even if I wanted to run, I couldn't bear to lol)
+
+[h2][color=yellow]7. Final words[/color][/h2]
+I hope you enjoy the game (｀・ω・´)
+Questions or suggestions, just say so in the comments or the community, I read them all
+Whatever gameplay you want or whatever feels clunky, feel free to bring it up
+
+Thank you all, and if you think the game is pretty good, please follow and leave a positive review!

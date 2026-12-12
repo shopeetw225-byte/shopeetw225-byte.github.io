@@ -1,0 +1,48 @@
+v1.0.2: Windows white-image fix, common drops in box results, Open 10
+发布日期：2026-12-04 00:15（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411375?l=german
+
+Hello, shareholders! This is Juanmao.
+
+After launch, some of you reported that on certain Windows PCs, portraits and large images turned into white blocks or disappeared entirely. That one is on me: right before launch I switched to a different image compression to save video memory, and some graphics cards could not handle it. v1.0.2 switches everything back to the original settings, so images display normally after updating. Sorry for the trouble!
+
+While I was at it, I also fixed the things most of you asked about in the group:
+
+[h2]Steam Supply Boxes[/h2]
+[list]
+[*]The four Steam heroes are now in every supply box pool.
+[*]Hourly hero boxes and supply boxes now share one entrance.
+[*]Box results now also show items that go straight into your game (supply gear, era collectibles) as common cards, with a slightly toned-down reveal.
+[*]When you have more than 10 boxes, an "Open 10" button appears under the Open button.
+[*]"Buy" in the market list now opens a Steam search page for that item. Items nobody had listed yet used to open an error page; that is fixed.
+[/list]
+
+[h2]Tutorial[/h2]
+[list]
+[*]The tutorial no longer forces actions: the dark overlay on forced steps is gone, and lesson dialogs now have a close button.
+[*]Only one guide hand at a time; the forging lesson ends by pointing at "Equip"; the training lesson takes you to Talent Training.
+[*]Tapping a training lesson's wooden sign counts as having seen that lesson.
+[*]Small windows that cover the guide target now move out of the way.
+[*]The morale line in Stage 1 no longer freezes for several seconds.
+[/list]
+
+[h2]Fortress and Tavern[/h2]
+[list]
+[*]Fortress "Collect All" also collects processing workstation output into storage; rushed output goes straight into storage too.
+[*]The first time you single-click an unlocked building, a one-time hint tells you to double-click to enter.
+[*]Tavern commissions now unlock at a fixed 12 heroes instead of scaling with your roster size.
+[*]Tavern pity cards now say exactly which pity each row is, and tapping one takes you there.
+[/list]
+
+[h2]Combat and UI[/h2]
+[list]
+[*]New animation for heroes dropped in battle: a pillar of light rises, the hero steps out, then flies into the chest.
+[*]Ground auras and area glows now have soft edges instead of looking like boxes.
+[*]Removed the white chain badge on skill names.
+[*]During auto-advance, the battle report window stays open until you close it.
+[*]Character detail cards stay put when enlarged instead of closing and popping back.
+[*]The "Equipment" tab on the character page no longer sticks out of the panel.
+[*]Idle loot cards: material tooltips appear after a short pause, open with one tap, and no longer cover the materials.
+[/list]
+
+If anything feels off or you have ideas, leave a comment or tell us in the group. I read everything.

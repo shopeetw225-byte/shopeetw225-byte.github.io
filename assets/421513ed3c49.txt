@@ -1,0 +1,199 @@
+Wie es mit Idle Agency weitergeht, und wie ich das Spiel Stück für Stück gebaut habe
+发布日期：2026-12-12 12:54（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125379?l=german
+
+Liebe Anteilseigner, ich bin Juanmao
+
+Im Post zur ersten Woche waren die Pläne ziemlich knapp, deshalb gibt es diesmal einen eigenen Beitrag, in dem ich sie genauer erkläre
+Außerdem wollte ich mich schon lange mal richtig bei euch bedanken und bei der Gelegenheit erzählen, warum ich dieses Spiel mache und wie es Stück für Stück entstanden ist
+Es ist ein bisschen lang geworden, lest einfach die Teile, die euch interessieren
+
+[h2][color=yellow]1. Erst mal danke[/color][/h2]
+Seit dem Start am 3. Dezember sind über 3000 Kopien verkauft worden, für einen Neuling wie mich, der zum ersten Mal ein Spiel macht, eine Zahl, von der ich nicht mal zu träumen gewagt hätte
+Vor dem Start war ich mir die ganze Zeit unsicher, und im schlimmsten Fall, dachte ich, kauft es kaum jemand und ich habe mir eben ein Spiel gebaut, das ich selbst nebenbei laufen lassen kann (zur Not spiele ich halt allein ==)
+
+Spiele machen heißt meistens vor dem Rechner sitzen, ein bisschen schreiben, ein bisschen idlen lassen, wieder ein bisschen ändern, und manchmal saß ich bis Mitternacht dran und wusste nicht, ob das überhaupt jemand spielen wird
+Am 8. Oktober kam die Demo raus, und zum ersten Mal sah ich Fremde mein Spiel spielen und in der Community besprechen, wie man die Aufstellung baut. Das war ein seltsames Gefühl, als wäre das Spiel endlich nicht mehr nur meine eigene Sache
+Je näher die Vollversion kam, desto nervöser wurde ich. Die Nacht vor dem Start habe ich kaum geschlafen und immer nur gedacht, hoffentlich geht nichts Großes schief (und dann ging tatsächlich was schief 233333)
+Am 3. Dezember kam die Vollversion raus, ich saß im Backend und habe ständig aktualisiert, und als die erste Bestellung reinkam, war ich einfach sprachlos
+[img]{STEAM_CLAN_IMAGE}/46216320/30bb93d8fbe1e06b32d2202d20511206b8acebcf.png[/img]
+Dann tauchten die Probleme eins nach dem anderen auf, auf manchen PCs wurden die Charakterbilder zu weißen Kästen, und das Tutorial war noch Pflicht. Die Tage war ich echt nervös und hatte Angst, dass euer erster Eindruck einfach ist, das Spiel ist schlecht gemacht (＞﹏＜)
+Unterwegs bin ich in viele Probleme und Fallen getappt (wischt Tränen weg), aber inzwischen sieht es endlich nach etwas aus
+
+Seit dem Start war in der Community immer was los, manche melden Bugs, manche machen Vorschläge, manche fragen, wie man die Aufstellung baut und die Ausrüstung kombiniert
+[img]{STEAM_CLAN_IMAGE}/46216320/4b098f0a2711852bf6fde14e6a6b080071f225c8.png[/img]
+In den Tagen habe ich praktisch nebenher die Community gelesen und gefixt, und kaum war eine Version fertig, kamen schon neue Probleme rein. Ich war so beschäftigt, dass ich auf viele Nachrichten nicht antworten konnte (ich habe euch wirklich nicht absichtlich ignoriert 0.0), dafür erst mal eine Entschuldigung
+
+Es gibt so viele, denen ich danken will
+Danke an jeden Anteilseigner, der das Spiel gekauft hat und Geld ausgibt, um ein mit KI gemachtes Spiel von einem Anfänger zu unterstützen (danke, dass ihr nicht die Nase rümpft)
+Danke an die Anteilseigner, die in der Community Bugs melden. Viele Probleme finde ich beim eigenen Testen einfach nicht, erst durch eure Meldungen in der Community weiß ich, was kaputt ist
+Danke an die Anteilseigner mit positiven Bewertungen. Wenn ich sehe, dass jemand über hundert oder über zweihundert Stunden idlen lässt, rührt mich das wirklich
+Und danke auch an die Anteilseigner mit negativen Bewertungen. Ich habe jede einzelne gelesen, Schwierigkeitssprung, Nachschubkisten mit nutzlosem Zeug, man nutzt immer dieselben paar Helden, unverständliche Gegenstandsbeschreibungen, das alles wurde später meine Liste zum Verbessern (die Liste wird immer länger ==)
+Danke auch an die Freunde, die geholfen haben. Allein ein Spiel zu machen ist echt nicht leicht, und wo ich nicht hinterherkam, habe ich Freunde zur Hilfe gerufen. Ohne sie hätte ich diese Woche nicht durchgehalten
+
+[h2][color=yellow]2. Wie es weitergeht[/color][/h2]
+Dieser Teil hat zwei Hälften, was fest geplant ist, steht unter Vorschau, was ich noch überlege, steht unter Zeitplan
+
+[h3][color=yellow]Vorschau[/color][/h3]
+① Albtraum-Etappen, eine Etappenreihe, die schwerer ist als der Schwer-Grad
+② Arena, deine Aufstellung gegen die anderer Anteilseigner
+③ Prüfungsturm, eine eigene Herausforderung Etage für Etage abseits der Hauptlinie
+④ Stellvertreter-System
+⑤ Mehr Ausrüstung und Helden kommen laufend dazu
+
+Unten plaudere ich zu jedem Punkt noch ein bisschen, das meiste ist in der Entwicklerversion schon in Arbeit (ist etwas viel Gerede geworden, lest es trotzdem, lol)
+Vorweg, ich werde weiter daran ändern und nachdenken, beim echten Release muss es nicht genau so aussehen, nehmt es einfach als Richtung
+Das alles kommt nur in die Vollversion, nicht in die Demo, und in der Vollversion ist es aktuell auch noch nicht freigeschaltet, es kommt erst, wenn es fertig und getestet ist
+
+[color=yellow]Albtraum-Etappen[/color]
+Auf dem Grad-Schild der Kapitelkarte ist das Albtraum-Feld gerade gesperrt und zeigt demnächst, genau darauf wartet es (noch ein bisschen Geduld, ist in Arbeit 0.0)
+Albtraum ist eine weitere Stufe über dem Schwer-Grad und hat wie der Schwer-Grad einen eigenen Fortschritt, man muss also von vorn Etappe für Etappe hoch, und wer in der Epochenprüfung den Albtraum-Teil schafft, schaltet den Albtraum-Grad dieser Epoche frei
+[img]{STEAM_CLAN_IMAGE}/46216320/018f0637ce135f8f2eb3eca4b9d465dbd013d617.png[/img]
+Diesmal wird es auf andere Art schwerer, die Gegner bekommen nicht einfach immer mehr Leben, stattdessen stellt ein Kampf zwei Aufgaben gleichzeitig, zum Beispiel eine Gruppe, die gegen Physisch schwach ist, und eine, die gegen Magie schwach ist, und man braucht auch für beide Gruppen genug Schwächungen, eine einzige Aufstellung kann kaum alles abdecken
+Im Albtraum lädt sich die Moral nicht jede Runde von selbst auf, Ultis muss man sich erkämpfen, und Flächenkontrolle hält im Albtraum nur ein Ziel fest, das ganze Feld mit einem Kontroll-Setup festzunageln wird also schwer (Kontroll-Fans, bitte noch nicht schimpfen 0.0)
+Jede Albtraum-Etappe hat wie Hauptlinie und Schwer-Grad eine Wertung von C bis SSS, SSS gibt es nur, wenn man in einer Runde fertig ist, und jedes Kapitel hat Meilensteine, für genug Wertungen gibt es eine einmalige Belohnung
+Wer den Schwer-Grad komplett schafft, bekommt aktuell höchstens den vierfachen Idle-Ertrag, nach dem kompletten Albtraum steigt das auf das Sechsfache, eine kleine Belohnung für alle, die durchkommen
+Gesperrt ist es bisher, weil es im Test zu leicht war, und ich wollte nicht, dass ihr mit einer zu lockeren Version schon alle Erstabschluss-Belohnungen abräumt. Den Albtraum-Schwierigkeitsgrad kann ich erst abstimmen, wenn die Stellvertreter fertig und eure Teams stärker sind, deshalb kommt er nach den Stellvertretern
+
+[color=yellow]Stellvertreter-System[/color]
+Stellvertreter werden nach Hauptetappe 2000 freigeschaltet, jeder eingesetzte 5-Sterne-Held kann einen Stellvertreter mitnehmen, ein Team höchstens zehn, die Hauptfigur nimmt keinen mit und wird auch keiner
+Ein Stellvertreter ist ein Held, der in diesem Team nicht im Einsatz ist, auch 5-Sterne- und Steam-Helden gehen
+Stellvertreter kämpfen nicht mit, belegen kein Feld und werden nicht getroffen, sie geben je nach Rang einen Teil ihrer Grundwerte an den Helden ab, der sie mitnimmt, bei niedrigem Rang etwas mehr als die Hälfte, bei hohem gut vier Fünftel, Leben zählt nur zu sieben Zehnteln, Tempo wird nicht geteilt
+Ab Stellvertreter-Rang 10 kann sich der Held, der ihn mitnimmt, außerdem eine Persönliche Passive leihen, die zu vier Zehnteln wirkt, Signaturfähigkeit, Aura und Eröffnung werden nicht verliehen
+Ein Stellvertreter kostet die Hälfte, abgerundet, 4 Kosten werden 2, 3 und 2 Kosten werden 1, und ein Held mit 1 Kosten ist als Stellvertreter gratis. Die Kosten der Stellvertreter zählen zusammen mit den eingesetzten Helden zum Kostenlimit
+Heißt also, Stellvertreter muss man nicht extra aufziehen, es gibt kein neues Material und keine eigene Ausrüstung, wie stark sie sind, hängt nur davon ab, wie weit der Held schon ausgebaut ist, und Helden, die ihr trainiert habt, die aber nie zum Einsatz kamen, sind endlich zu was gut (liebe Ersatzbank, ab zur Arbeit)
+Jede der fünf Aufstellungen wird einzeln belegt, beim Zurücksetzen eines Helden bleibt die Stellvertreter-Zuordnung erhalten, Stellvertreter bringen keinerlei Steam-Gegenstände, und auch ohne gekaufte Steam-Helden bekommt man alle Plätze voll
+
+[color=yellow]Prüfungsturm[/color]
+Der Prüfungsturm ist von der Hauptlinie getrennt, eine Etage ist eine Etappe, dreißig Etagen sind ein Kapitel, und die ersten zwanzig Kapitel greifen die Themen von Kapitel eins bis zwanzig der Hauptlinie auf, Orte und Bosse aus der Hauptlinie tauchen auf neue Art wieder auf
+[img]{STEAM_CLAN_IMAGE}/46216320/48492b79301cbfd9a8a44256d6a89dc2e78b18bd.png[/img]
+Die erste Runde hat 600 Etagen, danach geht es weiter nach oben, der Turm hat kein Ende, wie hoch du kommst, hängt davon ab, wie stark deine Aufstellung ist, im Grunde ein Ort, an dem man sieht, wie gut man trainiert hat
+Jede Etage ist ein Bosskampf mit einem bis vier Gegnern zu Beginn, wenige, aber jeder davon ist zäh. Ein Turm hat drei Abschnitte, Normal, Schwer und Albtraum, je höher, desto schwerer, und die späteren Abschnitte bringen Aufgaben wie im Schwer-Grad und im Albtraum
+Die Belohnungen im Turm sind anders als in der Hauptlinie, die Hauptlinie gibt Gold, Erfahrung, Set-Teile und Kapitelmaterial, der Turm gibt nichts davon, sondern Turmkisten
+Es gibt drei Arten Turmkisten, in jedem Kapitel fällt alle zehn Etagen eine Art. Die Meisterkiste gibt Set-Meisterschaft-Erfahrung und die Set-Teile dieses Kapitels, die Zeichenkiste gibt Marken von Helden, die du schon komplett hast, die Geisterkiste gibt Geistereier und Geisteressenz, und im Turm kann man außerdem turmexklusive legendäre Ausrüstung und legendäre Schutzgeister farmen
+Man kann Etagen stürmen oder auf einer Etage bleiben und idlen, je nachdem, in welchen zehn Etagen man bleibt, farmt man eine andere Turmkiste, ähnlich wie in der Hauptlinie (wer vom Klettern müde ist, lässt es einfach laufen, ist ja ein Idle-Spiel)
+Beim Stürmen gilt, wenn man eine Etage außer einer Kapitelwall-Etage ohne Verluste in drei Runden schafft, springt man in einem Rutsch bis vor die nächste Kapitelwall-Etage, die übersprungenen Etagen zählen als geschafft und die Erstabschluss-Belohnungen werden nachgereicht, Turmkisten gibt es aber nur fürs echte Kämpfen
+Etage zehn, zwanzig und dreißig jedes Kapitels sind Kapitelwall-Etagen, die muss man immer richtig kämpfen, überspringen geht nicht
+
+[color=yellow]Arena[/color]
+Die Arena hat zwei Gruppen, in Unbegrenzt darf man alles mitbringen, Steam-Ausrüstung und Steam-Helden inklusive, in Standard werden Stufe und Ausrüstung auf denselben Stand gebracht, da zählen Aufstellung und Positionen
+[img]{STEAM_CLAN_IMAGE}/46216320/b029b1bbb437c7cecfaeeca9197cbafcfc259826.png[/img]
+Der Ablauf ist ungefähr so, zuerst auf der Arena-Seite eine Aufstellung als Verteidigung wählen, die Gruppe festlegen, hochladen und dann Gegner suchen
+Standard ist eine weltweite Rangliste, der Server gibt dir passend zu deinem Rang drei Gegner, einen davon wählst du, ein paarmal am Tag kann man neue ziehen, aussuchen kann man sich die Gegner nicht
+In Unbegrenzt kämpft man vor allem gegen Freunde, man kann sich aber auch jemanden aus der Ruhmeshalle aussuchen
+Dazu gibt es jede Woche einen Arenaboss, alle kämpfen mit ihrer eigenen Aufstellung gegen denselben Boss um Punkte, und der Arenaboss bekommt jede Woche eine neue Aufgabe
+Kämpfe laufen automatisch, zuerst wird lokal gekämpft und dir gezeigt, das Ergebnis ist erst mal ausstehend, dann rechnet der Server mit derselben Aufstellung und demselben Seed noch mal nach, und erst das ist das offizielle Ergebnis
+Wer verteidigt, sieht beim nächsten Öffnen der Arena, wer zuletzt angegriffen hat und ob er gewonnen oder verloren hat, und jeder Kampf lässt sich wiederholen
+Belohnungen sind nur Optik, Titel, Rahmen und andere Dinge ohne Kampfkraft, verteilt nach Teilnahme, die Platzierung ändert nur die Rahmenfarbe, es gibt weder Ressourcen noch Steam-Gegenstände, ein hoher Rang macht nicht stärker, und Schummeln bringt nichts
+Die Arena läuft in Saisons, am Saisonende gibt es Rahmen und Titel, der Spielstand wird nicht zurückgesetzt (das mit dem Server lerne ich auch erst beim Machen)
+
+[color=yellow]Ranglisten[/color]
+Ranglisten hängen an Arena und Prüfungsturm, es gibt mehrere verschiedene
+In der Arena hat Standard die weltweite Rangliste, Unbegrenzt vor allem die Freundesrangliste, und in der Ruhmeshalle kann man sich die Aufstellungen anderer ansehen
+Der Prüfungsturm hat eine Turmrangliste, da zählt, wer höher kommt. Es gibt zwei davon, in einer zählt alles, in der anderen nur Ergebnisse ohne Steam-Gegenstände, wer keine Steam-Gegenstände nutzt, hat in beiden dasselbe Ergebnis
+Die Turmrangliste zählt nur Kapitelwall-Etagen, erreicht man eine, rechnet der Server mit derselben Aufstellung noch mal nach, nur ein Sieg kommt auf die Liste, und bei gleicher Etage steht vorn, wer weniger Runden braucht
+Etagen, die man offline stürmt, zählen ganz normal, kommen aber erst auf die Liste, wenn sie beim nächsten Onlinegehen nachträglich bestätigt werden, und Bestätigungen sind pro Tag begrenzt
+Jede Kapitelwall-Etage hat außerdem einen Etagenherrn, also die Person, die sie in den wenigsten Runden geschafft hat. Alle können sich die Aufstellung ansehen und per Wiederholung schauen, wie gekämpft wurde, wer seine Aufstellung nicht zeigen will, kann das abschalten
+Auch die Plätze auf den Ranglisten ändern nur Rahmenfarbe und Titel, es gibt keine Ressourcen, am Saisonende wird nur abgerechnet, Etagen und Ranglisten werden nicht zurückgesetzt
+Das alles zählt erst, wenn der Server es nachgerechnet und als in Ordnung bestätigt hat, deshalb ist es wie die Arena noch im Test
+
+[color=yellow]Trainingspuppen[/color]
+Die Trainingspuppen sind ein kleines Stück, das zuerst aus der Arena herausgelöst wurde, man schlägt auf Trainingspuppen, die nicht zurückschlagen, mit so viel Leben, dass sie nicht umfallen
+[img]{STEAM_CLAN_IMAGE}/46216320/7320e63194b4c398481f7a94a03987e8641f8887.png[/img]
+Man kann eine, vier oder zwölf Puppen wählen, es gibt sie ohne Verteidigung, mit hoher physischer oder mit hoher magischer Verteidigung, und jede Woche schlagen alle auf dieselbe Puppengruppe
+Gekämpft wird immer zehn Runden, die Punkte ergeben sich aus dem Gesamtschaden dieser zehn Runden
+Damit kann man testen, wie viel Schaden die eigene Aufstellung wirklich macht, ob Einzelziel oder Flächenschaden stärker ist und ob man Probleme mit hoher physischer oder magischer Verteidigung hat, einmal draufhauen und man weiß es, und vor und nach einem Wechsel von Ausrüstung oder Positionen sieht man auch den Unterschied
+Für jede Kombination kann man wählen, ob sie für die Wertung zählt oder nur Training ist, gewertete Versuche sind pro Tag begrenzt, und die Seite zeigt deine Bestleistung für diese Kombination
+Vor dem ersten Mal gibt es einen kurzen Hinweis, dass deine Aufstellung und Ausrüstung hochgeladen und fürs Balancing genutzt werden, je mehr ihr draufhaut, desto besser kann ich die Werte begründen (also wenn die Puppen offen sind, bitte fleißig draufhauen, lol)
+Bei den Puppen wird kein Kampf abgespielt, das Ergebnis erscheint direkt auf derselben Seite, Seite und Server sind beide in Arbeit und noch im internen Test
+
+[color=yellow]Mehr Ausrüstung und Helden[/color]
+Ausrüstung und Helden kommen laufend dazu, und die Möglichkeiten für Aufstellungen werden immer mehr
+Alles Neue schreibe ich in die Update-Ankündigungen
+
+[h3][color=yellow]Zeitplan, ich entscheide je nach Fortschritt[/color][/h3]
+Edelstein-System, Veredelung von Ausrüstung, Synergie-Fähigkeiten für einige 5-Sterne-Helden, eigener Ausbau für die Hauptfigur
+Über diese Punkte denke ich noch nach, ob sie kommen und was zuerst, hängt davon ab, wie es weiterläuft (bitte noch nicht drängeln 233333)
+Das Läutern von Ausrüstung ist mit 1.0.9 schon gekommen, Steam-Set-Teile können mit Läutersteinen und Gold einen neuen Satz Nebenwerte würfeln, Läutersteine sollen später in die Steam-Nachschubkisten, und wenn es so weit ist, gibt es eine eigene Ankündigung
+[img]{STEAM_CLAN_IMAGE}/46216320/c6d051e860c34a9ea76c792d7edffa167783a299.png[/img]
+Schreibt mir gern in die Kommentare, was ihr als Erstes haben wollt
+
+[h2][color=yellow]3. Warum ich dieses Spiel mache[/color][/h2]
+Ich spiele selbst extrem viele Idle-Spiele, am liebsten Fortschrittsspiele mit richtig fein durchdachten Zahlen, zuzusehen, wie die Zahlen langsam steigen, macht einfach süchtig
+Nach Feierabend lasse ich am liebsten etwas laufen und farme, vor dem Schlafen stelle ich Auto-Vorrücken an, und morgens schaue ich als Erstes nach, bis zu welcher Etappe es gekommen ist
+[img]{STEAM_CLAN_IMAGE}/46216320/8e43842a9c429cda3b5f5f37f635bec37181225a.png[/img]
+
+Aber je mehr ich spielte, desto weniger ertrug ich Gacha und Werbung
+Früher musste ich in anderen Idle-Spielen für einen Boost erst dreißig Sekunden Werbung schauen, nach ein paar Malen hatte ich genug (in dreißig Sekunden schafft man locker ein paar Etappen)
+In einem Gacha-Spiel habe ich mal lange gespart und dann bei einem Zehnerzug komplett danebengegriffen (tut heute noch weh), seitdem rühre ich Gacha kaum noch an
+[img]{STEAM_CLAN_IMAGE}/46216320/2c7adf48644c717bee878ae6394c29ea90c1489c.png[/img]
+Dann noch Werbung mitten im Idlen, und wer festhängt, soll bezahlen, vor allem in manchen Onlinespielen, irgendwann ist man davon einfach müde
+
+Also dachte ich mir, warum nicht selbst eins machen
+Ein Idle-Spiel zum Einmalkauf, ohne Kaufdruck, das man ewig farmen lassen kann und das nebenbei offen bleibt, ohne zu stören
+
+[h2][color=yellow]4. Wie das Spiel entstanden ist[/color][/h2]
+Bei diesem Teil will ich ehrlich sein
+Ich bin ein absoluter Anfänger und das ist mein erstes Spiel, und ich hatte nie vor zu verheimlichen, dass ich es mit KI mache, ohne KI hätte ich ehrlich nicht das Können, ein Spiel zu bauen (da gibt es echt nichts zu beschönigen ==)
+Das Spiel habe ich zusammen mit KI gemacht, danach habe ich es selbst immer wieder laufen lassen, und wo es keinen Spaß gemacht hat, habe ich weiter geändert
+Vom Anfang bis zum Start waren es insgesamt ungefähr ein paar Monate
+[img]{STEAM_CLAN_IMAGE}/46216320/5bba07ccb90743a1f256ac4d442353293b8b8b77.png[/img]
+
+Viele Designs kommen aus meinen eigenen Spielgewohnheiten
+Ich hasse es, Ausrüstung Stück für Stück zu vergleichen, also gibt es Auto-Ausrüsten, ein Klick und die Ausrüstung sitzt
+[img]{STEAM_CLAN_IMAGE}/46216320/9b51aac9fbc801fb01de86b854b0fbfc341bcf11.png[/img]
+Ich habe ein schlechtes Gedächtnis und weiß selbst nicht mehr, welches Gebäude auf welcher Stufe was freischaltet, deshalb gibt es Meilenstein-Sterne an den Upgrade-Knöpfen
+Auch ich bin schon an der Agenturhalle hängen geblieben, genug Gold für die Goldmine gespart, draufgeklickt und erst dann gemerkt, dass die Halle nicht nachgezogen hat (im eigenen Spiel selbst festgesteckt, lol)
+[img]{STEAM_CLAN_IMAGE}/46216320/6c6b564ad4e517ed41bee496d9c935d07a66539c.png[/img]
+Und einmal war ich am Wochenende einen ganzen Tag unterwegs, und als ich zurückkam, standen alle vier Produktionsgebäude still, seitdem achte ich besonders darauf, dass Idlen und Offline gut funktionieren
+Auch beim Programmieren lasse ich mein Spiel nebenher laufen, schreibe ein bisschen, schaue rüber, und die Ressourcen sind schon wieder gestiegen, in dem Moment denke ich, das Spiel ist vielleicht wirklich spielbar
+
+In der Demo-Zeit habe ich viel Feedback von Spielern bekommen und auch mehrere Devlog-Videos gemacht, also beim Bauen immer auf eure Meinung gehört
+[img]{STEAM_CLAN_IMAGE}/46216320/5ba6a2a359c802cf0bd6792dbe9b791cb1b2d4d1.png[/img]
+Die Vollversion hat den Steam-Community-Markt, beim Idlen fallen Steam-Nachschubkisten, und die Helden und Set-Teile darin kann man im Spiel nutzen oder auf dem Markt handeln
+[img]{STEAM_CLAN_IMAGE}/46216320/c3369cf671b8ca6a4d03acdb2c39d19338607289.png[/img]
+Die echte Prüfung kam erst nach dem Start, 5 Updates in 6 Tagen (Finger auf Höchstgeschwindigkeit), weiße Kästen statt Charakterbildern auf manchen PCs behoben, das Tutorial ist kein Zwang mehr, Schwer-Grad und Normal-Grad sind offen, im Kampf gibt es eine Pause, das Lager kann Massen-Zerlegen, und mit 1.0.9 fiel das Wochenlimit beim Fertigen weg und die Garantie-Seite wurde überarbeitet
+Was sich jeweils geändert hat, steht in den Update-Ankündigungen, und eure gemeldeten Probleme fixe ich weiter
+[img]{STEAM_CLAN_IMAGE}/46216320/d2c8d37d5a70574de8db43c8c206349a685df3cd.png[/img]
+
+[h2][color=yellow]5. Jeden Tag ein Haufen großer und kleiner Bugs[/color][/h2]
+Seit dem Start fixe ich praktisch jeden Tag einen Haufen großer und kleiner Bugs, damit alle mit Freude spielen können
+[img]{STEAM_CLAN_IMAGE}/46216320/a84678a5f6944956e17861356a801cd95a9360a2.png[/img]
+Morgens schaue ich als Erstes in Community und Kommentare, ob es neue Fehlermeldungen gibt, was sich nachstellen lässt, fixe ich am selben Tag, teste es selbst einmal und bringe eine Version raus, abends schaue ich noch mal nach neuen Problemen
+
+Ein paar große gab es
+Gleich nach dem Start meldeten Anteilseigner, dass auf manchen Windows-PCs Charakterbilder und große Grafiken zu weißen Kästen wurden oder ganz verschwanden. Es stellte sich heraus, dass ich vor dem Start eine andere Bildkompression genommen hatte, um Grafikspeicher zu sparen, und manche Grafikkarten kamen damit nicht klar (Grafikspeicher gespart, Charakterbilder verloren), erst mit 1.0.2 und der Rückkehr zu den alten Einstellungen war es gelöst
+Dann gab es ein Problem mit Spielständen, wenn beim Starten ein Fehler auftrat, konnte eine leere Festung den alten Spielstand überschreiben. Als ich das gesehen habe, bin ich echt erschrocken, mit 1.0.5 ist es behoben, jetzt überschreibt ein leeres neues Spiel keinen Spielstand mit Fortschritt mehr
+Wenn schon ein Spielstand da war, konnte man auf dem Titelbildschirm den Hauptknopf versehentlich als Spielstand löschen und neu beginnen drücken, auch das ist mit 1.0.6 behoben
+Beim Abbrechen eines Auftrags wurden bereits abgelaufene Aufträge mit abgebrochen und ohne Belohnung, seit 1.0.6 werden sie normal abgerechnet
+
+Kleine gab es noch mehr
+Das Kampf-Mini-Fenster verschwand beim Ziehen, mit leerer Aufstellung hing sich das Spiel beim Verkleinern zum Mini-Fenster auf, nach einer Ulti ruckelte das Bild kurz, Anwerben in der Taverne und Auto-Entsendung reagierten nicht, beim Kistenöffnen blitzte manchmal 0 Kisten geöffnet auf, zu lange Warennamen verschwanden in der Kursliste, das alles wurde mit 1.0.5 auf einmal behoben (wenn ich das so aufliste, finde ich es selbst absurd)
+1.0.7 hat behoben, dass sich die Seiten der Tavernen-Aufträge manchmal nicht anklicken ließen und die Kraft der Positionen auf der Trupp-Seite zwei Pluszeichen zeigte
+1.0.8 hat behoben, dass das Einsammeln von Material in der Produktionsverwaltung an einem Feld hing, zwei legendäre Teile, die fälschlich im Beinschutz-Platz lagen, sind jetzt echte Brustpanzer (die Hose, die ihr tagelang getragen habt, war eigentlich ein Oberteil, lol), und manche Texturen waren zu dunkel
+Seit 1.0.6 hängen an Problem melden auch Grafikkartenname, Treiberversion und Grafikspeicher-Nutzung, damit sich Grafikprobleme leichter finden lassen
+
+Ich weiß, ein Hänger oder ein weißer Bildschirm, und die Laune ist dahin, deshalb fixe ich, was geht, möglichst am selben Tag
+Viele Bugs finde ich selbst gar nicht, die kommen alle von euren Meldungen in der Community, noch mal danke dafür (eure Augen sind viel schärfer als meine)
+Ein paar kleine Kleinigkeiten liste ich nicht einzeln auf, was jeweils gefixt wurde, steht in den Update-Ankündigungen
+
+[h2][color=yellow]6. Wie es mir gerade geht[/color][/h2]
+Ehrlich gesagt war diese Woche ein ziemliches Auf und Ab
+In den ersten Tagen nach dem Start zu sehen, wie die Verkäufe langsam steigen, hat mich echt gefreut
+Später gab es aber auch einige Rückerstattungen, und als ich las, dass manche ein KI-Spiel nicht spielen wollen, tat das schon weh (wischt Tränen weg)
+[img]{STEAM_CLAN_IMAGE}/46216320/37b60ebf80469e51424eccc9075cf93712273112.png[/img]
+Ich verstehe gut, dass manche bei KI gleich keine Lust mehr haben, daran kann ich nichts ändern ╮(╯▽╰)╭ Was ich tun kann, ist ein gutes Spiel machen, damit die, die es spielen wollen, Spaß haben
+Wie soll ich sagen, bei negativen Bewertungen bin ich auch mal kurz geknickt, aber wenn ich genau hinschaue, haben viele recht, der Schwierigkeitssprung ist echt da, die Beschreibungen sind echt unverständlich, also ändere ich es eben
+Und wenn danach ein Anteilseigner schreibt, dass es jetzt viel mehr Spaß macht, freue ich mich riesig
+[img]{STEAM_CLAN_IMAGE}/46216320/adf254c5303ccf00e1751b067ad313a54489d8ca.png[/img]
+
+Die Steam-Bewertungen sind gerade noch ausgeglichen, ich weiß, dass vieles noch nicht gut genug ist
+Bugs wird es weiter geben, die Balance muss ich noch langsam abstimmen, und manche Funktionen, auf die ihr lange wartet, habe ich noch nicht fertig
+Was ich versprechen kann, ist, dass ich weiter update und nicht einfach abhaue, wenn es fertig ist (selbst wenn ich wollte, könnte ich es nicht übers Herz bringen, lol)
+
+[h2][color=yellow]7. Zum Schluss[/color][/h2]
+Ich hoffe, euch gefällt das Spiel (｀・ω・´)
+Fragen und Vorschläge einfach in die Kommentare oder in die Community schreiben, ich lese alles
+Wenn ihr euch bestimmte Spielweisen wünscht oder etwas unpraktisch findet, sagt es gern
+
+Danke an alle, und wenn euch das Spiel gefällt, folgt uns bitte und hinterlasst eine positive Bewertung!

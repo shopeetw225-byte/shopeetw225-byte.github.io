@@ -1,0 +1,46 @@
+v1.0.7 Update: Normal Tier Opens, Hard Tier Reward Multiplier, DoT Crits
+发布日期：2026-12-07 13:33（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438412775?l=spanish
+
+Thank you for your support! v1.0.7 opens the new Normal tier and adjusts Hard tier rewards along with many quality-of-life improvements. Details below.
+
+【Heroes & Combat】
+- Damage over Time can now crit, scaling with the hero's Crit rate and Crit Damage. Coefficients for the four DoT heroes have been raised to match, and skill descriptions are updated.
+- Immortal Adept: the number of flying swords now scales with the number of enemies; the single-target damage cap against Bosses is raised from 2.0 to 3.0.
+
+【New: Normal tier】
+- The main line is renamed "Easy tier", and a new "Normal tier" of 2000 stages sits between Easy and Hard. Enemies have higher stats but no special rules.
+- Unlocks the same way as the Hard tier: clear main stage 2000. The battle zone map has an "Enter Normal" quick button.
+- First-clear rewards for each Normal stage are half of the same stage in the Hard tier.
+
+【Hard tier】
+- The replay reward multiplier now grows with your Hard tier progress: ×1 with no progress, up to ×4 when the whole Hard tier is cleared, rising with every stage. It applies wherever you idle, on any tier and any stage (Easy included). Gear drops and offline earnings are not affected. Wanted posters on the chapter map show your current multiplier.
+- Hard tier first-clear rewards now use the same four reward types as the main line and appear in the battle results. Saves that already cleared stages receive the difference automatically.
+- Recommended power in the Hard tier now only goes up, never down, giving a smoother early difficulty curve.
+
+【Gear】
+- New Substat: Speed.
+- Salvage changes: gear that has been fed can no longer be salvaged; Grade Up now makes up the Polish difference; gear bundled with Steam crates is protected.
+- Auto Loadout calculations are faster.
+
+【Steam Items】
+- Higher chance of Wild Tokens from Steam crates.
+- Steam set pieces now roll random Substats.
+- If you own two or more of the same Steam set piece, you can turn the extras into Gear Tokens right from the Warehouse with "Make Tokens" (same as the Blacksmith; cannot be undone). The last copy, equipped pieces, and pieces in a Plan can't be converted.
+- Updated Steam set piece descriptions.
+
+【UI & Quality of Life】
+- Faster response when buying on the Market and when clicking hero cards in the Tavern.
+- To Review capacity doubled.
+- The Guardian feeding page opens much faster (about 15 s → under 0.2 s with 400 items in the Warehouse).
+- The "Equip to…" and Auto-recycle pages no longer stutter.
+- Guardian Auto Feeding can now be turned off.
+- Autosave now runs in the background — no more hitch when saving.
+- The Hurry confirmation now shows free uses already spent automatically by research.
+- Prod. Dept. upgrade station: course cards stay after reaching max level, so "Hurry Output" no longer disappears.
+
+【Fixes】
+- Fixed the Tavern "Available / Dispatched" tabs sometimes not responding.
+- Fixed a double plus sign in "Position power" on the Formation page.
+
+If you run into any issues, please let us know in the Discussions. Thanks for playing!

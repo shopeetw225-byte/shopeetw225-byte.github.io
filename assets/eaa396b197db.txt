@@ -1,0 +1,56 @@
+¡El juego completo de Idle Agency sale hoy a las 11:00 (CET)!
+发布日期：2026-12-03 17:30（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411298?l=spanish
+
+¡Hola a todos! Soy Juanmao. ¡El juego completo de [color=yellow]Idle Agency[/color] sale hoy a las 11:00 (CET)!
+
+Durante la demo me llegaron muchísimos comentarios, y el juego completo ha cambiado bastante gracias a ellos. La campaña ha pasado de 800 a 2000 etapas y el Mercado de la Comunidad de Steam ya está abierto. Este juego ha ido mejorando con los comentarios de los jugadores desde el principio y eso no va a cambiar, así que sigue contándome lo que piensas. [color=lightblue]También puedes unirte a nuestro [url=https://discord.gg/uEwdWz2h62]Discord[/url] o a nuestro grupo de QQ [url=https://qm.qq.com/q/8JRcd3X53a]1079312948[/url].[/color]
+
+[color=lightgreen]En pocas palabras: idle + combates automáticos en 4×4 + Mercado de la Comunidad de Steam = te haces más fuerte mientras el juego está abierto[/color]
+
+Resumiendo: reúnes héroes y espíritus guardianes y los colocas en un tablero de 4×4, donde la posición, las combinaciones de clases y la moral deciden el combate. Mientras tanto mejoras la fortaleza, investigas y mandas héroes a encargos, y los recursos siguen subiendo aunque cierres el juego. Con el juego abierto también caen Cajas de suministros, y los héroes y piezas de conjunto que salgan puedes llevarlos al juego o intercambiarlos en el Mercado de la Comunidad de Steam.
+
+Ahora te cuento cómo está el juego y qué hay planeado.
+
+[h3][color=yellow]Contenido del juego completo[/color][/h3]
+[list]
+[*]10 épocas y 2000 etapas de campaña, de ellas 200 etapas de jefe, con 209 tipos de enemigos
+[*]Más de 200 héroes y 12 clases, y 26 de los jefes que derrotes pueden unirse a tu equipo
+[*]22 espíritus guardianes que comparten el tablero de 4×4 con tus héroes
+[*]Equipo en 6 ranuras con atributos aleatorios, y bonificaciones de conjunto con 2 y 4 piezas del mismo conjunto
+[*]8 edificios de fortaleza, 105 investigaciones en 6 ramas y 6 tipos de encargos de la Taberna
+[*]Mercado de la Comunidad de Steam: 20 héroes exclusivos de Steam, 20 piezas de conjunto, 3 espíritus guardianes de Steam, además de fichas comodín y huevos comodín, todo intercambiable
+[/list][color=lightblue]Este lanzamiento es el juego completo, y puedes jugar las 2000 etapas de la campaña hasta el final.[/color]
+
+[h3][color=yellow]Algunas preguntas frecuentes[/color][/h3]
+[color=lightgreen]¿Es acceso anticipado o la versión final?[/color]
+Es la versión final y el contenido está completo. El juego está hecho para seguir creciendo: llegarán modos nuevos y seguiré arreglando lo que no te guste. Puedes comprarlo con tranquilidad.
+
+[color=lightgreen]¿Puedo pasar mi partida de la demo?[/color]
+No. La demo y el juego completo son juegos independientes: el progreso de la demo no se transfiere y el juego completo empieza de nuevo en la etapa 1.
+
+[color=lightgreen]¿Hay logros y guardado en la nube?[/color]
+Sí, las dos cosas: es compatible con los logros de Steam y con Steam Cloud.
+
+[h3][color=yellow]Lo que viene[/color][/h3]
+El juego completo está terminado, pero todavía quiero añadir muchas cosas. Prefiero no prometer demasiado de golpe, pero esto ya está confirmado:
+[list]
+[*]Grado Pesadilla y Grado Difícil: dos líneas de etapas más duras que se abren tras superar las 2000 etapas de la campaña
+[*]Torre de pruebas: una torre de desafíos aparte que se sube piso a piso
+[*]Cosméticos: más aspectos, como marcos de ventana, estandartes de combate y temas del salón, solo visuales y sin bonificaciones de atributos. Más adelante, las Cajas de suministros también darán cosméticos intercambiables
+[*]Arena: enfrenta tu formación a las formaciones de otros jugadores
+[*]Clasificaciones: la clasificación de la Arena y una clasificación de la torre para ver quién sube más alto en la Torre de pruebas
+[/list][color=lightblue]No trabajo con un plan de diseño fijo, así que tú también puedes ayudar a decidir lo que viene. Si quieres algún modo, dímelo.[/color]
+
+[h3][color=yellow]El juego se cierra o no arranca[/color][/h3]
+[list]
+[*]Primero comprueba que Steam haya actualizado el juego a la última versión.
+[*]En la biblioteca de Steam, clic derecho en el juego → Propiedades → Archivos instalados → Verificar la integridad de los archivos del juego.
+[/list][color=lightblue]Si no se arregla, cuéntame en las discusiones o en Discord qué estabas haciendo antes, qué sistema y qué tarjeta gráfica usas. Una captura ayuda mucho. Los reviso uno por uno.[/color]
+
+[h3][color=yellow]Espero tus comentarios[/color][/h3]
+El juego completo acaba de salir, así que seguro que hay cosas que se me han escapado. Si algo resulta incómodo o te parece raro, dímelo en las discusiones, en los comentarios o en Discord. Lo leo todo y seguiré corrigiendo y actualizando el juego según tus comentarios.
+
+[color=yellow]Si te gusta Idle Agency, sigue el juego y deja una reseña en Steam. Para un juego pequeño como el nuestro ayuda muchísimo. ¡Gracias por el apoyo![/color]
+
+[url=https://store.steampowered.com/app/4855890/]Página de Steam del juego completo[/url]

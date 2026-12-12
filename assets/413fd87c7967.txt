@@ -1,0 +1,199 @@
+Lo que viene en Idle Agency, y cómo he llegado hasta aquí
+发布日期：2026-12-12 12:54（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125379?l=spanish
+
+Queridos accionistas, soy Juanmao
+
+En el anuncio de la primera semana los planes quedaron bastante cortos, así que esta vez saco un anuncio aparte para contarlos con más detalle
+Además, llevaba tiempo queriendo daros las gracias como es debido, y de paso contaros por qué hice este juego y cómo lo fui haciendo poco a poco
+Ha quedado un poco largo, leed solo las partes que os interesen
+
+[h2][color=yellow]1. Primero, gracias[/color][/h2]
+Desde el lanzamiento el 3 de diciembre hasta hoy se han vendido más de 3000 copias, y para un novato como yo que hace su primer juego, es una cifra que ni me imaginaba
+Antes del lanzamiento no las tenía todas conmigo, en el peor de los casos casi nadie lo compraría y al menos me habría hecho un juego para dejarlo en idle (como mucho lo juego yo solo ==)
+
+Hacer un juego es pasarse casi todo el tiempo delante del ordenador, escribir un poco, dejarlo en idle un rato, cambiar otro poco, y a veces seguía hasta medianoche sin saber si alguien llegaría a jugarlo
+El 8 de octubre salió la Demo, y la primera vez que vi a desconocidos jugando a mi juego, y encima comentando en la comunidad cómo montar formaciones, fue una sensación muy rara, como si el juego por fin no fuera solo cosa mía
+Cuanto más se acercaba la versión completa, más nervioso estaba. La noche antes del lanzamiento casi no dormí, pensando si saldría algún problema gordo (y vaya si salió 233333)
+El 3 de diciembre salió la versión completa, me quedé en el panel actualizando sin parar, y cuando entró el primer pedido me quedé de piedra
+[img]{STEAM_CLAN_IMAGE}/46216320/0377f69faab858f6607b3ebbb8424da2ceb4c00a.png[/img]
+Luego los problemas fueron saliendo uno tras otro, el arte salía como cuadros blancos en algunos PC, el tutorial seguía siendo obligatorio, y esos días estaba muy agobiado, con miedo de que vuestra primera impresión fuera que el juego estaba fatal hecho (＞﹏＜)
+Por el camino me topé con muchos problemas y caí en muchas trampas (se seca las lágrimas), pero por fin empieza a parecer algo decente
+
+Desde el lanzamiento la comunidad no ha parado, unos reportando bugs, otros dando sugerencias, otros preguntando cómo montar la formación o cómo equiparse
+[img]{STEAM_CLAN_IMAGE}/46216320/87411817b6507162112a0da3e5b87733b5cf37ba.png[/img]
+Esos días básicamente arreglaba mientras leía la comunidad, y nada más sacar una versión ya llegaban problemas nuevos. Estaba tan liado que muchos mensajes se quedaron sin respuesta (de verdad que no os ignoraba a propósito 0.0), así que os pido perdón
+
+Hay muchísima gente a la que dar las gracias
+Gracias a cada accionista que compró el juego, por apoyar con su dinero un juego hecho con IA por un autor novato (gracias por no hacerle ascos)
+Gracias a los accionistas que reportaron bugs en la comunidad, muchos problemas yo solo no los habría encontrado nunca, y solo supe qué estaba roto porque me lo dijisteis
+Gracias a los accionistas que dejaron reseñas positivas, ver a gente con más de cien horas, más de doscientas horas, me emocionó de verdad
+Y gracias también a los que dejaron reseñas negativas, las he leído todas. El salto de dificultad, las cajas de suministros que dan cosas inútiles, usar siempre los mismos héroes, descripciones de objetos que no se entienden, todo eso acabó siendo mi lista de cambios (y la lista no para de crecer ==)
+Y gracias a los amigos que vinieron a echar una mano. Hacer un juego solo no es nada fácil, y para lo que no daba abasto llamé a amigos para que me ayudaran, sin ellos no habría aguantado esta semana
+
+[h2][color=yellow]2. Planes[/color][/h2]
+Esta parte va en dos bloques, lo que seguro que se hará va en Avances, y lo que aún estoy pensando va en Calendario
+
+[h3][color=yellow]Avances[/color][/h3]
+① Grado Pesadilla, una línea de etapas más difícil que el Grado Difícil
+② Arena, tu formación contra las de otros accionistas
+③ Torre de pruebas, un desafío piso a piso aparte de la línea principal
+④ Sistema de lugartenientes
+⑤ Seguirán llegando más equipo y héroes
+
+Abajo me enrollo un poco con cada uno, casi todo ya está en marcha en la versión de desarrollo (me enrollo bastante, aguantadme jajaja)
+Aviso, todo esto lo seguiré cambiando y pensando, y al salir puede que no quede así, tomadlo como una dirección
+Todo esto solo llegará a la versión completa, la Demo no lo tendrá, y en la versión completa tampoco está activado todavía, saldrá cuando esté hecho y probado
+
+[color=yellow]Grado Pesadilla[/color]
+Ahora mismo, en el cartel de cambio de grado del mapa de capítulo, la casilla de Pesadilla está bloqueada y pone Próximamente, y es justo esto lo que está esperando (un poco más de paciencia, ya estoy en ello 0.0)
+Pesadilla es un grado más por encima del Grado Difícil, y como el Grado Difícil tiene su propio progreso de etapas, hay que subirlo desde el principio etapa a etapa. Cuando ganas el tramo Pesadilla de la prueba de época, se abre la Pesadilla de esa época
+[img]{STEAM_CLAN_IMAGE}/46216320/30304d7688e5f411aa22af643c4f0db4e3fd34bc.png[/img]
+Esta vez la dificultad sube de otra forma, la vida de los enemigos ya no se apila sin más, ahora cada combate plantea dos retos a la vez, por ejemplo un grupo débil al daño físico y otro débil a la magia, y además hay que llevar suficientes perjuicios para los dos grupos, así que una sola formación difícilmente cubre todo
+En Pesadilla la Moral no se recupera sola cada turno, las definitivas hay que ganárselas, y el control de masas en Pesadilla solo controla a un enemigo, así que bloquear todo el campo con un solo combo de control será más difícil (los de builds de control, no me insultéis todavía 0.0)
+Cada etapa de Pesadilla, igual que la línea principal y el Grado Difícil, tiene calificación de C a SSS, y SSS solo si lo terminas en un turno. Cada capítulo también tiene hitos, y al juntar suficientes calificaciones puedes reclamar una recompensa única
+Al completar todo el Grado Difícil, el multiplicador de ganancias en inactivo llega ahora como máximo a cuatro veces, y al completar toda la Pesadilla subirá a seis veces, como un pequeño premio para quien lo complete
+Si sigue bloqueado es porque en las pruebas salía demasiado fácil, y no quería que os llevarais las recompensas de 1.ª superación con una versión muy floja. La dificultad de Pesadilla la mediré cuando los lugartenientes estén listos y vuestros equipos sean más fuertes, por eso va detrás de los lugartenientes
+
+[color=yellow]Sistema de lugartenientes[/color]
+Los lugartenientes se abren al superar la etapa 2000 de la línea principal. Cada héroe de cinco estrellas desplegado puede llevar un lugarteniente, como máximo diez por equipo, y el protagonista ni lleva lugarteniente ni hace de lugarteniente
+Un lugarteniente es un héroe que no está desplegado en ese equipo, y los de cinco estrellas y los héroes de Steam también valen
+El lugarteniente no sale al campo, no ocupa casilla y no recibe golpes, y según su Rango cede parte de sus atributos base a quien lo lleva. Con Rango bajo cede algo más de la mitad, con Rango alto algo más de cuatro quintos, la vida solo cuenta siete décimas partes y la velocidad no se cede
+Con el lugarteniente en Rango 10 o más, el titular además puede tomar prestada una de sus pasivas personales, con dos quintos del efecto. Habilidad distintiva, aura, apertura y demás no se prestan
+El costo de un lugarteniente cuenta la mitad, redondeando hacia abajo. Uno de costo cuatro pasa a dos, los de tres y dos pasan a uno, y uno de costo uno sale gratis. El costo de los lugartenientes cuenta junto con el de los héroes desplegados para el costo máximo
+Es decir, no hay que criar a los lugartenientes aparte, no hay materiales nuevos ni equipo exclusivo, su fuerza depende de lo que hayas entrenado a ese héroe, y los héroes que entrenaste y nunca salían por fin sirven para algo (los del banquillo, a trabajar)
+Cada una de las cinco formaciones tiene los suyos, al reiniciar un héroe se conserva la relación de lugarteniente, los lugartenientes no generan ningún objeto de Steam, y se pueden llenar todos sin comprar héroes de Steam
+
+[color=yellow]Torre de pruebas[/color]
+La Torre de pruebas va aparte de la línea principal, una etapa por piso y treinta pisos por capítulo. Los primeros veinte capítulos siguen los temas de los capítulos uno a veinte de la línea principal, y lugares y jefes que ya viste volverán de otra forma
+[img]{STEAM_CLAN_IMAGE}/46216320/fdbbbad925d6667732ef1577915b0bb39278b034.png[/img]
+La primera vuelta tiene 600 pisos, y al terminarla sigue subiendo, la torre no tiene techo. Lo alto que llegues depende de lo fuerte que sea tu formación, vamos, que es un sitio para ver cómo de bien has entrenado
+Cada piso es un combate de jefe, empiezas contra uno a cuatro enemigos, pocos pero todos duros. Cada torre se divide en tres tramos, Normal, Difícil y Pesadilla, cada vez más difíciles, y los tramos altos traen retos como los del Grado Difícil y la Pesadilla
+Las recompensas de la torre no son como las de la línea principal. La línea principal da oro, experiencia, piezas de conjunto y materiales de capítulo, la torre no da ninguna de esas cuatro y a cambio da cofres de torre
+Hay tres tipos de cofres de torre, y en cada capítulo cada diez pisos dan uno. El Cofre de maestría da experiencia de Maestría de conjunto y piezas de conjunto de ese capítulo, el Cofre de emblemas da Insignias de héroes que ya tienes completos, y el Cofre espiritual da huevos de espíritu y Esencia espiritual. En la torre también hay equipo legendario y Espíritus guardianes legendarios exclusivos para farmear
+Puedes subir pisos o quedarte en uno farmeando en idle. Según en qué diez pisos te quedes, farmeas un tipo de cofre, parecido a la línea principal (cuando te canses de subir lo dejas en idle, es un juego idle, ¿no?)
+Al subir, si en los pisos que no son muralla todo el equipo sigue vivo y terminas en tres turnos, saltas de golpe hasta antes del siguiente piso muralla. Los pisos saltados cuentan como superados y se te dan sus recompensas de 1.ª superación, pero los cofres solo salen si combates
+Los pisos diez, veinte y treinta de cada capítulo son pisos muralla, siempre hay que combatirlos de verdad y no se pueden saltar
+
+[color=yellow]Arena[/color]
+La Arena tiene dos divisiones. En Ilimitado puedes llevar de todo, equipo y héroes de Steam incluidos, y en Estándar el nivel y el equipo se igualan a un mismo estándar, así que compiten la formación y las posiciones
+[img]{STEAM_CLAN_IMAGE}/46216320/f71ff8158501500f596bd902c6a413cb7f760726.png[/img]
+El flujo es más o menos así, en la página de la Arena eliges una formación como equipo defensor, eliges división y lo subes, y luego vas a buscar rivales
+Estándar es un ranking global, el servidor te asigna tres rivales según tu puesto y eliges uno, puedes cambiar de tanda unas cuantas veces al día, y no puedes elegir rival tú mismo
+Ilimitado es sobre todo para jugar contra amigos, y también puedes elegir a gente del Salón de la Fama
+Además cada semana hay un Jefe de arena, todos lo atacan con su propia formación y comparan puntuación, y el Jefe de arena cambia de reto cada semana
+Todos los combates son automáticos. Primero se juega en tu equipo para que lo veas, el resultado queda pendiente de confirmar, el servidor vuelve a ejecutarlo con la misma formación y semilla, y lo que sale de ahí es el resultado oficial
+El defensor, la próxima vez que abra la Arena, ve quién le ha atacado hace poco y si ganó o perdió, y cada combate se puede repetir
+Las recompensas son solo aspecto, títulos, marcos y cosas que no suben la fuerza, se dan por participar, el puesto solo cambia el color del marco, no da recursos ni objetos de Steam, subir en el ranking no te hace más fuerte, y hacer trampas no te da nada
+La Arena va por temporadas, al final de cada una se dan marcos y títulos, y la partida no se reinicia (lo del servidor también lo voy aprendiendo sobre la marcha)
+
+[color=yellow]Clasificaciones[/color]
+Las clasificaciones van con la Arena y la Torre de pruebas, y hay varias tablas distintas
+En la Arena, Estándar tiene el ranking global, Ilimitado se centra en el ranking de amigos, y también hay un Salón de la Fama donde ver formaciones de otros
+La Torre de pruebas tiene su tabla de torre, que mide quién sube más alto. Son dos tablas, una cuenta todo y otra solo cuenta resultados sin objetos de Steam, y los accionistas que no usan objetos de Steam tienen el mismo resultado en las dos
+La tabla de torre solo cuenta los pisos muralla. Al llegar a uno, el servidor vuelve a ejecutar el combate con la misma formación, y solo si ganas entras en la tabla. En el mismo piso va primero quien lo hizo en menos turnos
+Los pisos que subas sin conexión también cuentan como subidos, pero para entrar en la tabla hay que esperar a la próxima conexión para completar la certificación, y las certificaciones tienen un límite diario
+Cada piso muralla también registra a un señor del piso, el que lo superó en menos turnos. Todos pueden ver su formación y darle a repetir para ver cómo lo hizo, y si no quieres que vean tu formación puedes desactivarlo
+Los puestos en las tablas también solo cambian el color del marco y los títulos, no dan recursos. Al terminar la temporada solo se hace el recuento, y ni los pisos ni las tablas se borran
+Todo esto solo cuenta cuando el servidor lo ha vuelto a ejecutar y ha confirmado que está bien, así que igual que la Arena sigue en pruebas
+
+[color=yellow]Muñecos de entrenamiento[/color]
+Los muñecos son un trocito que saqué primero de la Arena. Golpeas muñecos de entrenamiento que no devuelven el golpe, con muchísima vida, imposibles de tumbar
+[img]{STEAM_CLAN_IMAGE}/46216320/a087545746bec87996990ceebc0f10dc9e7200bd.png[/img]
+Puedes elegir uno, cuatro o doce muñecos, de tres tipos, sin defensa, mucha defensa física y mucha defensa mágica, y cada semana todos golpean el mismo grupo de muñecos
+Siempre son diez turnos, y la puntuación es el daño total de esos diez turnos
+Sirve para ver cuánto daño hace de verdad tu formación, si es mejor contra un objetivo o en área, si sufre contra mucha defensa física o mágica, lo ves al momento, y golpeando antes y después de cambiar equipo o posiciones también se nota la diferencia
+Cada combinación puede contar para el ranking o ser solo práctica. Las que cuentan tienen límite diario, y la página muestra tu mejor resultado en esa combinación
+Antes del primer intento se avisa de que tu formación y tu equipo se suben para ajustar el equilibrio. Cuanto más golpeéis, más base tendré para ajustar los números (así que cuando salgan los muñecos, porfa id a darles unos golpes jajaja)
+Los muñecos no muestran el combate, al terminar el resultado sale en la misma página. La página y el servidor ya están en marcha, y siguen en pruebas internas
+
+[color=yellow]Más equipo y héroes[/color]
+Seguiré añadiendo equipo y héroes, y habrá cada vez más combinaciones posibles para las formaciones
+Cualquier novedad irá en los anuncios de actualización
+
+[h3][color=yellow]Calendario, decidiré según cómo avance[/color][/h3]
+Sistema de gemas, perfeccionamiento de equipo, habilidades de sinergia para algunos héroes de cinco estrellas, mejora propia para el protagonista
+Estas aún las estoy pensando, puede que no se hagan, y si se hacen y cuál va primero dependerá de cómo vayan las cosas (no me metáis prisa todavía 233333)
+Refinar el equipo ya salió primero en la 1.0.9, las piezas de conjunto de Steam pueden volver a sortear sus atributos secundarios con Piedras de refinado y oro, y las Piedras de refinado pienso añadirlas más adelante a las cajas de suministros de Steam, ya lo anunciaré aparte cuando se abra
+[img]{STEAM_CLAN_IMAGE}/46216320/539091515d4cb38362332136f1c18ede6064056c.png[/img]
+Contadme en los comentarios cuál queréis que llegue primero
+
+[h2][color=yellow]3. Por qué hice este juego[/color][/h2]
+Yo mismo soy un jugador empedernido de juegos idle, y me encantan sobre todo los juegos de progresión con números muy bien diseñados, ver los números subir poco a poco engancha muchísimo
+Mi mayor afición después del trabajo es dejar algo farmeando, antes de dormir dejo el autoavance puesto, y lo primero que hago al levantarme es mirar hasta qué etapa ha llegado
+[img]{STEAM_CLAN_IMAGE}/46216320/545a535a1c0f996084652250686dfa5605cce96b.png[/img]
+
+Cuanto más jugaba, menos soportaba el gacha y los anuncios
+Antes, en otros juegos idle, para un acelerador había que ver treinta segundos de anuncio, y a las pocas veces ya no podía más (en treinta segundos pasas varias etapas)
+En los juegos gacha ahorré recursos muchísimo tiempo y una tirada de diez me salió toda mal (todavía me duele al recordarlo), y después de eso ya no quise tocar mucho el gacha
+[img]{STEAM_CLAN_IMAGE}/46216320/ec14957cd9db0ceac18e2b5d5d6e2a59b4dfe8a1.png[/img]
+Y también el anuncio que salta a mitad de farmeo, y cuando te atascas te piden pagar, sobre todo en algunos juegos online, que al final acaban cansando
+
+Así que pensé, ¿y si hago uno yo?
+Un juego idle de pago único, que no te empuje a gastar, que puedas dejar farmeando siempre y tener abierto a un lado mientras haces otra cosa sin que moleste
+
+[h2][color=yellow]4. Cómo se hizo este juego[/color][/h2]
+En esta parte quiero ser sincero con vosotros
+Soy un novato total y es mi primer juego. Desde el principio no pensé ocultar que lo hago con IA, la verdad es que no tengo el nivel para hacer un juego sin IA (no hay nada que aparentar aquí ==)
+Este juego lo he hecho junto con la IA, al terminar lo dejo en idle una y otra vez para probarlo, y lo que no es divertido lo vuelvo a cambiar
+Desde que empecé hasta el lanzamiento, fueron unos cuantos meses en total
+[img]{STEAM_CLAN_IMAGE}/46216320/5bba07ccb90743a1f256ac4d442353293b8b8b77.png[/img]
+
+Muchas decisiones de diseño salieron de mis propias costumbres como jugador
+Me da muchísima pereza comparar equipo pieza a pieza, así que hice Equipar auto., un clic y te equipa lo mejor
+[img]{STEAM_CLAN_IMAGE}/46216320/aa8c3591d64ef8c1ca16c91f24758a863e911245.png[/img]
+Tengo mala memoria y ni yo me acuerdo de qué desbloquea cada edificio en cada nivel, así que puse estrellas de hito en los botones de mejora
+Yo mismo me atasqué con el Salón de la agencia, juntaba oro para mejorar la Mina de oro y al pulsar descubría que el Salón no estaba al nivel (mi propio juego me atascó jajaja)
+[img]{STEAM_CLAN_IMAGE}/46216320/5ef66d1e017d8014e8f0ad0248541b6e9a27fa13.png[/img]
+Y una vez me la jugué, pasé un fin de semana entero fuera, volví y los cuatro edificios de producción estaban parados, así que después me preocupé mucho de que el idle y lo desconectado funcionaran bien
+Cuando programo también tengo mi juego abierto a un lado en idle, escribo un rato, le echo un vistazo y los recursos han vuelto a subir, y en ese momento pienso que este juego quizá sí se puede jugar
+
+Durante la etapa de la Demo recibí mucho feedback de jugadores, también publiqué varios vídeos devlog, y fui haciendo el juego mientras escuchaba vuestras opiniones
+[img]{STEAM_CLAN_IMAGE}/46216320/82b73fb64f8b9948955fee5194a947c9325104ef.png[/img]
+La versión completa abrió el Mercado de la Comunidad de Steam, al hacer idle caen cajas de suministros de Steam, y los héroes y piezas de conjunto que salen se pueden usar en el juego o vender en el Mercado
+[img]{STEAM_CLAN_IMAGE}/46216320/917366d9516a00fb6650e55f58140492a7d3a833.png[/img]
+La prueba de verdad empezó después del lanzamiento, 5 actualizaciones en 6 días (a toda máquina). Arreglé el arte que salía como cuadros blancos en algunos PC, el tutorial ya no es obligatorio, se abrieron el Grado Difícil y el Grado Normal, el combate tiene pausa, el inventario tiene Reciclaje en lote, y en la 1.0.9 además quité el límite semanal de Forjar y renové la página de Seguro
+Cada cambio está en los anuncios de actualización, y seguiré arreglando lo que me vayáis diciendo
+[img]{STEAM_CLAN_IMAGE}/46216320/efe5cb7754b6c5cc45a8ea4fb136ba92f34bd6f9.png[/img]
+
+[h2][color=yellow]5. Cada día arreglando un montón de bugs grandes y pequeños[/color][/h2]
+Desde el lanzamiento, casi cada día arreglo un montón de bugs grandes y pequeños, para que todos podáis jugar a gusto
+[img]{STEAM_CLAN_IMAGE}/46216320/0117e10eb523a34cb3ae9633a61d7cfb587c0bf4.png[/img]
+Cada mañana miro primero si hay errores nuevos en la comunidad y en los comentarios, lo que se puede reproducir lo arreglo ese mismo día, lo pruebo yo y saco versión, y por la noche vuelvo a mirar si hay problemas nuevos
+
+Los grandes fueron unos cuantos
+Nada más salir, algunos accionistas dijeron que en algunos PC con Windows el arte y las imágenes grandes salían como cuadros blancos o directamente no salían. Resultó que antes del lanzamiento cambié la compresión de imágenes para ahorrar memoria de vídeo, y algunas tarjetas gráficas no lo aguantaban (ahorré memoria, perdí el arte). En la 1.0.2 volví a la configuración original de todo y se arregló
+También hubo un problema con las partidas guardadas, si algo fallaba a mitad del arranque, una fortaleza en blanco podía sobrescribir la partida original. Cuando lo vi me llevé un susto de verdad. Se arregló en la 1.0.5, y ahora una partida nueva en blanco ya no sobrescribe una partida con progreso
+Con una partida ya guardada, en el botón principal de la pantalla de título se podía pulsar por error borrar partida y empezar de nuevo, también arreglado en la 1.0.6
+Al cancelar encargos, los que ya habían vencido se cancelaban también sin dar la recompensa, en la 1.0.6 ahora se liquidan con normalidad
+
+Los pequeños, todavía más
+La ventana pequeña de combate desaparecía al arrastrarla, minimizar el combate con una formación vacía lo bloqueaba, la imagen se trababa un momento tras una definitiva, el reclutamiento de la Taberna y Despacho rápido no respondían, al abrir cajas a veces parpadeaba y abría 0 cajas, y los nombres largos desaparecían en la lista de Precios. Todo eso se arregló junto en la 1.0.5 (al listarlo hasta a mí me parece de locos)
+La 1.0.7 arregló que a veces no se pudiera pulsar la paginación de encargos de la Taberna, y que la fuerza por posición en la página de formación mostrara dos signos más
+La 1.0.8 arregló que el Departamento de Gestión de Producción se atascara una casilla al recoger materiales, convirtió en pecheras de verdad dos piezas legendarias puestas por error en la casilla de grebas (los pantalones que llevabais días eran en realidad una camiseta jajaja), y algunas texturas que se veían oscuras
+Desde la 1.0.6, los reportes de problemas incluyen el nombre de la tarjeta gráfica, la versión del driver y el uso de memoria de vídeo, para investigar mejor los problemas de imagen
+
+Sé que con un solo bloqueo o una pantalla en blanco se le quitan a uno las ganas de jugar, así que lo que se puede arreglar intento arreglarlo el mismo día
+Muchos bugs no los encontraría yo solo, todo gracias a que me los reportáis en la comunidad, así que gracias otra vez (tenéis mejor vista que yo)
+Hay más problemillas varios que no voy a listar uno a uno, cada arreglo está en los anuncios de actualización
+
+[h2][color=yellow]6. Cómo me he sentido estos días[/color][/h2]
+La verdad, esta semana he tenido bastantes altibajos
+Esos días del lanzamiento, ver las ventas subir poco a poco me hizo muy feliz
+Luego vi que también había bastantes reembolsos, y gente diciendo que no quiere jugar a un juego hecho con IA, y eso dolió (se seca las lágrimas)
+[img]{STEAM_CLAN_IMAGE}/46216320/37b60ebf80469e51424eccc9075cf93712273112.png[/img]
+Entiendo perfectamente que haya quien vea IA y no quiera jugar, eso no lo puedo cambiar ╮(╯▽╰)╭ Lo que sí puedo hacer es hacer bien el juego, para que quien quiera jugar se lo pase bien
+Cómo decirlo, cuando veo una reseña negativa me agobio un rato, pero leyéndolas con calma, muchas tienen razón, la dificultad tiene un salto de verdad, las descripciones de objetos de verdad no se entienden, pues a cambiarlo
+Y cuando después de cambiarlo veo a algún accionista decir que ahora es mucho más divertido, me alegro un montón
+[img]{STEAM_CLAN_IMAGE}/46216320/b13140175b97d4fea427e6e23610b35cd3ffd4e0.png[/img]
+
+Ahora mismo las reseñas en Steam siguen siendo variadas, y sé que todavía hay muchas cosas que no están bien hechas
+Seguirá habiendo bugs, el equilibrio hay que ir ajustándolo poco a poco, y algunas funciones que lleváis mucho esperando todavía no las he terminado
+Lo que sí puedo prometer es que voy a seguir actualizando, no voy a terminarlo y salir corriendo (aunque quisiera, no me daría el corazón jajaja)
+
+[h2][color=yellow]7. Para terminar[/color][/h2]
+Espero que os guste el juego (｀・ω・´)
+Si tenéis problemas o sugerencias, decidlo directamente en los comentarios o en la comunidad, lo leo todo
+Si queréis algún modo de juego o algo os resulta incómodo, también es bienvenido
+
+¡Gracias a todos, y si os parece que el juego está bien, seguidnos y dejad una reseña positiva!

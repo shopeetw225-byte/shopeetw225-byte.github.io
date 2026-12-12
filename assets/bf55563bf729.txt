@@ -1,0 +1,64 @@
+v1.0.8 Update: New Rank-V Singles on the Normal Tier, 6-Piece Steam Sets
+发布日期：2026-12-08 19:46（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438414121?l=english
+
+[h2]New Content & Difficulty[/h2]
+[list]
+[*]Added 22 new Rank-V Singles. They drop only while auto-battling on the Normal tier. They can also be targeted with Named Dispatch; once targeted, their drop rate on the Normal tier is ×3.
+[*]Early Normal tier (stages 1–48): on stages with only a few minor enemies, enemy attack and HP have been lowered, so a single enemy is no longer unbeatable.
+[*]When you switch the zone's tier menu to the Hard or Normal tier, you now land directly on the first epoch you haven't finished. Each of the three tiers remembers how far you've progressed.
+[/list]
+[h2]Combat[/h2]
+[list]
+[*]Damage reduction cap raised from 60% to 80%.
+[*]Gear shield (Opening Shield / Last-Stand Shield) cap raised from 50% to 80% (your side only; skill shields and enemies stay at 50%).
+[*]Added a Pause button to the battle page's top bar: while paused, the next battle won't start.
+[*]Turning off "Auto" on the battle page now only affects online play; offline stage progress continues as usual.
+[*]Idle auto-battles now grant full frontier rewards on every win; the online idle hourly rate now shows the amount actually paid out.
+[/list]
+[h2]Hero Seals[/h2]
+[list]
+[*]Seal Up for regular five-star heroes: tokens you get for that hero now go into their seal first, and Wild Tokens can cover any shortfall. You can apply several seals at once.
+[*]Boss token drops are now spread evenly across epochs; the token drop after collecting all heroes no longer requires the collection-line threshold.
+[/list]
+[h2]Gear[/h2]
+[list]
+[*]Warehouse Batch Salvage: drag to select multiple pieces, or select everything or a whole grade in one click.
+[*]Directed Crafting now shows your remaining weekly quota and a countdown to refill (crafting station, Set Overview).
+[*]Two Legendary pieces that were misplaced in the leg armor slot are now proper Chestplates (new art and names; stats and saves unchanged).
+[*]Legendary pieces now always show a Legendary background in drops, the Campaign preview, gear slots on every page, and the Codex.
+[*]Rank-V Single effect text in the Codex now reflects the values actually applied.
+[*]Named Dispatch now explains that only one piece can be targeted at a time, and that Rank-V Set Piece pity is not affected by set targeting.
+[/list]
+[h2]Steam Items[/h2]
+[list]
+[*]Steam sets are now 6 pieces each; 10 new pieces will be added to Supply Boxes in batches.
+[*]Seal Up for Steam Set Pieces: when you're short on tokens, you can borrow tokens from other pieces in the same set.
+[*]Random Substats on Steam Set Pieces have more combinations and can now roll Speed; Speed Substats are stronger (4 per roll, up to 20 per piece).
+[*]Steam heroes' dead effects: only passives, auras, and variation rules that previously did nothing were adjusted.
+[*]Reorganized Supply Box Contents by Stage and the Market listings.
+[*]While waiting for box results, a single click now skips.
+[*]If the result of bringing an item into the game is temporarily unclear, it is now automatically rechecked every 30 seconds.
+[*]Fixed the Steam detail card shifting right after switching through several items, and layout issues with set names and the view-large text card; Steam seals no longer show through onto other screens.
+[/list]
+[h2]UI & Quality of Life[/h2]
+[list]
+[*]Settings: new "Damage numbers" toggle and "Pure idle" toggle (one click switches to the lightest settings; turning it off restores your previous ones).
+[*]The first time you drag out the battle window, it's pinned on top automatically, and the corner mini window shows a one-time tip.
+[*]The hero card wall in Formation now uses multiple rows with vertical scrolling; dropping onto the board no longer stutters.
+[*]The research tag in the Fortress now shows a countdown for the soonest-finishing research; click it to jump straight to the Academy.
+[*]Hero level-up row tidied: owned count is shown only once, and the Reset button has moved next to the Level Up button.
+[*]The wooden signs after a defeat and the Exam signs now name exactly which kind of hero to field or recruit.
+[*]Turning Guidance Tips back on no longer replays tutorials you've already seen; the guide hand no longer points at off-screen buttons.
+[*]Prod. Dept. material collection no longer gets stuck on a slot.
+[*]Based on player feedback, terms in six places now match the names shown on screen.
+[/list]
+[h2]Performance[/h2]
+[list]
+[*]The Guardian feeding page opens faster (full Warehouse: about 1.3 s → 0.3 s).
+[*]The Warehouse list uses less memory during long idle sessions; drops with a full Warehouse and the Blacksmith crafting overview are faster; a hero's first level-up in Hero Details no longer hitches.
+[/list]
+[h2]Fixes[/h2]
+[list]
+[*]Fixed overly dark textures on some screens (sign reveals, seal light beam, mid-battle dialogue, hero drops, morale bar).
+[/list]

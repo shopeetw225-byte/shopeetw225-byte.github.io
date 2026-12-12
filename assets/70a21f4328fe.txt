@@ -1,0 +1,56 @@
+Die Vollversion von „Idle Agency“ erscheint heute um 11:00 Uhr (MEZ)!
+发布日期：2026-12-03 17:30（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411298?l=german
+
+Hallo zusammen, hier ist Juanmao. Die Vollversion von [color=yellow]„Idle Agency“[/color] erscheint heute um 11:00 Uhr (MEZ)!
+
+In der Demo habt ihr mir jede Menge Feedback gegeben, und danach habe ich für die Vollversion ziemlich viel umgebaut. Die Kampagne ist von 800 auf 2000 Etappen gewachsen, und der Steam-Community-Markt ist jetzt auch offen. Das Spiel ist von Anfang an durch euer Feedback besser geworden, und das bleibt auch so, also schreibt mir ruhig weiter, was euch auffällt. [color=lightblue]Kommt auch gern auf unseren [url=https://discord.gg/uEwdWz2h62]Discord[/url] oder in unsere QQ-Gruppe [url=https://qm.qq.com/q/8JRcd3X53a]1079312948[/url].[/color]
+
+[color=lightgreen]Kurz gesagt: Idle + 4×4-Autokämpfe + Steam-Community-Markt = stärker werden, während das Spiel läuft[/color]
+
+Ganz kurz erklärt: Ihr sammelt Helden und Schutzgeister und stellt sie auf ein 4×4-Feld, wobei Aufstellung, Klassenkombos und Moral den Kampf bestimmen. Nebenbei baut ihr die Festung aus, forscht und schickt Helden auf Aufträge, und die Ressourcen wachsen auch bei geschlossenem Spiel weiter. Beim Idlen fallen außerdem Nachschubkisten, und die Helden und Setteile daraus könnt ihr ins Spiel holen oder auf dem Steam-Community-Markt handeln.
+
+Hier also der aktuelle Stand und was geplant ist.
+
+[h3][color=yellow]Inhalt der Vollversion[/color][/h3]
+[list]
+[*]10 Epochen und 2000 Kampagnen-Etappen, davon 200 Boss-Etappen, dazu 209 Gegnerarten
+[*]Über 200 Helden und 12 Klassen, und 26 der besiegten Bosse können eurem Team beitreten
+[*]22 Schutzgeister, die mit euren Helden auf dem 4×4-Feld stehen
+[*]Ausrüstung in 6 Slots mit zufälligen Werten, dazu Set-Boni bei 2 und 4 Teilen desselben Sets
+[*]8 Festungsgebäude, 105 Forschungen in 6 Zweigen und 6 Arten von Tavernen-Aufträgen
+[*]Steam-Community-Markt: 20 Steam-exklusive Helden, 20 Setteile, 3 Steam-Schutzgeister sowie Jokermarken und Joker-Eier, alles handelbar
+[/list][color=lightblue]Das ist das vollständige Spiel, und ihr könnt alle 2000 Kampagnen-Etappen bis zum Ende spielen.[/color]
+
+[h3][color=yellow]Ein paar häufige Fragen[/color][/h3]
+[color=lightgreen]Early Access oder Vollversion?[/color]
+Vollversion, und der Inhalt ist komplett. Das Spiel ist so gebaut, dass es weiter wachsen kann: Es kommen neue Modi dazu, und was euch nicht gefällt, verbessere ich weiter. Ihr könnt also beruhigt zugreifen.
+
+[color=lightgreen]Kann ich meinen Demo-Spielstand übernehmen?[/color]
+Nein. Demo und Vollversion sind getrennte Spiele, der Fortschritt aus der Demo wird nicht übernommen, und die Vollversion beginnt wieder bei Etappe 1.
+
+[color=lightgreen]Gibt es Errungenschaften und Cloud-Speicher?[/color]
+Ja, beides: Steam-Errungenschaften und Steam Cloud werden unterstützt.
+
+[h3][color=yellow]Was als Nächstes kommt[/color][/h3]
+Die Vollversion ist komplett, aber ich habe noch einiges vor. Ich verspreche lieber nicht zu viel auf einmal, das hier steht aber fest:
+[list]
+[*]Albtraum-Grad und Schwer-Grad: zwei härtere Etappenlinien, die nach allen 2000 Kampagnen-Etappen öffnen
+[*]Prüfungsturm: ein eigener Herausforderungsturm, den ihr Etage für Etage erklimmt
+[*]Kosmetik: mehr Looks, darunter Fensterrahmen, Kampfbanner und Hallen-Themen, rein optisch ohne Wertebonus. Später gibt es in Nachschubkisten auch handelbare Kosmetik
+[*]Arena: tretet mit eurer Aufstellung gegen die Aufstellungen anderer Spieler an
+[*]Ranglisten: Arena-Ranking und eine Turm-Rangliste, wer im Prüfungsturm am höchsten kommt
+[/list][color=lightblue]Ich arbeite nicht nach einem festen Designplan, also könnt ihr mitbestimmen, was kommt. Wenn ihr euch einen Modus wünscht, sagt es einfach.[/color]
+
+[h3][color=yellow]Absturz oder Spiel startet nicht[/color][/h3]
+[list]
+[*]Prüft zuerst, ob Steam das Spiel auf die neueste Version aktualisiert hat.
+[*]In der Steam-Bibliothek Rechtsklick aufs Spiel → Eigenschaften → Installierte Dateien → Spieldateien auf Fehler überprüfen.
+[/list][color=lightblue]Hilft das nicht, schreibt mir in den Diskussionen oder auf Discord, was ihr vorher gemacht habt und welches Betriebssystem und welche Grafikkarte ihr nutzt. Ein Screenshot hilft sehr. Ich schaue mir alles einzeln an.[/color]
+
+[h3][color=yellow]Ich warte auf euer Feedback[/color][/h3]
+Die Vollversion ist gerade erst erschienen, da gibt es bestimmt noch Stellen, die ich übersehen habe. Wenn sich etwas umständlich anfühlt oder komisch wirkt, sagt es mir in den Diskussionen, in den Kommentaren oder auf Discord. Ich lese alles und werde das Spiel nach eurem Feedback weiter korrigieren und aktualisieren.
+
+[color=yellow]Wenn euch „Idle Agency“ gefällt, folgt dem Spiel und schreibt eine Steam-Rezension. Für ein kleines Spiel wie unseres hilft das enorm. Danke für eure Unterstützung![/color]
+
+[url=https://store.steampowered.com/app/4855890/]Shopseite der Vollversion[/url]

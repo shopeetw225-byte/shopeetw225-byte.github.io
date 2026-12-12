@@ -1,0 +1,42 @@
+v1.0.6 Major Update: Hard Tier Opens and DoT Hero Adjustments
+发布日期：2026-12-05 22:31（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438412400?l=spanish
+
+Thank you for your continued support. v1.0.6 is our first content update since launch. It opens a new layer of play, the Hard Tier, and includes balance adjustments and a number of fixes. Details are below.
+
+[New Content: Hard Tier]
+- Unlock condition: available after clearing Main Stage 2000. Until then, the requirement is shown on the war map and the tier switcher.
+- Quick switching: "Enter Hard" and "Return to Main" buttons have been added to the left side of the war map. Players who have cleared every stage will have the final stage selected automatically when entering the war map.
+- Enemy lineups: the Hard Tier uses all-new enemy lineups, with stricter rules in later eras. Adjust your team for each era and make good use of debuffs and healing.
+- Erosion (Eras 7 to 10): your heroes lose part of their HP at the end of each turn. This effect ignores defense and shields and can only be restored through healing.
+- Hard Tier values will continue to be adjusted based on actual play. The Nightmare Tier, Trial Tower and Arena are still in preparation.
+
+[Balance: Damage-over-Time Heroes]
+- 11 damage-over-time heroes: the damage over time of their signature skills (including awakened versions) is increased, and a per-tick growth effect has been added.
+- The per-target cap for Warlocks' all-enemy damage over time has been raised.
+
+[Idle Play and Drops]
+- Chain-battle drops are now calculated by time and no longer vary significantly with battle speed. Gold is still awarded per victory, and drop animations are unchanged.
+- When a chain battle stops, the final share of drops is now added to "This Session's Haul".
+- Academy auto-feed no longer consumes Legendary gear.
+
+[Steam Items]
+- Multiple copies of the same Steam set piece can now be held. A duplicate is kept as a separate piece that another hero can equip. To raise its seal, convert the extra piece into a gear token at the Forge first.
+- If Steam does not respond when a supply box drops, the request is retried automatically after a short delay.
+- After a Wild Spirit Egg is brought into the game, the log now shows how many you hold, and the notification states where it went.
+
+[Interface and Controls]
+- "Team Level Up" and "Team Auto-Equip" have been restored to the Formation screen. Team Level Up shows a preview before confirming.
+- On the battle report buff tab, a "next signature skill bonus" granted by a hero is now credited to the hero who granted it.
+- When skill animations are set to Off, ultimate cut-in images are no longer preloaded at the start of battle, reducing memory use.
+- Input mode: small stick movements no longer switch to gamepad mode, and holding a key no longer causes the input mode to switch back and forth.
+- Tavern: the clickable area of the "Choose Members" plank now matches its appearance, and clicks are no longer cancelled when other input arrives while the mouse button is held.
+- The "Autosaved" notice on the Formation screen has been moved so it no longer covers buttons.
+
+[Bug Fixes]
+- Fixed an issue where cancelling commissions also cancelled ones that had already completed, without granting their rewards. They are now settled normally.
+- Fixed an issue where, with an existing save, the title screen's main button could start a new game and delete the save.
+- Fixed mouse state occasionally failing to update correctly with multiple windows.
+- Bug reports now include the GPU name, driver version and video memory usage to help diagnose display issues.
+
+If you encounter any problems, please let us know in the discussion forums. Thank you for your support.

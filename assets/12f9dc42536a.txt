@@ -1,0 +1,56 @@
+Idle Agency's full game launches today at 10:00 UTC!
+发布日期：2026-12-03 17:30（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411298?l=english
+
+Hi everyone, Juanmao here. The full game of [color=yellow]Idle Agency[/color] launches today at 10:00 UTC (2 AM PST / 5 AM EST)!
+
+You gave me a lot of feedback during the demo, and the full game has changed quite a bit because of it. The campaign has grown from 800 stages to 2000, and the Steam Community Market is now open too. This game has been shaped by your feedback the whole way, and that won't change, so keep the comments and suggestions coming. [color=lightblue]Come hang out with us on [url=https://discord.gg/uEwdWz2h62]Discord[/url], or join our QQ group [url=https://qm.qq.com/q/8JRcd3X53a]1079312948[/url].[/color]
+
+[color=lightgreen]In short: idle progress + 4×4 auto-battles + the Steam Community Market = you get stronger while you idle[/color]
+
+Here's the quick version: collect heroes and Guardians and place them on a 4×4 board, where positioning, class combos and morale all shape the fight. Between battles you build up your fortress, run research and send out commissions, and resources keep piling up even when the game is closed. Idling also drops Supply Boxes, and the heroes and set pieces inside can be taken into the game or traded on the Steam Community Market.
+
+Here's where the game stands right now and what's planned next.
+
+[h3][color=yellow]What's in the full game[/color][/h3]
+[list]
+[*]10 epochs and 2000 campaign stages, including 200 boss stages and 209 kinds of enemies
+[*]200+ heroes and 12 classes, and 26 of the bosses you defeat can join your team
+[*]22 Guardians that share the 4×4 board with your heroes
+[*]Gear across 6 slots with random stats, plus set bonuses at 2 and 4 pieces of the same set
+[*]8 fortress buildings, 105 research projects across 6 branches, and 6 kinds of tavern commissions
+[*]Steam Community Market: 20 Steam-exclusive heroes, 20 set pieces, 3 Steam Guardians, plus Wild Tokens and Wild Spirit Eggs, all tradable
+[/list][color=lightblue]This launch is the complete game, and you can play all 2000 campaign stages through to the end.[/color]
+
+[h3][color=yellow]A few common questions[/color][/h3]
+[color=lightgreen]Is this Early Access or the full release?[/color]
+It's the full release, and the content is complete. The game is built so it can keep growing, so new modes will keep coming and I'll keep fixing whatever you're not happy with. You can buy it without worrying.
+
+[color=lightgreen]Can I carry over my demo save?[/color]
+No. The demo and the full game are separate games, so demo progress doesn't carry over and the full game starts again from stage 1.
+
+[color=lightgreen]Are there achievements and cloud saves?[/color]
+Yes to both: it supports Steam achievements and Steam Cloud saves.
+
+[h3][color=yellow]What's coming next[/color][/h3]
+The full game is complete, but I still have plenty I want to add. I'll keep the promises small for now. These are the ones that are confirmed:
+[list]
+[*]Nightmare tier and Hard tier: two tougher stage lines that open after you clear all 2000 campaign stages
+[*]Trial Tower: a separate challenge tower you climb floor by floor
+[*]Cosmetics: more looks, including new window frames, battle banners and hall themes, purely visual with no stat bonuses. Supply Boxes will also drop tradable cosmetics later on
+[*]Arena: pit your own lineup against other players' lineups
+[*]Leaderboards: Arena rankings, plus a tower leaderboard for whoever climbs the Trial Tower highest
+[/list][color=lightblue]I don't work from a fixed design plan, so you can help shape what comes next too. If there's a mode you want, just tell me.[/color]
+
+[h3][color=yellow]Crashes or can't launch the game[/color][/h3]
+[list]
+[*]First, make sure Steam has updated the game to the latest version.
+[*]Right-click the game in your Steam library → Properties → Installed Files → Verify integrity of game files.
+[/list][color=lightblue]If that doesn't fix it, let me know in the discussions or on Discord what you were doing before it happened and what OS and graphics card you use. A screenshot helps a lot. I'll go through every one.[/color]
+
+[h3][color=yellow]Waiting for your feedback[/color][/h3]
+The full game has only just launched, so there are bound to be things I missed. If something feels awkward or just seems off, tell me in the discussions, the comments or on Discord. I read all of it, and I'll keep fixing and updating the game based on what you say.
+
+[color=yellow]If you enjoy Idle Agency, please follow the game and leave a Steam review. It means a lot to a small game like ours. Thanks for your support![/color]
+
+[url=https://store.steampowered.com/app/4855890/]Full game store page[/url]

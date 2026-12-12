@@ -1,0 +1,56 @@
+Le jeu complet d'Idle Agency sort aujourd'hui à 11 h (CET) !
+发布日期：2026-12-03 17:30（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412637438411298?l=french
+
+Bonjour à tous, ici Juanmao. Le jeu complet d'[color=yellow]Idle Agency[/color] sort aujourd'hui à 11 h (CET) !
+
+Pendant la démo, vous m'avez fait énormément de retours, et le jeu complet a pas mal changé grâce à eux. La campagne est passée de 800 à 2000 étapes, et le Marché de la communauté Steam est maintenant ouvert. Ce jeu a avancé avec vos retours depuis le début, et ça ne changera pas, alors continuez à me dire ce que vous en pensez. [color=lightblue]Vous pouvez aussi nous rejoindre sur [url=https://discord.gg/uEwdWz2h62]Discord[/url] ou dans notre groupe QQ [url=https://qm.qq.com/q/8JRcd3X53a]1079312948[/url].[/color]
+
+[color=lightgreen]En bref : idle + combats auto sur 4×4 + Marché de la communauté Steam = vous devenez plus fort en laissant tourner le jeu[/color]
+
+Pour faire simple : vous collectionnez des héros et des esprits gardiens et les placez sur un plateau 4×4, où le placement, les combinaisons de classes et le moral décident du combat. À côté, vous développez la forteresse, lancez des recherches et envoyez des héros en mission, et les ressources continuent d'augmenter même jeu fermé. En laissant tourner le jeu, vous recevez aussi des Caisses de ravitaillement : les héros et pièces d'ensemble qu'elles contiennent peuvent être pris en jeu ou échangés sur le Marché de la communauté Steam.
+
+Voici où en est le jeu aujourd'hui et ce qui est prévu.
+
+[h3][color=yellow]Contenu du jeu complet[/color][/h3]
+[list]
+[*]10 ères et 2000 étapes de campagne, dont 200 étapes de boss, avec 209 types d'ennemis
+[*]Plus de 200 héros et 12 classes, et 26 des boss vaincus peuvent rejoindre votre équipe
+[*]22 esprits gardiens qui partagent le plateau 4×4 avec vos héros
+[*]Un équipement sur 6 emplacements aux statistiques aléatoires, avec des bonus d'ensemble à 2 et 4 pièces du même ensemble
+[*]8 bâtiments de forteresse, 105 recherches réparties en 6 branches et 6 types de missions de taverne
+[*]Marché de la communauté Steam : 20 héros exclusifs Steam, 20 pièces d'ensemble, 3 esprits gardiens Steam, plus des jetons joker et des œufs joker, tous échangeables
+[/list][color=lightblue]Cette sortie, c'est le jeu complet : vous pouvez aller au bout des 2000 étapes de la campagne.[/color]
+
+[h3][color=yellow]Quelques questions fréquentes[/color][/h3]
+[color=lightgreen]Accès anticipé ou version finale ?[/color]
+Version finale, et le contenu est complet. Le jeu est pensé pour pouvoir s'agrandir : de nouveaux modes vont arriver, et je continuerai à corriger ce qui ne vous plaît pas. Vous pouvez l'acheter sans crainte.
+
+[color=lightgreen]Puis-je récupérer ma sauvegarde de la démo ?[/color]
+Non. La démo et le jeu complet sont deux jeux séparés : la progression de la démo n'est pas reprise et le jeu complet recommence à l'étape 1.
+
+[color=lightgreen]Y a-t-il des succès et la sauvegarde dans le cloud ?[/color]
+Oui, les deux : le jeu prend en charge les succès Steam et Steam Cloud.
+
+[h3][color=yellow]La suite[/color][/h3]
+Le jeu complet est terminé, mais j'ai encore plein d'idées à ajouter. Je préfère ne pas trop promettre d'un coup, mais voici ce qui est confirmé :
+[list]
+[*]Palier Cauchemar et Palier difficile : deux lignes d'étapes plus dures qui s'ouvrent après les 2000 étapes de la campagne
+[*]Tour des épreuves : une tour de défis à part, à gravir étage par étage
+[*]Cosmétiques : plus de looks, dont des cadres de fenêtre, des bannières de combat et des thèmes de hall, purement visuels et sans bonus de statistiques. Plus tard, les Caisses de ravitaillement donneront aussi des cosmétiques échangeables
+[*]Arène : affrontez les formations d'autres joueurs avec la vôtre
+[*]Classements : le classement de l'Arène, et un classement de la tour pour voir qui monte le plus haut dans la Tour des épreuves
+[/list][color=lightblue]Je ne travaille pas avec un plan de design figé, donc vous pouvez aussi aider à décider de la suite. Si vous voulez un mode, dites-le-moi.[/color]
+
+[h3][color=yellow]Le jeu plante ou ne se lance pas[/color][/h3]
+[list]
+[*]Vérifiez d'abord que Steam a mis le jeu à jour vers la dernière version.
+[*]Dans la bibliothèque Steam, clic droit sur le jeu → Propriétés → Fichiers installés → Vérifier l'intégrité des fichiers du jeu.
+[/list][color=lightblue]Si ça ne suffit pas, dites-moi dans les discussions ou sur Discord ce que vous faisiez avant le problème, ainsi que votre système et votre carte graphique. Une capture aide beaucoup. Je regarde chaque cas.[/color]
+
+[h3][color=yellow]J'attends vos retours[/color][/h3]
+Le jeu complet vient tout juste de sortir, donc il y a sûrement des choses qui m'ont échappé. Si quelque chose n'est pas pratique ou vous semble bizarre, dites-le dans les discussions, en commentaire ou sur Discord. Je lis tout, et je continuerai à corriger et mettre à jour le jeu selon vos retours.
+
+[color=yellow]Si vous aimez Idle Agency, suivez le jeu et laissez une évaluation Steam. Pour un petit jeu comme le nôtre, ça aide énormément. Merci de votre soutien ![/color]
+
+[url=https://store.steampowered.com/app/4855890/]Page Steam du jeu complet[/url]
