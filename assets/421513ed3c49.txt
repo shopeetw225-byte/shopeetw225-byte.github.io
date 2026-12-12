@@ -51,8 +51,8 @@ Albtraum ist eine weitere Stufe über dem Schwer-Grad und hat wie der Schwer-Gra
 [img]{STEAM_CLAN_IMAGE}/46216320/018f0637ce135f8f2eb3eca4b9d465dbd013d617.png[/img]
 Diesmal wird es auf andere Art schwerer, die Gegner bekommen nicht einfach immer mehr Leben, stattdessen stellt ein Kampf zwei Aufgaben gleichzeitig, zum Beispiel eine Gruppe, die gegen Physisch schwach ist, und eine, die gegen Magie schwach ist, und man braucht auch für beide Gruppen genug Schwächungen, eine einzige Aufstellung kann kaum alles abdecken
 Im Albtraum lädt sich die Moral nicht jede Runde von selbst auf, Ultis muss man sich erkämpfen, und Flächenkontrolle hält im Albtraum nur ein Ziel fest, das ganze Feld mit einem Kontroll-Setup festzunageln wird also schwer (Kontroll-Fans, bitte noch nicht schimpfen 0.0)
-Jede Albtraum-Etappe hat wie Hauptlinie und Schwer-Grad eine Wertung von C bis SSS, SSS gibt es nur, wenn man in einer Runde fertig ist, und jedes Kapitel hat Meilensteine, für genug Wertungen gibt es eine einmalige Belohnung
-Wer den Schwer-Grad komplett schafft, bekommt aktuell höchstens den vierfachen Idle-Ertrag, nach dem kompletten Albtraum steigt das auf das Sechsfache, eine kleine Belohnung für alle, die durchkommen
+Jede Albtraum-Etappe hat wie Hauptlinie und Schwer-Grad eine Wertung von C bis SSS, SSS gibt es nur, wenn man in einer Runde fertig ist, und jedes Kapitel hat Meilensteine, für genug Wertungen gibt es vielleicht eine Belohnung
+Wer den Schwer-Grad komplett schafft, bekommt aktuell höchstens den vierfachen Idle-Ertrag, nach dem Albtraum steigt das vielleicht noch etwas, eine kleine Belohnung für alle, die durchkommen
 Gesperrt ist es bisher, weil es im Test zu leicht war, und ich wollte nicht, dass ihr mit einer zu lockeren Version schon alle Erstabschluss-Belohnungen abräumt. Den Albtraum-Schwierigkeitsgrad kann ich erst abstimmen, wenn die Stellvertreter fertig und eure Teams stärker sind, deshalb kommt er nach den Stellvertretern
 
 [color=yellow]Stellvertreter-System[/color]
@@ -69,33 +69,28 @@ Der Prüfungsturm ist von der Hauptlinie getrennt, eine Etage ist eine Etappe, d
 [img]{STEAM_CLAN_IMAGE}/46216320/48492b79301cbfd9a8a44256d6a89dc2e78b18bd.png[/img]
 Die erste Runde hat 600 Etagen, danach geht es weiter nach oben, der Turm hat kein Ende, wie hoch du kommst, hängt davon ab, wie stark deine Aufstellung ist, im Grunde ein Ort, an dem man sieht, wie gut man trainiert hat
 Jede Etage ist ein Bosskampf mit einem bis vier Gegnern zu Beginn, wenige, aber jeder davon ist zäh. Ein Turm hat drei Abschnitte, Normal, Schwer und Albtraum, je höher, desto schwerer, und die späteren Abschnitte bringen Aufgaben wie im Schwer-Grad und im Albtraum
-Die Belohnungen im Turm sind anders als in der Hauptlinie, die Hauptlinie gibt Gold, Erfahrung, Set-Teile und Kapitelmaterial, der Turm gibt nichts davon, sondern Turmkisten
-Es gibt drei Arten Turmkisten, in jedem Kapitel fällt alle zehn Etagen eine Art. Die Meisterkiste gibt Set-Meisterschaft-Erfahrung und die Set-Teile dieses Kapitels, die Zeichenkiste gibt Marken von Helden, die du schon komplett hast, die Geisterkiste gibt Geistereier und Geisteressenz, und im Turm kann man außerdem turmexklusive legendäre Ausrüstung und legendäre Schutzgeister farmen
-Man kann Etagen stürmen oder auf einer Etage bleiben und idlen, je nachdem, in welchen zehn Etagen man bleibt, farmt man eine andere Turmkiste, ähnlich wie in der Hauptlinie (wer vom Klettern müde ist, lässt es einfach laufen, ist ja ein Idle-Spiel)
-Beim Stürmen gilt, wenn man eine Etage außer einer Kapitelwall-Etage ohne Verluste in drei Runden schafft, springt man in einem Rutsch bis vor die nächste Kapitelwall-Etage, die übersprungenen Etagen zählen als geschafft und die Erstabschluss-Belohnungen werden nachgereicht, Turmkisten gibt es aber nur fürs echte Kämpfen
+Die Belohnungen im Turm sollen wohl anders sein als in der Hauptlinie, die Hauptlinie gibt Gold, Erfahrung, Set-Teile und Kapitelmaterial, der Turm gibt vielleicht eher so etwas wie Turmkisten
+Was genau in die Kisten kommt und wie sie fallen, steht noch nicht fest, grob denke ich in Richtung Sets, Helden und Schutzgeister stärken
+Man kann Etagen stürmen oder auf einer Etage bleiben und idlen, ähnlich wie in der Hauptlinie (wer vom Klettern müde ist, lässt es einfach laufen, ist ja ein Idle-Spiel)
+Beim Stürmen gilt, wenn man eine Etage außer einer Kapitelwall-Etage ohne Verluste in drei Runden schafft, springt man in einem Rutsch bis vor die nächste Kapitelwall-Etage, die übersprungenen Etagen zählen als geschafft, wie das mit den Belohnungen dafür läuft, überlege ich noch
 Etage zehn, zwanzig und dreißig jedes Kapitels sind Kapitelwall-Etagen, die muss man immer richtig kämpfen, überspringen geht nicht
 
 [color=yellow]Arena[/color]
-Die Arena hat zwei Gruppen, in Unbegrenzt darf man alles mitbringen, Steam-Ausrüstung und Steam-Helden inklusive, in Standard werden Stufe und Ausrüstung auf denselben Stand gebracht, da zählen Aufstellung und Positionen
+Die grobe Idee ist, mit deiner eigenen Aufstellung gegen die Aufstellungen anderer Anteilseigner anzutreten
 [img]{STEAM_CLAN_IMAGE}/46216320/b029b1bbb437c7cecfaeeca9197cbafcfc259826.png[/img]
-Der Ablauf ist ungefähr so, zuerst auf der Arena-Seite eine Aufstellung als Verteidigung wählen, die Gruppe festlegen, hochladen und dann Gegner suchen
-Standard ist eine weltweite Rangliste, der Server gibt dir passend zu deinem Rang drei Gegner, einen davon wählst du, ein paarmal am Tag kann man neue ziehen, aussuchen kann man sich die Gegner nicht
-In Unbegrenzt kämpft man vor allem gegen Freunde, man kann sich aber auch jemanden aus der Ruhmeshalle aussuchen
-Dazu gibt es jede Woche einen Arenaboss, alle kämpfen mit ihrer eigenen Aufstellung gegen denselben Boss um Punkte, und der Arenaboss bekommt jede Woche eine neue Aufgabe
-Kämpfe laufen automatisch, zuerst wird lokal gekämpft und dir gezeigt, das Ergebnis ist erst mal ausstehend, dann rechnet der Server mit derselben Aufstellung und demselben Seed noch mal nach, und erst das ist das offizielle Ergebnis
-Wer verteidigt, sieht beim nächsten Öffnen der Arena, wer zuletzt angegriffen hat und ob er gewonnen oder verloren hat, und jeder Kampf lässt sich wiederholen
-Belohnungen sind nur Optik, Titel, Rahmen und andere Dinge ohne Kampfkraft, verteilt nach Teilnahme, die Platzierung ändert nur die Rahmenfarbe, es gibt weder Ressourcen noch Steam-Gegenstände, ein hoher Rang macht nicht stärker, und Schummeln bringt nichts
-Die Arena läuft in Saisons, am Saisonende gibt es Rahmen und Titel, der Spielstand wird nicht zurückgesetzt (das mit dem Server lerne ich auch erst beim Machen)
+Wie genau gespielt wird, wie die Gegnersuche läuft und was es als Belohnung gibt, habe ich ehrlich gesagt noch gar nicht entschieden (ich grüble noch 0.0)
+Wenn ihr Ideen habt oder in einem anderen Spiel eine Arena gespielt habt, die euch Spaß gemacht hat, schreibt es mir in die Kommentare oder in die Community, ich lese alles
 
 [color=yellow]Ranglisten[/color]
 Ranglisten hängen an Arena und Prüfungsturm, es gibt mehrere verschiedene
-In der Arena hat Standard die weltweite Rangliste, Unbegrenzt vor allem die Freundesrangliste, und in der Ruhmeshalle kann man sich die Aufstellungen anderer ansehen
+Die Arena-Ranglisten kommen erst, wenn das Spielprinzip steht
 Der Prüfungsturm hat eine Turmrangliste, da zählt, wer höher kommt. Es gibt zwei davon, in einer zählt alles, in der anderen nur Ergebnisse ohne Steam-Gegenstände, wer keine Steam-Gegenstände nutzt, hat in beiden dasselbe Ergebnis
 Die Turmrangliste zählt nur Kapitelwall-Etagen, erreicht man eine, rechnet der Server mit derselben Aufstellung noch mal nach, nur ein Sieg kommt auf die Liste, und bei gleicher Etage steht vorn, wer weniger Runden braucht
 Etagen, die man offline stürmt, zählen ganz normal, kommen aber erst auf die Liste, wenn sie beim nächsten Onlinegehen nachträglich bestätigt werden, und Bestätigungen sind pro Tag begrenzt
 Jede Kapitelwall-Etage hat außerdem einen Etagenherrn, also die Person, die sie in den wenigsten Runden geschafft hat. Alle können sich die Aufstellung ansehen und per Wiederholung schauen, wie gekämpft wurde, wer seine Aufstellung nicht zeigen will, kann das abschalten
-Auch die Plätze auf den Ranglisten ändern nur Rahmenfarbe und Titel, es gibt keine Ressourcen, am Saisonende wird nur abgerechnet, Etagen und Ranglisten werden nicht zurückgesetzt
+Die Plätze auf den Ranglisten bringen vielleicht Rahmenfarben, Titel und andere Dinge ohne Kampfkraft, wie die Saisons laufen, steht auch noch nicht fest
 Das alles zählt erst, wenn der Server es nachgerechnet und als in Ordnung bestätigt hat, deshalb ist es wie die Arena noch im Test
+Bei den Belohnungen ist alles noch in Überlegung, wenn ihr Ideen habt, lasst uns reden
 
 [color=yellow]Trainingspuppen[/color]
 Die Trainingspuppen sind ein kleines Stück, das zuerst aus der Arena herausgelöst wurde, man schlägt auf Trainingspuppen, die nicht zurückschlagen, mit so viel Leben, dass sie nicht umfallen

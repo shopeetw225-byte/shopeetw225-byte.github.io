@@ -51,8 +51,8 @@ Cauchemar est un palier de plus au-dessus du Palier difficile, avec sa propre pr
 [img]{STEAM_CLAN_IMAGE}/46216320/d8d5e5a4508be33d2674acea355a1cd75a1696f6.png[/img]
 Cette fois la difficulté monte autrement, la vie des ennemis ne grimpe pas bêtement, à la place un combat pose deux problèmes à la fois, par exemple un groupe faible au physique et un groupe faible à la magie, et il faut aussi assez de malus pour les deux groupes, une seule formation aura du mal à tout couvrir
 En Cauchemar, le moral ne remonte pas tout seul à chaque tour, les ultimes, il faut les gagner en combattant, et le contrôle de zone ne bloque qu'une seule cible en Cauchemar, donc verrouiller tout le terrain avec un seul set de contrôle sera difficile (fans du contrôle, ne m'insultez pas tout de suite 0.0)
-Chaque étape Cauchemar a, comme la ligne principale et le Palier difficile, une note de C à SSS, le SSS ne tombe que si on finit en un tour, et chaque chapitre a des jalons, avec assez de notes on récupère une récompense unique
-Finir tout le Palier difficile donne aujourd'hui au maximum un multiplicateur de gains idle de quatre, et finir tout le Cauchemar le montera à six, une petite récompense pour ceux qui vont au bout
+Chaque étape Cauchemar a, comme la ligne principale et le Palier difficile, une note de C à SSS, le SSS ne tombe que si on finit en un tour, et chaque chapitre a des jalons, avec assez de notes il y aura peut-être une récompense
+Finir tout le Palier difficile donne aujourd'hui au maximum un multiplicateur de gains idle de quatre, et finir le Cauchemar le montera peut-être encore un peu, une petite récompense pour ceux qui vont au bout
 S'il est resté verrouillé, c'est parce qu'en test il était trop facile, et je ne voulais pas que vous rafliez toutes les récompenses de premier passage avec une version trop molle. La difficulté du Cauchemar devra être réglée une fois les adjoints prêts et vos équipes plus fortes, c'est pour ça qu'il passe après les adjoints
 
 [color=yellow]Système d'adjoints[/color]
@@ -69,33 +69,28 @@ La Tour des épreuves est séparée de la ligne principale, un étage par étape
 [img]{STEAM_CLAN_IMAGE}/46216320/7b3228021d3e010cc8f3485b509d9883462a0556.png[/img]
 Le premier cycle fait 600 étages, puis ça continue vers le haut, la tour n'a pas de sommet, jusqu'où vous montez dépend de la force de votre formation, en gros c'est l'endroit où on voit à quel point on s'est bien entraîné
 Chaque étage est un combat de boss, avec un à quatre ennemis au départ, peu nombreux mais chacun coriace. Une tour a trois sections, normale, difficile et Cauchemar, plus on monte plus c'est dur, et les sections du haut apportent des problèmes comme ceux du Palier difficile et du Cauchemar
-Les récompenses de la tour ne sont pas celles de la ligne principale, qui donne or, expérience, pièces d'ensemble et matériaux de chapitre, la tour ne donne aucun des quatre et donne à la place des coffres de tour
-Il existe trois coffres de tour, et dans chaque chapitre un type tombe tous les dix étages. Le Coffre de maîtrise donne de l'expérience de Maîtrise de panoplie et les pièces d'ensemble du chapitre, le Coffre d'insignes donne des jetons des héros que vous avez déjà au complet, le Coffre spirituel donne des œufs d'esprit et de l'essence d'esprit, et la tour a aussi de l'équipement légendaire et des esprits gardiens légendaires exclusifs à farmer
-On peut monter les étages ou rester sur un étage pour farmer en idle, selon la dizaine d'étages où vous restez, vous farmez un coffre de tour différent, un peu comme dans la ligne principale (fatigué de grimper, on laisse tourner, c'est un jeu idle après tout)
-Quand on monte, si on finit un étage hors Muraille avec tout le monde en vie et en trois tours, on saute d'un coup jusque devant la prochaine Muraille, les étages sautés comptent comme passés et les récompenses de premier passage sont versées, mais les coffres de tour, il faut combattre pour les avoir
+Les récompenses de la tour seront sans doute différentes de la ligne principale, qui donne or, expérience, pièces d'ensemble et matériaux de chapitre, la tour donnera peut-être plutôt des coffres de tour, ce genre de chose
+Ce qu'il y aura dans les coffres et comment ils tombent, ce n'est pas encore décidé, en gros je pense à faire progresser panoplies, héros et esprits gardiens
+On peut monter les étages ou rester sur un étage pour farmer en idle, un peu comme dans la ligne principale (fatigué de grimper, on laisse tourner, c'est un jeu idle après tout)
+Quand on monte, si on finit un étage hors Muraille avec tout le monde en vie et en trois tours, on saute d'un coup jusque devant la prochaine Muraille, les étages sautés comptent comme passés, et pour leurs récompenses j'y réfléchis encore
 Les étages dix, vingt et trente de chaque chapitre sont des étages Muraille, il faut toujours vraiment les combattre, impossible de les sauter
 
 [color=yellow]Arène[/color]
-L'Arène a deux catégories, en Illimité on peut tout amener, équipement Steam et héros Steam compris, en Standard le niveau et l'équipement sont ramenés au même standard, et ce qui compte c'est la formation et le placement
+L'idée en gros, c'est de prendre votre propre formation et d'aller affronter celles des autres actionnaires
 [img]{STEAM_CLAN_IMAGE}/46216320/8ce568b2a5811732eefbcda6d6e52588cfc0e0fd.png[/img]
-Le déroulé, en gros, c'est choisir une formation comme défense sur la page de l'Arène, choisir la catégorie, l'envoyer, puis aller chercher des adversaires
-Standard est un classement mondial, le serveur vous propose trois adversaires selon votre rang, vous en choisissez un, on peut en changer quelques fois par jour, mais on ne peut pas désigner son adversaire
-En Illimité, on se bat surtout contre ses amis, et on peut aussi choisir quelqu'un dans le Panthéon
-En plus, chaque semaine il y a un Boss d'arène, tout le monde affronte le même boss avec sa propre formation pour comparer les scores, et le Boss d'arène change de problème chaque semaine
-Les combats sont automatiques, ils se jouent d'abord sur votre machine pour vous les montrer, le résultat est noté en attente, puis le serveur relance le combat avec la même formation et la même graine, et c'est ce résultat-là qui est officiel
-Celui qui défend voit la prochaine fois qu'il ouvre l'Arène qui l'a attaqué récemment et s'il a gagné ou perdu, et chaque combat peut être revu
-Les récompenses sont seulement des apparences, des titres, des couleurs de cadre et d'autres choses qui n'ajoutent pas de force, données selon la participation, le classement change seulement la couleur du cadre, sans ressources ni objets Steam, être haut classé ne rend pas plus fort, et tricher ne rapporte rien
-L'Arène fonctionne par saisons, en fin de saison on reçoit cadres et titres, et la sauvegarde n'est pas réinitialisée (les serveurs, j'apprends aussi en le faisant)
+Comment on y joue, comment se fait le matchmaking, quelles seront les récompenses, à vrai dire je n'ai encore rien décidé (j'hésite encore 0.0)
+Si vous avez des idées, ou si vous avez joué dans un autre jeu à une arène que vous avez trouvée sympa, dites-le-moi en commentaire ou dans la communauté, je lis tout
 
 [color=yellow]Classements[/color]
 Les classements suivent l'Arène et la Tour des épreuves, il y en a plusieurs
-En Arène, le Standard a le classement mondial, l'Illimité surtout le classement des amis, et dans le Panthéon on peut voir les formations des autres
+Les classements de l'Arène attendront que le gameplay soit fixé
 La Tour des épreuves a un classement de tour, qui compare qui monte le plus haut. Il y en a deux, l'un compte tout, l'autre seulement les résultats sans objets Steam, et un actionnaire qui n'utilise pas d'objets Steam a le même résultat dans les deux
 Le classement de tour ne compte que les étages Muraille, quand on en atteint un, le serveur relance le combat avec la même formation et seule une victoire entre au classement, et à étage égal, celui qui a mis le moins de tours passe devant
 Les étages montés hors ligne comptent normalement, mais n'entrent au classement qu'après une certification à la prochaine connexion, et les certifications sont limitées par jour
 Chaque étage Muraille garde aussi un seigneur d'étage, c'est-à-dire la personne qui l'a passé en le moins de tours. Tout le monde peut voir sa formation et lancer le replay pour voir comment il a joué, et si vous ne voulez pas montrer votre formation, vous pouvez le désactiver
-Les places au classement ne changent elles aussi que la couleur du cadre et les titres, sans ressources, et la fin de saison fait juste le décompte, les étages et les classements ne sont pas remis à zéro
+Les places au classement donneront peut-être des couleurs de cadre, des titres et d'autres choses qui n'ajoutent pas de force, et le fonctionnement des saisons n'est pas encore décidé non plus
 Tout ça ne compte qu'après relance et vérification par le serveur, donc comme l'Arène, c'est encore en test
+Côté récompenses, tout est encore en réflexion, si vous avez des idées, on en parle
 
 [color=yellow]Mannequins[/color]
 Les mannequins, c'est un petit morceau sorti en premier de l'Arène, on tape sur des mannequins d'entraînement qui ne rendent pas les coups, avec tellement de vie qu'ils ne tombent pas

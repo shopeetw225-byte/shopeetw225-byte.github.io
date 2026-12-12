@@ -1,0 +1,67 @@
+[v1.1.0] Nightmare Opens, Deputies Arrive!
+发布日期：2026-12-12 18:30（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125407?l=english
+
+Hello, Fortress Lords. This update is about two things: the Nightmare difficulty, with all ten eras opening at once, and the official arrival of the Deputy system. There is also a batch of hero adjustments, a redesign of the Pity and drop pages, and many interface detail fixes. The Trial Tower is opening soon, so stay tuned.
+[h2]Nightmare Difficulty Opens[/h2]
+Nightmare, the highest difficulty above the Hard tier, is now open, with all ten eras available at once.
+[list]
+[*]Requirement: clear all 2000 stages of the Hard tier. In each era, beating the era trial unlocks that era's Nightmare stages.
+[*]A brand-new Nightmare enemy lineup, with one themed enemy added to each of eras 3 through 8.
+[*]Nightmare-only rules: from Stage 401, crowd control only hits a single target; allied Morale does not recover naturally; boss stages add the "Taboo" and "Wardveil" mechanics.
+[*]The Recon paper card, the era card and the in-battle rules bar show each stage's rules.
+[/list]
+[h2]Deputy System Opens[/h2]
+Unlocked after clearing main Stage 2000. Each fielded hero of five stars or higher (Steam heroes included) can bring one unfielded hero as a Deputy.
+[list]
+[*]A Deputy shares part of its base stats with the leader, and the higher its rank, the more it shares. Once the rank reaches the threshold, the leader can borrow one of the Deputy's passives.
+[*]Deputies take up team cost.
+[*]Set and swap them on the "Deputy" tab of the formation page or on the hero page, with filters and one-click assignment. The lineup stats also gain a "Deputy" page.
+[/list]
+[h2]Other New Features[/h2]
+[list]
+[*]New skill animation option: "Ultimate portraits off." Ultimates no longer show the portrait, while the character moves and effects play as usual, for a faster pace. You can choose it on the settings page and in the in-battle settings panel.
+[*]The Named Dispatch on the Pity page has been redesigned: pressing "Go To" first sets your idle chapter, then jumps to that chapter. Locked rows can be tapped to see what is inside (but cannot be named). When you name a Grade 5 piece, the guaranteed piece is shown.
+[*]Campaign "Possible Loot" is now a codex sorted by type: legendary heroes, gear, spirit eggs and materials on the left, and how to obtain them on the right. Your named target carries a red "Named" ribbon.
+[*]Guardians have new portraits, the Guardian skill descriptions in the formation's left column now use the same format as heroes, and portraits are now square.
+[/list]
+[h2]Adjustments[/h2]
+[h3]Hero adjustments[/h3]
+[list]
+[*]Legendary Clerics: each of the 11 legendary Clerics' auras gains one more effect, either "immunity to a certain negative effect" or "reduced damage over time." With the signature armor at Tier 2, this effect extends to the whole team. The original aura stays as is. The auras of some Epic Clerics were also fine-tuned.
+[*]Healer opening damage reduction is now complete: Sunhalo Saintess and Vesper Wardmistress gain opening damage reduction, against area and single-target damage respectively.
+[*]Circle Script-Saint and Inktide Scribe-Saint: signature abilities (including the awakened signature) now hit all enemies. Inktide Scribe-Saint no longer uses flying swords, and instead strikes directly and raises its own Speed.
+[*]Five-star Fighters and Paladins: the seven five-stars that had no opening damage reduction now gain their own physical and magic damage reduction at the start of battle.
+[*]Five-star synergy: opening self-buffs now last until the first signature is cast; the Rogue's "Opening Strike" and the Immortal Adept's "Swift Start" now only apply to the direct hit of the first signature; the ranges of the Banneret and backline auras were also adjusted so more combinations work.
+[*]Steam heroes strengthened:
+[list]
+[*]Heron Fenlord, Coldstar Arbalist: signature gains damage over time against all enemies.
+[*]Bloodpact Steward: chain damage sharing is greatly increased.
+[*]Masked Moth Blade, Shadow Stitch Witch: can act again right after their first action each round.
+[*]Wild Hunt Netherlord: signature and Soul Arrows are stronger; when its Speed is far above the fastest enemy, it can act again.
+[*]Autumn Sickle Lord: Autumn Harvest settles more completely, and the original effect is not consumed after settling.
+[*]Stigmata Apostle: can save an ally from lethal damage (one ally per battle), and overhealing is converted into a shield.
+[*]Firefly Forest Queen: on the first signature, the whole team cannot fall for a short time.
+[*]Scales Arbiter, Eclipse Knight: signature now double-Taunts, with damage reduction both at the start and permanently; Aurora Shield Saint also gains opening damage reduction.
+[/list]
+[/list]
+[h3]Drops and warehouse[/h3]
+[list]
+[*]Pity counts for Grade 5 loose pieces have been lowered, and named Grade 5 pieces also drop more easily (the screen does not show probabilities).
+[*]The warehouse bottom bar now shows a single total and notes that worn pieces, locked Grade 5 pieces and Steam set pieces do not count toward the cap; the full-warehouse prompt is also clearer.
+[*]Buttons in the one-click salvage window now use the standard wooden plaque style; "Bulk Salvage" and "One-click Salvage Review" sit side by side on the right of the list toolbar. While the condition paper is open, tiles follow along: pieces to be salvaged light up, those that won't be dim, and protected ones get the reason attached.
+[*]The hero page's "Goal" is now a visible paper button, and shows the loadout directly when a goal is set.
+[*]In the Armory and loadout drawer filters, hovering a "Set" shows its 2-piece and 4-piece effects, with numbers matching the warehouse details.
+[*]Boss tokens now go into the seal automatically when they drop. The seal window's "Owned" now reads "Already owned," with an explanation added, and the results screen shows "added to seal."
+[*]The "Keep in Steam" button has been removed from the Steam detail card; tap the same tile again to collapse it.
+[*]Optimized processing for the idle battle and victory card displays, for a smoother screen.
+[/list]
+[h2]Fixes[/h2]
+[list]
+[*]Fixed the formation roster's top-right × wrongly opening a separate window.
+[*]Fixed the zone, camera and stage card toggles being reset when switching difficulty tiers in the Campaign.
+[*]Fixed pity numbers sometimes displaying above the threshold.
+[*]Fixed Japanese interface text being cut off with "…," and the version text at the bottom right of the title screen being clipped in Japanese, Korean and Traditional Chinese.
+[*]Fixed layout issues: overlapping text on locked zone rows, hero names in Supply Boxes covered by the frame, the Guardian feeding page not updating with the warehouse, and the forge tabs overlapping the salvage condition paper.
+[/list]
+The Trial Tower is opening soon, so stay tuned.

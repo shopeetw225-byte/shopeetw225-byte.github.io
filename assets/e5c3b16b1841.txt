@@ -51,8 +51,8 @@ Nightmare is one more tier on top of the Hard tier. Like the Hard tier, it has i
 [img]{STEAM_CLAN_IMAGE}/46216320/f9d5c8110a4bed211c9f20ce9c2d5eb1574bb843.png[/img]
 This time it gets harder in a different way. Enemy HP won't just keep stacking up. Instead each battle asks two questions at once, like one group weak to physical and one weak to magic, and you also need to bring enough of both kinds of debuffs, so one lineup can't easily cover everything
 In Nightmare, Morale doesn't regenerate every round on its own, so you have to earn your ultimates, and area crowd control can only hold one target in Nightmare, so locking down the whole field with one control setup will be harder (control build shareholders, please don't yell at me yet 0.0)
-Like the main line and the Hard tier, every Nightmare stage has a C to SSS rating, and you only get SSS by finishing in one round. Each chapter also has Milestones, and once you collect enough ratings you can claim one-time rewards
-Clearing the whole Hard tier currently gives an idle reward multiplier of up to four times, and clearing all of Nightmare will raise it to six times, a little reward for the shareholders who clear it
+Like the main line and the Hard tier, every Nightmare stage has a C to SSS rating, and you only get SSS by finishing in one round. Each chapter also has Milestones, and collecting enough ratings may give you some rewards
+Clearing the whole Hard tier currently gives an idle reward multiplier of up to four times, and clearing Nightmare may raise it a bit more, a little reward for the shareholders who clear it
 The reason it's been locked is that it was too easy in earlier testing, and I didn't want everyone collecting all the first clear rewards on a soft version first. Nightmare's difficulty needs to be tuned after deputies are done and everyone's teams get stronger, so it comes after deputies
 
 [color=yellow]Deputy system[/color]
@@ -69,33 +69,28 @@ The Trial Tower is separate from the main line, with one stage per floor and thi
 [img]{STEAM_CLAN_IMAGE}/46216320/b44c6aaf92b3ce9735739d3986151b8d32e7829c.png[/img]
 The first run is six hundred floors, and after that it keeps going up. The tower has no top, and how high you climb depends on how strong your lineup is. You could say it's a place to see how well you've built your team
 Every floor is a boss fight with one to four enemies at the start. Fewer enemies, but each one is tough. A tower has three sections, Normal, Hard and Nightmare, it gets harder the higher you go, and the later sections bring the same kind of challenges as the Hard tier and Nightmare
-Tower rewards are different from the main line. The main line gives gold, XP, set pieces and chapter materials, but the tower gives none of those four and gives tower caches instead
-There are three kinds of tower caches, and each chapter drops one kind for every ten floors. Mastery Caches give Set Mastery XP and set pieces from that chapter, Token Caches give Hero Tokens for heroes you've already completed, and Spirit Caches give Spirit Eggs and Spirit Essence. The tower also has its own Legendary gear and Legendary Guardians to farm
-You can push floors, or stop on one floor and idle there. Whichever block of ten floors you stop in decides which tower cache you farm, much like the main line (tired of climbing, just idle, it's an idle game after all)
-When pushing floors, if you clear a floor that isn't a chapter wall floor within three rounds with everyone alive, you jump straight to just before the next chapter wall floor. Skipped floors count as cleared and their first clear rewards are still given, but tower caches only come from floors you actually fight
+Tower rewards will probably be different from the main line. The main line gives gold, XP, set pieces and chapter materials, while the tower may give something like tower caches instead
+What goes into the caches and how they drop isn't decided yet. Roughly, I'm thinking along the lines of growing sets, heroes and Guardians
+You can push floors, or stop on one floor and idle there, much like the main line (tired of climbing, just idle, it's an idle game after all)
+When pushing floors, if you clear a floor that isn't a chapter wall floor within three rounds with everyone alive, you jump straight to just before the next chapter wall floor. Skipped floors count as cleared, and how rewards work for them is still being considered
 The tenth, twentieth and thirtieth floors of each chapter are chapter wall floors. You always have to actually fight those, and they can't be skipped
 
 [color=yellow]Arena[/color]
-The Arena has two divisions. In Unlimited you can bring anything, Steam gear and Steam heroes included. Standard brings level and gear to the same baseline, so it's all about lineup and positioning
+The rough idea is to take your own lineup and have a go at other shareholders' lineups
 [img]{STEAM_CLAN_IMAGE}/46216320/443c49c9db6f76e4ca7b436618d5f50b8a5b8d5a.png[/img]
-The flow goes roughly like this. Pick a formation on the Arena page as your defense team, choose a division and upload it, then go find opponents
-Standard is a global ranking. The server gives you three opponents based on your rank, you pick one to fight, you can refresh a few times a day, and you can't choose opponents yourself
-Unlimited is mainly for fighting friends, and you can also pick people from the Hall of Fame
-There's also a weekly Arena Boss, where everyone fights the same boss with their own lineup and compares scores. The Arena Boss's challenge changes every week
-Battles are fully automatic. Your machine plays it out for you first and the result is marked as pending, then the server reruns it with the same lineup and seed, and that run is the official result
-Next time the defending player opens the Arena, they can see who recently attacked them and whether they won or lost, and every match can be replayed
-Rewards are only looks, titles and frames that don't add any power, given for taking part. Rank only changes your frame, there are no resources and no Steam items, ranking high doesn't make you stronger, and cheating gets you nothing
-The Arena runs in seasons, frames and titles are handed out at season end, and saves are never reset (I'm learning this server stuff as I go)
+How it plays, how matchmaking works, what the rewards are, honestly I haven't figured any of it out yet (still going back and forth 0.0)
+If you have ideas, or played an arena in another game that you found fun, tell me in the comments or the community, I read them all
 
 [color=yellow]Leaderboards[/color]
 Leaderboards come with the Arena and the Trial Tower, and there are a few different boards
-Arena Standard has a global ranking board, Unlimited mainly uses the friends board, and there's a Hall of Fame where you can look at other people's lineups
+The Arena boards will wait until the gameplay is settled
 The Trial Tower has tower boards that compare who climbs highest. There are two, one counts everything and one only counts runs without Steam items, so for shareholders who don't use Steam items both boards show the same result
 Tower boards only count chapter wall floors. When you reach one, the server reruns it with the same lineup and you only make the board if you win. On the same floor, fewer rounds ranks higher
 Floors you push offline still count as pushed, but they only make the board after you get back online and they're certified, and certifications are limited per day
 Each chapter wall floor also records a Floor Lord, the person who cleared it in the fewest rounds. Everyone can see their lineup and hit Replay to see how they did it, and if you don't want others seeing your lineup you can turn that off
-Board ranks also only change frames and titles, no resources. At season end it just settles, and floors and boards are not wiped
+Board ranks may give things like frames and titles that don't add power, and how seasons work isn't decided yet either
 All of this only counts after the server reruns it and confirms it's fine, so like the Arena it's still in testing
+Rewards are all still under consideration, if you have ideas let's talk
 
 [color=yellow]Training Dummies[/color]
 Training Dummies are a small piece split off from the Arena first. You hit training dummies that don't fight back and have so much HP they can't die

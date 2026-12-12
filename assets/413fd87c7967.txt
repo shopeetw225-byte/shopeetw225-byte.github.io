@@ -51,8 +51,8 @@ Pesadilla es un grado más por encima del Grado Difícil, y como el Grado Difíc
 [img]{STEAM_CLAN_IMAGE}/46216320/30304d7688e5f411aa22af643c4f0db4e3fd34bc.png[/img]
 Esta vez la dificultad sube de otra forma, la vida de los enemigos ya no se apila sin más, ahora cada combate plantea dos retos a la vez, por ejemplo un grupo débil al daño físico y otro débil a la magia, y además hay que llevar suficientes perjuicios para los dos grupos, así que una sola formación difícilmente cubre todo
 En Pesadilla la Moral no se recupera sola cada turno, las definitivas hay que ganárselas, y el control de masas en Pesadilla solo controla a un enemigo, así que bloquear todo el campo con un solo combo de control será más difícil (los de builds de control, no me insultéis todavía 0.0)
-Cada etapa de Pesadilla, igual que la línea principal y el Grado Difícil, tiene calificación de C a SSS, y SSS solo si lo terminas en un turno. Cada capítulo también tiene hitos, y al juntar suficientes calificaciones puedes reclamar una recompensa única
-Al completar todo el Grado Difícil, el multiplicador de ganancias en inactivo llega ahora como máximo a cuatro veces, y al completar toda la Pesadilla subirá a seis veces, como un pequeño premio para quien lo complete
+Cada etapa de Pesadilla, igual que la línea principal y el Grado Difícil, tiene calificación de C a SSS, y SSS solo si lo terminas en un turno. Cada capítulo también tiene hitos, y al juntar suficientes calificaciones puede que haya alguna recompensa
+Al completar todo el Grado Difícil, el multiplicador de ganancias en inactivo llega ahora como máximo a cuatro veces, y al completar la Pesadilla puede que suba un poco más, como un pequeño premio para quien lo complete
 Si sigue bloqueado es porque en las pruebas salía demasiado fácil, y no quería que os llevarais las recompensas de 1.ª superación con una versión muy floja. La dificultad de Pesadilla la mediré cuando los lugartenientes estén listos y vuestros equipos sean más fuertes, por eso va detrás de los lugartenientes
 
 [color=yellow]Sistema de lugartenientes[/color]
@@ -69,33 +69,28 @@ La Torre de pruebas va aparte de la línea principal, una etapa por piso y trein
 [img]{STEAM_CLAN_IMAGE}/46216320/fdbbbad925d6667732ef1577915b0bb39278b034.png[/img]
 La primera vuelta tiene 600 pisos, y al terminarla sigue subiendo, la torre no tiene techo. Lo alto que llegues depende de lo fuerte que sea tu formación, vamos, que es un sitio para ver cómo de bien has entrenado
 Cada piso es un combate de jefe, empiezas contra uno a cuatro enemigos, pocos pero todos duros. Cada torre se divide en tres tramos, Normal, Difícil y Pesadilla, cada vez más difíciles, y los tramos altos traen retos como los del Grado Difícil y la Pesadilla
-Las recompensas de la torre no son como las de la línea principal. La línea principal da oro, experiencia, piezas de conjunto y materiales de capítulo, la torre no da ninguna de esas cuatro y a cambio da cofres de torre
-Hay tres tipos de cofres de torre, y en cada capítulo cada diez pisos dan uno. El Cofre de maestría da experiencia de Maestría de conjunto y piezas de conjunto de ese capítulo, el Cofre de emblemas da Insignias de héroes que ya tienes completos, y el Cofre espiritual da huevos de espíritu y Esencia espiritual. En la torre también hay equipo legendario y Espíritus guardianes legendarios exclusivos para farmear
-Puedes subir pisos o quedarte en uno farmeando en idle. Según en qué diez pisos te quedes, farmeas un tipo de cofre, parecido a la línea principal (cuando te canses de subir lo dejas en idle, es un juego idle, ¿no?)
-Al subir, si en los pisos que no son muralla todo el equipo sigue vivo y terminas en tres turnos, saltas de golpe hasta antes del siguiente piso muralla. Los pisos saltados cuentan como superados y se te dan sus recompensas de 1.ª superación, pero los cofres solo salen si combates
+Las recompensas de la torre seguramente serán distintas de las de la línea principal. La línea principal da oro, experiencia, piezas de conjunto y materiales de capítulo, y la torre puede que dé algo como cofres de torre
+Qué habrá en los cofres y cómo saldrán todavía no está decidido, más o menos lo pienso en la línea de mejorar conjuntos, héroes y espíritus guardianes
+Puedes subir pisos o quedarte en uno farmeando en idle, parecido a la línea principal (cuando te canses de subir lo dejas en idle, es un juego idle, ¿no?)
+Al subir, si en los pisos que no son muralla todo el equipo sigue vivo y terminas en tres turnos, saltas de golpe hasta antes del siguiente piso muralla. Los pisos saltados cuentan como superados, y cómo serán sus recompensas todavía lo estoy pensando
 Los pisos diez, veinte y treinta de cada capítulo son pisos muralla, siempre hay que combatirlos de verdad y no se pueden saltar
 
 [color=yellow]Arena[/color]
-La Arena tiene dos divisiones. En Ilimitado puedes llevar de todo, equipo y héroes de Steam incluidos, y en Estándar el nivel y el equipo se igualan a un mismo estándar, así que compiten la formación y las posiciones
+La idea a grandes rasgos es llevar tu propia formación y echar unas partidas contra las de otros accionistas
 [img]{STEAM_CLAN_IMAGE}/46216320/f71ff8158501500f596bd902c6a413cb7f760726.png[/img]
-El flujo es más o menos así, en la página de la Arena eliges una formación como equipo defensor, eliges división y lo subes, y luego vas a buscar rivales
-Estándar es un ranking global, el servidor te asigna tres rivales según tu puesto y eliges uno, puedes cambiar de tanda unas cuantas veces al día, y no puedes elegir rival tú mismo
-Ilimitado es sobre todo para jugar contra amigos, y también puedes elegir a gente del Salón de la Fama
-Además cada semana hay un Jefe de arena, todos lo atacan con su propia formación y comparan puntuación, y el Jefe de arena cambia de reto cada semana
-Todos los combates son automáticos. Primero se juega en tu equipo para que lo veas, el resultado queda pendiente de confirmar, el servidor vuelve a ejecutarlo con la misma formación y semilla, y lo que sale de ahí es el resultado oficial
-El defensor, la próxima vez que abra la Arena, ve quién le ha atacado hace poco y si ganó o perdió, y cada combate se puede repetir
-Las recompensas son solo aspecto, títulos, marcos y cosas que no suben la fuerza, se dan por participar, el puesto solo cambia el color del marco, no da recursos ni objetos de Steam, subir en el ranking no te hace más fuerte, y hacer trampas no te da nada
-La Arena va por temporadas, al final de cada una se dan marcos y títulos, y la partida no se reinicia (lo del servidor también lo voy aprendiendo sobre la marcha)
+Cómo se juega, cómo será el emparejamiento y qué recompensas habrá, la verdad es que todavía no lo tengo decidido (sigo dándole vueltas 0.0)
+Si tenéis ideas, o habéis jugado en otro juego a una arena que os pareció divertida, contádmelo en los comentarios o en la comunidad, lo leo todo
 
 [color=yellow]Clasificaciones[/color]
 Las clasificaciones van con la Arena y la Torre de pruebas, y hay varias tablas distintas
-En la Arena, Estándar tiene el ranking global, Ilimitado se centra en el ranking de amigos, y también hay un Salón de la Fama donde ver formaciones de otros
+Los rankings de la Arena esperarán a que el modo de juego esté decidido
 La Torre de pruebas tiene su tabla de torre, que mide quién sube más alto. Son dos tablas, una cuenta todo y otra solo cuenta resultados sin objetos de Steam, y los accionistas que no usan objetos de Steam tienen el mismo resultado en las dos
 La tabla de torre solo cuenta los pisos muralla. Al llegar a uno, el servidor vuelve a ejecutar el combate con la misma formación, y solo si ganas entras en la tabla. En el mismo piso va primero quien lo hizo en menos turnos
 Los pisos que subas sin conexión también cuentan como subidos, pero para entrar en la tabla hay que esperar a la próxima conexión para completar la certificación, y las certificaciones tienen un límite diario
 Cada piso muralla también registra a un señor del piso, el que lo superó en menos turnos. Todos pueden ver su formación y darle a repetir para ver cómo lo hizo, y si no quieres que vean tu formación puedes desactivarlo
-Los puestos en las tablas también solo cambian el color del marco y los títulos, no dan recursos. Al terminar la temporada solo se hace el recuento, y ni los pisos ni las tablas se borran
+Los puestos en las tablas puede que den colores de marco, títulos y cosas que no suben la fuerza, y cómo funcionarán las temporadas tampoco está decidido
 Todo esto solo cuenta cuando el servidor lo ha vuelto a ejecutar y ha confirmado que está bien, así que igual que la Arena sigue en pruebas
+Lo de las recompensas está todo en el aire todavía, si tenéis ideas, hablemos
 
 [color=yellow]Muñecos de entrenamiento[/color]
 Los muñecos son un trocito que saqué primero de la Arena. Golpeas muñecos de entrenamiento que no devuelven el golpe, con muchísima vida, imposibles de tumbar

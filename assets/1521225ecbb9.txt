@@ -51,8 +51,8 @@ Pesadelo é mais um grau acima do Grau Difícil, e assim como o Grau Difícil te
 [img]{STEAM_CLAN_IMAGE}/46216320/df5b2d277f536d2fa359b87f848ecd612f958966.png[/img]
 Desta vez a dificuldade sobe de outro jeito, a vida dos inimigos não fica só empilhando, agora cada batalha traz dois problemas ao mesmo tempo, por exemplo um grupo fraco contra dano físico e outro fraco contra magia, e ainda é preciso levar penalidades suficientes para os dois grupos, então uma formação só dificilmente dá conta de tudo
 No Pesadelo a Moral não volta sozinha a cada turno, o especial tem que ser conquistado na luta, e o controle em área no Pesadelo só controla um alvo, então segurar o campo inteiro com um combo de controle vai ser mais difícil (galera do controle, não me xinguem ainda 0.0)
-Cada fase do Pesadelo, igual à linha principal e ao Grau Difícil, tem avaliação de C a SSS, e SSS só se terminar em um turno. Cada capítulo também tem marcos, e juntando avaliação suficiente dá para pegar uma recompensa única
-Concluindo todo o Grau Difícil, o multiplicador da renda do farm chega hoje no máximo a quatro vezes, e concluindo todo o Pesadelo vai subir para seis vezes, como um pequeno prêmio para quem concluir
+Cada fase do Pesadelo, igual à linha principal e ao Grau Difícil, tem avaliação de C a SSS, e SSS só se terminar em um turno. Cada capítulo também tem marcos, e juntando avaliação suficiente talvez tenha alguma recompensa
+Concluindo todo o Grau Difícil, o multiplicador da renda do farm chega hoje no máximo a quatro vezes, e concluindo o Pesadelo talvez suba mais um pouco, como um pequeno prêmio para quem concluir
 Ele continua trancado porque nos testes ficou fácil demais, e eu não queria que vocês pegassem as recompensas da 1ª vitória numa versão muito frouxa. A dificuldade do Pesadelo vou medir quando os tenentes estiverem prontos e as equipes de vocês mais fortes, por isso ele vem depois dos tenentes
 
 [color=yellow]Sistema de tenentes[/color]
@@ -69,33 +69,28 @@ A Torre de Desafios é separada da linha principal, uma fase por andar e trinta 
 [img]{STEAM_CLAN_IMAGE}/46216320/dc83f875eb2d109c624b10034664fdfb84376440.png[/img]
 A primeira volta tem 600 andares, e depois continua subindo, a torre não tem topo. A altura que você alcança depende da força da sua formação, dá para dizer que é o lugar para ver o quanto você treinou bem
 Todo andar é batalha de chefe, começa com um a quatro inimigos, poucos mas todos duros de derrubar. Cada torre se divide em três trechos, Normal, Difícil e Pesadelo, cada vez mais difíceis, e os trechos de cima trazem problemas como os do Grau Difícil e do Pesadelo
-As recompensas da torre são diferentes das da linha principal. A linha principal dá ouro, experiência, peças de conjunto e materiais de capítulo, a torre não dá nenhuma dessas quatro e em troca dá baús da Torre
-Tem três tipos de baús da Torre, e em cada capítulo cada dez andares dão um tipo. O Baú de Maestria dá experiência de Maestria do conjunto e peças de conjunto daquele capítulo, o Baú de Insígnias dá Insígnias de heróis que você já completou, e o Baú Espiritual dá ovos espirituais e Essência espiritual. Na torre também tem equipamento lendário e Espíritos guardiões lendários exclusivos para farmar
-Dá para subir andares ou ficar parado num andar farmando no idle. Os dez andares onde você para definem qual baú você farma, parecido com a linha principal (cansou de subir, deixa no idle, é jogo idle, né)
-Subindo, se nos andares que não são Muralha a equipe toda sobrevive e termina em três turnos, você pula de uma vez até antes da próxima Muralha. Os andares pulados contam como vencidos e as recompensas da 1ª vitória são dadas, mas baú só sai se você lutar
+As recompensas da torre devem ser diferentes das da linha principal. A linha principal dá ouro, experiência, peças de conjunto e materiais de capítulo, e a torre talvez dê algo como baús da Torre
+O que vai ter nos baús e como eles vão cair ainda não está decidido, mais ou menos estou pensando em fortalecer conjuntos, heróis e espíritos guardiões
+Dá para subir andares ou ficar parado num andar farmando no idle, parecido com a linha principal (cansou de subir, deixa no idle, é jogo idle, né)
+Subindo, se nos andares que não são Muralha a equipe toda sobrevive e termina em três turnos, você pula de uma vez até antes da próxima Muralha. Os andares pulados contam como vencidos, e como fica a recompensa deles eu ainda estou pensando
 Os andares dez, vinte e trinta de cada capítulo são Muralhas, sempre precisam ser lutados de verdade e não dá para pular
 
 [color=yellow]Arena[/color]
-A Arena tem duas divisões. No Ilimitado vale tudo, equipamentos e heróis Steam inclusive, e no Padrão o nível e os equipamentos são igualados num mesmo padrão, então o que conta é a formação e as posições
+A ideia geral é pegar a sua própria formação e encarar as formações de outros acionistas
 [img]{STEAM_CLAN_IMAGE}/46216320/990f8ddcab6ab18f701bde1d128194a3b178bea2.png[/img]
-O fluxo é mais ou menos assim, na página da Arena você escolhe uma formação como defesa, escolhe a divisão e envia, e depois vai procurar adversários
-O Padrão é ranking global, o servidor te dá três adversários conforme a sua posição e você escolhe um, dá para trocar de leva algumas vezes por dia, e não dá para escolher o adversário você mesmo
-O Ilimitado é principalmente para jogar contra amigos, e também dá para escolher gente do Hall da Fama
-E toda semana ainda tem um chefe da arena, todo mundo enfrenta o mesmo chefe com a própria formação e compara a pontuação, e o chefe da arena muda de problema toda semana
-Todas as batalhas são automáticas. Primeiro roda no seu computador para você ver, o resultado fica como pendente, o servidor roda de novo com a mesma formação e a mesma semente, e o que sai de lá é o resultado oficial
-Quem defendeu, na próxima vez que abrir a Arena, vê quem atacou recentemente e se ganhou ou perdeu, e toda batalha pode ser reassistida
-As recompensas são só visuais, títulos, molduras e coisas que não aumentam a força, dadas pela participação, a posição só muda a cor da moldura, não dá recursos nem itens Steam, subir no ranking não te deixa mais forte, e trapacear não traz vantagem nenhuma
-A Arena funciona por temporadas, no fim de cada uma saem molduras e títulos, e o save não é resetado (essa coisa de servidor eu também estou aprendendo enquanto faço)
+Como vai funcionar, como vai ser o pareamento e quais serão as recompensas, para falar a verdade eu ainda não decidi nada (ainda estou pensando 0.0)
+Se tiverem ideias, ou se já jogaram em outro jogo uma arena que acharam divertida, me contem nos comentários ou na comunidade, eu leio tudo
 
 [color=yellow]Rankings[/color]
 Os rankings acompanham a Arena e a Torre de Desafios, e são várias tabelas diferentes
-Na Arena, o Padrão tem o ranking global, o Ilimitado é mais o ranking de amigos, e ainda tem um Hall da Fama para ver as formações dos outros
+Os rankings da Arena ficam para quando o modo de jogo estiver definido
 A Torre de Desafios tem o ranking da torre, que mede quem sobe mais alto. São duas tabelas, uma conta tudo e a outra só conta resultados sem itens Steam, e os acionistas que não usam itens Steam têm o mesmo resultado nas duas
 O ranking da torre só reconhece as Muralhas. Ao chegar numa Muralha, o servidor roda a batalha de novo com a mesma formação, e só entra no ranking se ganhar. No mesmo andar, fica na frente quem fez em menos turnos
 Os andares que você sobe offline também contam como subidos, só que para entrar no ranking é preciso esperar a próxima conexão para fazer a certificação pendente, e as certificações têm limite diário
 Cada Muralha também registra um senhor do andar, quem venceu aquele andar em menos turnos. Todo mundo pode ver a formação dele e reassistir para ver como ele fez, e se não quiser mostrar a sua formação dá para desativar
-As posições nos rankings também só mudam a cor da moldura e os títulos, não dão recursos. No fim da temporada só se faz o fechamento, e nem os andares nem os rankings são zerados
+As posições nos rankings talvez deem cores de moldura, títulos e coisas que não aumentam a força, e como vão funcionar as temporadas também não está decidido
 Tudo isso só vale depois que o servidor roda de novo e confirma que está tudo certo, então assim como a Arena ainda está em teste
+A parte das recompensas ainda está toda em aberto, se tiverem ideias, vamos conversar
 
 [color=yellow]Bonecos de treino[/color]
 Os bonecos são um pedacinho que tirei primeiro da Arena. Você bate em bonecos de treino que não revidam, com vida enorme, impossíveis de derrubar
