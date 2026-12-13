@@ -25540,6 +25540,31 @@
         }
       ],
       "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。原文配图请查看 Steam 页面。"
+    },
+    {
+      "id": "platform-devlog19-20261211",
+      "title": "开发日志 19 · AI生成游戏竟能做到这样",
+      "category": "宣传视频",
+      "group": "平台视频",
+      "episode": 19,
+      "date": "2026-12-11",
+      "dateBasis": "用户要求上传日期",
+      "summary": "《放置事务所》开发日志第十九期。",
+      "body": "简中横屏成片压缩预览。",
+      "files": [
+        {
+          "name": "简中横屏压缩预览",
+          "type": "video",
+          "url": "assets/devlog19-20261211-preview.mp4",
+          "source": "视频制作/平台視頻/第十九期 推翻重做篇/成片/简中横屏版_第19期_推翻重做篇.mp4"
+        }
+      ],
+      "cover": "assets/devlog19-20261211-cover.jpg",
+      "platformLinkKey": "platform-devlog19-20261211",
+      "links": [],
+      "source": "视频制作/平台視頻/第十九期 推翻重做篇/成片/简中横屏版_第19期_推翻重做篇.mp4",
+      "sourceSha256": "a6942dfda9c2929ea3b720f428e95aedb9b165436c5f614e1d0d1a283a506206",
+      "status": "成片已归档"
     }
   ]
 }
