@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
@@ -24290,6 +24290,87 @@
       ],
       "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
       "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
+    },
+    {
+      "id": "steam-701035659504125681",
+      "title": "【v1.1.1 重大更新】地狱远征开启、试炼塔开放!",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "date": "2026-12-14",
+      "dateBasis": "Steam 公开公告 posttime（北京时间）",
+      "publishedAt": "2026-12-14 18:49",
+      "summary": "通关困难层全部 2000 关后可进入地狱远征，试炼塔本次开放至第 600 层",
+      "highlights": [
+        "通关困难层全部 2000 关后可进入地狱远征，试炼塔本次开放至第 600 层",
+        "传说散件可以用同款高品级掉落免费升品，新增低配画质模式"
+      ],
+      "announcementNumber": 39,
+      "status": "已发布 · 五语",
+      "body": "各位要塞主好。这次是一次大更新:恶梦之上的「地狱远征」正式开启,试炼塔开放挑战;另外加入了竞技场训练木桩、传说散件的新养成方式,以及低配画质模式。\n地狱远征开启\n\n• 通关困难层全部 2000 关后开放,十个纪元、共 2000 关,全部新阵容。\n• 首关就比恶梦终关更强,最后 200 关再加强,单一队伍很难一路推到底,需要针对各关换阵。\n• 全新敌军:小队长、各式士兵、巨兽,以及各纪元的世界王;部分关卡会同时出现多只巨兽。\n• 战前侦察会标出威胁位置;战败时会显示被击倒的英雄、伤害来源与调整建议,可直接回编队修改。\n• 首次通关有奖励;地狱不开放挂机。\n\n试炼塔开放\n\n• 本次开放到第 600 层,之后的楼层会在后续更新开放。\n• 首次登上新楼层可获得武魂,并沿途取得专属的传说散件与赤铁系列装备。\n• 首领层需要以小队挑战。\n• 排行榜将在之后开放。\n\n竞技场训练木桩(稍后开放)\n\n• 可以测试队伍输出,保留个人最佳纪录(木桩不设排行榜)。\n• 打木桩会播放完整战斗画面,看完再出结算。\n• 竞技场正式对战之后开放。\n\n传说散件改版\n\n• 「五品散件」改称「传说散件」。同一款只保留一件,穿在身上的也算。\n• 掉到同款更高品级时,会跳出提示,由你决定要不要免费升品;原件的穿戴、锁定、打磨与重塑都会保留。\n• 升到六品后,再掉同款会随机提升一条副属性。仓库可以看到每条的成长进度,指名也能一路追到全满。\n\n低配画质模式\n\n• 「系统设置 → 显示 → 画质模式」新增「低配 / 标准 / 高画质」三档,电脑配置较低的选低配会更顺。\n• 战斗结果与收益不受画质影响。\n\n英雄调整\n\n• 五星战士、圣骑士深度重做:20 位英雄的技能与卡面更新,北辰盾圣一并调整。\n• 银狐夜爵的招牌技更名为「夜爵敕令」。\n\n界面与体验\n\n• 仓库:还没看过的新装备排在最前面,看过后回到原本排序。\n• 英雄页的装备格不再显示新装备红点。\n• 点导航旗回征途时,会回到上次离开的战区、镜头与地图。\n• 困难层的战斗规则条移到右上角,预设收起。\n• 阵纹强化窗改为三栏并排,并加上类型图标。\n• 守护灵信息页的技能说明改成跟英雄一样的排法;Steam 守护灵补上头像。\n• Steam 市场清单的武器与守护灵预览,改成跟英雄一样的完整详情。\n• 事务所底蕴、展示间与战报界面重整,并支持「减少动态效果」。\n• 减少长名册切页、编队、战斗换场、仓库与长时间挂机时的卡顿。\n\n修正\n\n• 修正保底页自动累积在长语系下看不到最后一条、法文第三列消失的问题。\n• 修正编队技能卡显示不完整时的滚动位置。",
+      "translations": {
+        "schinese": {
+          "title": "【v1.1.1 重大更新】地狱远征开启、试炼塔开放!",
+          "body": "各位要塞主好。这次是一次大更新:恶梦之上的「地狱远征」正式开启,试炼塔开放挑战;另外加入了竞技场训练木桩、传说散件的新养成方式,以及低配画质模式。\n地狱远征开启\n\n• 通关困难层全部 2000 关后开放,十个纪元、共 2000 关,全部新阵容。\n• 首关就比恶梦终关更强,最后 200 关再加强,单一队伍很难一路推到底,需要针对各关换阵。\n• 全新敌军:小队长、各式士兵、巨兽,以及各纪元的世界王;部分关卡会同时出现多只巨兽。\n• 战前侦察会标出威胁位置;战败时会显示被击倒的英雄、伤害来源与调整建议,可直接回编队修改。\n• 首次通关有奖励;地狱不开放挂机。\n\n试炼塔开放\n\n• 本次开放到第 600 层,之后的楼层会在后续更新开放。\n• 首次登上新楼层可获得武魂,并沿途取得专属的传说散件与赤铁系列装备。\n• 首领层需要以小队挑战。\n• 排行榜将在之后开放。\n\n竞技场训练木桩(稍后开放)\n\n• 可以测试队伍输出,保留个人最佳纪录(木桩不设排行榜)。\n• 打木桩会播放完整战斗画面,看完再出结算。\n• 竞技场正式对战之后开放。\n\n传说散件改版\n\n• 「五品散件」改称「传说散件」。同一款只保留一件,穿在身上的也算。\n• 掉到同款更高品级时,会跳出提示,由你决定要不要免费升品;原件的穿戴、锁定、打磨与重塑都会保留。\n• 升到六品后,再掉同款会随机提升一条副属性。仓库可以看到每条的成长进度,指名也能一路追到全满。\n\n低配画质模式\n\n• 「系统设置 → 显示 → 画质模式」新增「低配 / 标准 / 高画质」三档,电脑配置较低的选低配会更顺。\n• 战斗结果与收益不受画质影响。\n\n英雄调整\n\n• 五星战士、圣骑士深度重做:20 位英雄的技能与卡面更新,北辰盾圣一并调整。\n• 银狐夜爵的招牌技更名为「夜爵敕令」。\n\n界面与体验\n\n• 仓库:还没看过的新装备排在最前面,看过后回到原本排序。\n• 英雄页的装备格不再显示新装备红点。\n• 点导航旗回征途时,会回到上次离开的战区、镜头与地图。\n• 困难层的战斗规则条移到右上角,预设收起。\n• 阵纹强化窗改为三栏并排,并加上类型图标。\n• 守护灵信息页的技能说明改成跟英雄一样的排法;Steam 守护灵补上头像。\n• Steam 市场清单的武器与守护灵预览,改成跟英雄一样的完整详情。\n• 事务所底蕴、展示间与战报界面重整,并支持「减少动态效果」。\n• 减少长名册切页、编队、战斗换场、仓库与长时间挂机时的卡顿。\n\n修正\n\n• 修正保底页自动累积在长语系下看不到最后一条、法文第三列消失的问题。\n• 修正编队技能卡显示不完整时的滚动位置。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=schinese"
+        },
+        "tchinese": {
+          "title": "【v1.1.1 重大更新】地獄遠征開啟、試煉塔開放!",
+          "body": "各位要塞主好。這次是一次大更新:惡夢之上的「地獄遠征」正式開啟,試煉塔開放挑戰;另外加入了競技場訓練木樁、傳說散件的新養成方式,以及低配畫質模式。\n地獄遠征開啟\n\n• 通關困難層全部 2000 關後開放,十個紀元、共 2000 關,全部新陣容。\n• 首關就比惡夢終關更強,最後 200 關再加強,單一隊伍很難一路推到底,需要針對各關換陣。\n• 全新敵軍:小隊長、各式士兵、巨獸,以及各紀元的世界王;部分關卡會同時出現多隻巨獸。\n• 戰前偵察會標出威脅位置;戰敗時會顯示被擊倒的英雄、傷害來源與調整建議,可直接回編隊修改。\n• 首次通關有獎勵;地獄不開放掛機。\n\n試煉塔開放\n\n• 本次開放到第 600 層,之後的樓層會在後續更新開放。\n• 首次登上新樓層可獲得武魂,並沿途取得專屬的傳說散件與赤鐵系列裝備。\n• 首領層需要以小隊挑戰。\n• 排行榜將在之後開放。\n\n競技場訓練木樁(稍後開放)\n\n• 可以測試隊伍輸出,保留個人最佳紀錄(木樁不設排行榜)。\n• 打木樁會播放完整戰鬥畫面,看完再出結算。\n• 競技場正式對戰之後開放。\n\n傳說散件改版\n\n• 「五品散件」改稱「傳說散件」。同一款只保留一件,穿在身上的也算。\n• 掉到同款更高品級時,會跳出提示,由你決定要不要免費升品;原件的穿戴、鎖定、打磨與重塑都會保留。\n• 升到六品後,再掉同款會隨機提升一條副屬性。倉庫可以看到每條的成長進度,指名也能一路追到全滿。\n\n低配畫質模式\n\n• 「系統設定 → 顯示 → 畫質模式」新增「低配 / 標準 / 高畫質」三檔,電腦配置較低的選低配會更順。\n• 戰鬥結果與收益不受畫質影響。\n\n英雄調整\n\n• 五星戰士、聖騎士深度重做:20 位英雄的技能與卡面更新,北辰盾聖一併調整。\n• 銀狐夜爵的招牌技更名為「夜爵敕令」。\n\n介面與體驗\n\n• 倉庫:還沒看過的新裝備排在最前面,看過後回到原本排序。\n• 英雄頁的裝備格不再顯示新裝備紅點。\n• 點導航旗回征途時,會回到上次離開的戰區、鏡頭與地圖。\n• 困難層的戰鬥規則條移到右上角,預設收起。\n• 陣紋強化窗改為三欄並排,並加上類型圖示。\n• 守護靈資訊頁的技能說明改成跟英雄一樣的排法;Steam 守護靈補上頭像。\n• Steam 市場清單的武器與守護靈預覽,改成跟英雄一樣的完整詳情。\n• 事務所底蘊、展示間與戰報介面重整,並支援「減少動態效果」。\n• 減少長名冊切頁、編隊、戰鬥換場、倉庫與長時間掛機時的卡頓。\n\n修正\n\n• 修正保底頁自動累積在長語系下看不到最後一條、法文第三列消失的問題。\n• 修正編隊技能卡顯示不完整時的捲動位置。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=tchinese"
+        },
+        "english": {
+          "title": "[v1.1.1 Major Update] Hell Expedition Opens, Trial Tower Opens!",
+          "body": "Hello, fortress lords. This is a big one: the Hell Expedition beyond Nightmare is now open, and the Trial Tower is ready to climb. We've also added Training Dummies in the Arena, a new way to grow Legendary Singles, and a Low graphics mode.\nHell Expedition Opens\n\n• Unlocks after clearing all 2000 Hard tier stages. Ten epochs, 2000 stages, all with new enemy lineups.\n• Even the first stage is tougher than the final Nightmare stage, and the last 200 stages ramp up further. One team won't carry you all the way — expect to rework your formation stage by stage.\n• New enemy forces: squad leaders, a range of soldiers, behemoths, and a world boss for each epoch. Some stages field several behemoths at once.\n• Pre-Battle Recon marks where the threats are. On defeat, you'll see which heroes fell, where the damage came from, and suggestions, with a shortcut back to Formation.\n• First clears give rewards. Idle battles are not available in Hell.\n\nTrial Tower Opens\n\n• Floors up to 600 are open in this update; higher floors will open in a later update.\n• Reaching a new floor for the first time awards Warsoul, and you'll pick up exclusive Legendary Singles and Red-Iron gear along the way.\n• Boss floors are fought with a squad.\n• Leaderboards will open later.\n\nArena Training Dummies (coming shortly)\n\n• Test your team's damage and keep your personal best (dummies have no leaderboard).\n• Dummy fights play the full battle before showing the result.\n• Ranked Arena matches will open later.\n\nLegendary Singles Rework\n\n• \"Grade 5 singles\" are now called \"Legendary Singles.\" You keep only one of each kind, including any that are equipped.\n• When a higher grade of the same kind drops, a prompt lets you choose whether to upgrade it for free. The original keeps its equipped state, lock, polishing, and reforging.\n• After reaching grade 6, each further drop of the same kind raises one random substat. The Storage shows each substat's progress, and Named Dispatch can chase it all the way to max.\n\nLow Graphics Mode\n\n• \"System Settings → Display → Graphics\" now offers Low / Standard / High. Lower-spec PCs will run smoother on Low.\n• Battle results and income are not affected by graphics settings.\n\nHero Changes\n\n• 5-star Warriors and Paladins have been deeply reworked: skills and cards updated for 20 heroes, with Aurora Shield Saint adjusted as well.\n• Silver Fox Viscount's signature skill has been renamed \"Viscount's Decree.\"\n\nInterface and Quality of Life\n\n• Storage: new gear you haven't looked at yet sorts to the front, then returns to the usual order once seen.\n• Equipment slots on the hero page no longer show new-gear red dots.\n• Returning to the Campaign via the navigation flag takes you back to the war zone, camera, and map you left.\n• The Hard tier battle rules bar has moved to the top right and starts collapsed.\n• The Sigil enhancement window now uses a three-column layout with type icons.\n• The Guardian info page now lays out skill descriptions the same way as heroes; Steam Guardians now have portraits.\n• Weapon and Guardian previews in the Steam Market listings now show the same full details as heroes.\n• Agency Foundations, Agency Showroom, and battle report screens have been reworked and support \"Reduced motion.\"\n• Less stutter when paging through long rosters, editing formations, changing battle scenes, browsing Storage, and idling for long periods.\n\nFixes\n\n• Fixed the last line of Pity auto-accumulation being cut off in longer languages, and the third row disappearing in French.\n• Fixed the scroll position when Formation skill cards are only partly visible.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=english"
+        },
+        "japanese": {
+          "title": "【v1.1.1 大型アップデート】地獄遠征開始、試練の塔解放!",
+          "body": "要塞の皆さま、こんにちは。今回は大型アップデートです。ナイトメアの先にある「地獄遠征」が正式に始まり、試練の塔に挑戦できるようになりました。さらに、競技場の訓練用木人、伝説単品の新しい育成方法、軽量の画質設定も追加しました。\n地獄遠征開始\n\n• ハード層の全2000ステージをクリアすると解放されます。10の紀元、全2000ステージ、すべて新しい敵編成です。\n• 最初のステージからナイトメア最終ステージより強く、最後の200ステージはさらに強化されています。1つの編成で最後まで進むのは難しく、ステージごとに編成を組み替える必要があります。\n• 新しい敵軍:小隊長、さまざまな兵士、巨獣、そして各紀元のワールドボス。複数の巨獣が同時に現れるステージもあります。\n• 戦前偵察で脅威の位置が表示されます。敗北時には倒された英雄、ダメージの出どころ、調整のヒントが表示され、そのまま編成に戻って修正できます。\n• 初回クリアで報酬を獲得できます。地獄では放置はできません。\n\n試練の塔解放\n\n• 今回は600階まで解放します。それ以降の階は今後のアップデートで解放予定です。\n• 新しい階に初めて到達すると武魂を獲得でき、道中で専用の伝説単品と赤鉄シリーズの装備も手に入ります。\n• ボス階は小隊で挑戦します。\n• ランキングは今後公開予定です。\n\n競技場の訓練用木人(近日公開)\n\n• 編成の火力を試せます。自己ベスト記録が保存されます(木人にはランキングはありません)。\n• 木人戦では戦闘画面がすべて再生され、見終わってから結果が表示されます。\n• 競技場の対戦は今後公開予定です。\n\n伝説単品の刷新\n\n• 「5品単品」は「伝説単品」に名称変更しました。同じ種類は1つだけ保持されます(装備中のものも含みます)。\n• 同じ種類のより高い品級がドロップすると確認が表示され、無料で品級を上げるかどうかを選べます。元の装備の装着状態、ロック、研磨、再鋳造はすべて保持されます。\n• 6品に上げた後は、同じ種類がドロップするたびに副能力が1つランダムに上昇します。倉庫で各副能力の成長状況を確認でき、指名で全項目が最大になるまで狙えます。\n\n軽量の画質設定\n\n• 「システム設定 → 表示 → 画質設定」に「軽量 / 標準 / 高画質」の3段階を追加しました。性能の低いPCでは軽量を選ぶと快適になります。\n• 戦闘結果や収益は画質の影響を受けません。\n\n英雄の調整\n\n• 5つ星の戦士・聖騎士を大幅に作り直しました。20人の英雄のスキルとカードを更新し、北辰の盾聖もあわせて調整しました。\n• 銀狐の夜爵の看板技の名前を「夜爵の勅令」に変更しました。\n\nインターフェースと遊びやすさ\n\n• 倉庫:まだ見ていない新しい装備が先頭に並び、見た後は元の並び順に戻ります。\n• 英雄画面の装備枠に新装備の赤い通知が出なくなりました。\n• ナビの旗から遠征に戻ると、前回離れたときの戦区、カメラ、マップに戻ります。\n• ハード層の戦闘ルールバーを右上に移し、初期状態で折りたたむようにしました。\n• 陣紋の強化ウィンドウを3列並びにし、種類のアイコンを追加しました。\n• 守護霊の情報画面のスキル説明を英雄と同じ並びにしました。Steam 守護霊に顔アイコンを追加しました。\n• Steam マーケット一覧の武器と守護霊のプレビューを、英雄と同じ詳細表示にしました。\n• 事務所の基盤、展示室、戦闘レポートの画面を整理し、「モーション軽減」に対応しました。\n• 長い名簿のページ切り替え、編成、戦闘の場面転換、倉庫、長時間の放置での引っかかりを軽減しました。\n\n修正\n\n• 天井画面の自動蓄積で、長い言語だと最後の行が見えない問題と、フランス語で3行目が消える問題を修正しました。\n• 編成のスキルカードが一部しか見えていないときのスクロール位置を修正しました。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=japanese"
+        },
+        "korean": {
+          "title": "【v1.1.1 대규모 업데이트】지옥 원정 개시, 시련의 탑 개방!",
+          "body": "요새 주인 여러분, 안녕하세요. 이번은 대규모 업데이트입니다. 악몽 위의 「지옥 원정」이 정식으로 열리고, 시련의 탑에 도전할 수 있게 되었습니다. 그 밖에 투기장 훈련용 허수아비, 전설 단품의 새로운 성장 방식, 낮음 그래픽 품질 모드가 추가되었습니다.\n지옥 원정 개시\n\n• 어려움 단계 2000개 스테이지를 모두 클리어하면 열립니다. 10개 시대, 총 2000개 스테이지, 모두 새로운 적 구성입니다.\n• 첫 스테이지부터 악몽 마지막 스테이지보다 강하며, 마지막 200개 스테이지는 더 강해집니다. 한 팀으로 끝까지 밀기는 어려우니 스테이지마다 편성을 바꿔야 합니다.\n• 새로운 적군: 소대장, 다양한 병사, 거수, 그리고 각 시대의 월드 보스. 거수가 여러 마리 동시에 나오는 스테이지도 있습니다.\n• 전투 전 정찰에서 위협 위치를 표시합니다. 패배 시 쓰러진 영웅, 피해 출처, 조정 제안이 표시되며 바로 편성으로 돌아가 수정할 수 있습니다.\n• 첫 클리어 시 보상이 있습니다. 지옥에서는 방치 전투를 할 수 없습니다.\n\n시련의 탑 개방\n\n• 이번에는 600층까지 열립니다. 이후 층은 다음 업데이트에서 열릴 예정입니다.\n• 새로운 층에 처음 도달하면 무혼을 얻고, 도중에 전용 전설 단품과 적철 시리즈 장비도 얻을 수 있습니다.\n• 보스 층은 소대로 도전합니다.\n• 순위표는 추후 공개됩니다.\n\n투기장 훈련용 허수아비(곧 공개)\n\n• 팀의 화력을 시험하고 개인 최고 기록을 남길 수 있습니다(허수아비에는 순위표가 없습니다).\n• 허수아비 전투는 전투 화면을 모두 보여 준 뒤 결과를 표시합니다.\n• 투기장 정식 대전은 추후 공개됩니다.\n\n전설 단품 개편\n\n• 「5품 단품」이 「전설 단품」으로 이름이 바뀌었습니다. 같은 종류는 하나만 보유하며, 착용 중인 것도 포함됩니다.\n• 같은 종류의 더 높은 품급이 드롭되면 확인 창이 뜨고, 무료로 품급을 올릴지 직접 고를 수 있습니다. 원래 장비의 착용, 잠금, 연마, 재주조 상태는 모두 유지됩니다.\n• 6품으로 올린 뒤에는 같은 종류가 드롭될 때마다 부가 능력치 하나가 무작위로 오릅니다. 저장고에서 항목별 성장 진행도를 볼 수 있고, 지명으로 모든 항목이 최대가 될 때까지 노릴 수 있습니다.\n\n낮음 그래픽 품질 모드\n\n• 「시스템 설정 → 화면 → 그래픽 품질」에 「낮음 / 표준 / 높음」 3단계가 추가되었습니다. 사양이 낮은 PC는 낮음을 고르면 더 부드럽습니다.\n• 전투 결과와 수익은 그래픽 품질의 영향을 받지 않습니다.\n\n영웅 조정\n\n• 5성 전사·성기사를 크게 개편했습니다. 영웅 20명의 스킬과 카드가 바뀌었고, 북진의 방패 성자도 함께 조정되었습니다.\n• 은여우 밤의 자작의 대표 스킬 이름이 「밤의 자작 칙령」으로 바뀌었습니다.\n\n인터페이스와 편의성\n\n• 저장고: 아직 보지 않은 새 장비가 맨 앞에 오고, 본 뒤에는 원래 정렬로 돌아갑니다.\n• 영웅 화면의 장비 칸에 새 장비 빨간 점이 더 이상 표시되지 않습니다.\n• 내비게이션 깃발로 원정에 돌아가면 마지막으로 떠났던 전구, 카메라, 지도로 돌아갑니다.\n• 어려움 단계의 전투 규칙 바를 오른쪽 위로 옮기고 기본으로 접어 두었습니다.\n• 진문 강화 창을 3열 배치로 바꾸고 종류 아이콘을 추가했습니다.\n• 수호령 정보 화면의 스킬 설명을 영웅과 같은 배치로 바꿨습니다. Steam 수호령에 얼굴 아이콘을 추가했습니다.\n• Steam 장터 목록의 무기와 수호령 미리보기를 영웅과 같은 상세 정보로 바꿨습니다.\n• 사무소 기반, 사무소 전시실, 전투 보고서 화면을 정리하고 「모션 줄이기」를 지원합니다.\n• 긴 명단의 페이지 전환, 편성, 전투 장면 전환, 저장고, 장시간 방치 시의 끊김을 줄였습니다.\n\n수정\n\n• 천장 화면 자동 누적에서 긴 언어일 때 마지막 줄이 보이지 않던 문제와 프랑스어에서 세 번째 줄이 사라지던 문제를 수정했습니다.\n• 편성 스킬 카드가 일부만 보일 때의 스크롤 위치를 수정했습니다.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=koreana"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文公告原文.txt",
+          "url": "assets/d0db94e6dd78.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文公告原文.txt",
+          "url": "assets/e294c3bc67af.txt",
+          "type": "text"
+        },
+        {
+          "name": "English公告原文.txt",
+          "url": "assets/f5223c75cbfc.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語公告原文.txt",
+          "url": "assets/b96b54da873c.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어公告原文.txt",
+          "url": "assets/edf5f9d36d41.txt",
+          "type": "text"
+        }
+      ],
+      "source": "https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=schinese",
+      "links": [
+        {
+          "platform": "Steam 公告原文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=schinese",
+          "date": "2026-12-14",
+          "status": "已发布"
+        }
+      ],
+      "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。上方内容要点为归档摘要。"
     },
     {
       "id": "steam-701035659504125379",

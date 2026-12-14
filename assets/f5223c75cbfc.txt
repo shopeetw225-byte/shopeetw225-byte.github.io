@@ -1,0 +1,59 @@
+[v1.1.1 Major Update] Hell Expedition Opens, Trial Tower Opens!
+发布日期：2026-12-14 18:49（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125681?l=english
+
+Hello, fortress lords. This is a big one: the Hell Expedition beyond Nightmare is now open, and the Trial Tower is ready to climb. We've also added Training Dummies in the Arena, a new way to grow Legendary Singles, and a Low graphics mode.
+[h2]Hell Expedition Opens[/h2]
+[list]
+[*]Unlocks after clearing all 2000 Hard tier stages. Ten epochs, 2000 stages, all with new enemy lineups.
+[*]Even the first stage is tougher than the final Nightmare stage, and the last 200 stages ramp up further. One team won't carry you all the way — expect to rework your formation stage by stage.
+[*]New enemy forces: squad leaders, a range of soldiers, behemoths, and a world boss for each epoch. Some stages field several behemoths at once.
+[*]Pre-Battle Recon marks where the threats are. On defeat, you'll see which heroes fell, where the damage came from, and suggestions, with a shortcut back to Formation.
+[*]First clears give rewards. Idle battles are not available in Hell.
+[/list]
+[h2]Trial Tower Opens[/h2]
+[list]
+[*]Floors up to 600 are open in this update; higher floors will open in a later update.
+[*]Reaching a new floor for the first time awards Warsoul, and you'll pick up exclusive Legendary Singles and Red-Iron gear along the way.
+[*]Boss floors are fought with a squad.
+[*]Leaderboards will open later.
+[/list]
+[h2]Arena Training Dummies (coming shortly)[/h2]
+[list]
+[*]Test your team's damage and keep your personal best (dummies have no leaderboard).
+[*]Dummy fights play the full battle before showing the result.
+[*]Ranked Arena matches will open later.
+[/list]
+[h2]Legendary Singles Rework[/h2]
+[list]
+[*]"Grade 5 singles" are now called "Legendary Singles." You keep only one of each kind, including any that are equipped.
+[*]When a higher grade of the same kind drops, a prompt lets you choose whether to upgrade it for free. The original keeps its equipped state, lock, polishing, and reforging.
+[*]After reaching grade 6, each further drop of the same kind raises one random substat. The Storage shows each substat's progress, and Named Dispatch can chase it all the way to max.
+[/list]
+[h2]Low Graphics Mode[/h2]
+[list]
+[*]"System Settings → Display → Graphics" now offers Low / Standard / High. Lower-spec PCs will run smoother on Low.
+[*]Battle results and income are not affected by graphics settings.
+[/list]
+[h2]Hero Changes[/h2]
+[list]
+[*]5-star Warriors and Paladins have been deeply reworked: skills and cards updated for 20 heroes, with Aurora Shield Saint adjusted as well.
+[*]Silver Fox Viscount's signature skill has been renamed "Viscount's Decree."
+[/list]
+[h2]Interface and Quality of Life[/h2]
+[list]
+[*]Storage: new gear you haven't looked at yet sorts to the front, then returns to the usual order once seen.
+[*]Equipment slots on the hero page no longer show new-gear red dots.
+[*]Returning to the Campaign via the navigation flag takes you back to the war zone, camera, and map you left.
+[*]The Hard tier battle rules bar has moved to the top right and starts collapsed.
+[*]The Sigil enhancement window now uses a three-column layout with type icons.
+[*]The Guardian info page now lays out skill descriptions the same way as heroes; Steam Guardians now have portraits.
+[*]Weapon and Guardian previews in the Steam Market listings now show the same full details as heroes.
+[*]Agency Foundations, Agency Showroom, and battle report screens have been reworked and support "Reduced motion."
+[*]Less stutter when paging through long rosters, editing formations, changing battle scenes, browsing Storage, and idling for long periods.
+[/list]
+[h2]Fixes[/h2]
+[list]
+[*]Fixed the last line of Pity auto-accumulation being cut off in longer languages, and the third row disappearing in French.
+[*]Fixed the scroll position when Formation skill cards are only partly visible.
+[/list]
