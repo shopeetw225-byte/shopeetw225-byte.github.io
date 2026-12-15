@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
@@ -24290,6 +24290,88 @@
       ],
       "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
       "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
+    },
+    {
+      "id": "steam-701035659504125986",
+      "title": "【v1.1.2 更新】试炼塔自动推关、五星战士调整、套装徽章",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "date": "2026-12-15",
+      "dateBasis": "Steam 公开公告 posttime（北京时间）",
+      "publishedAt": "2026-12-15 12:23",
+      "summary": "试炼塔可以自动推关，战败后会回到已通关的最高层挂机",
+      "highlights": [
+        "试炼塔可以自动推关，战败后会回到已通关的最高层挂机",
+        "调整五星战士和银狐夜爵的技能，装备页与铁匠铺新增套装专属徽章",
+        "降低地狱敌人的开场速度，Steam 补给箱新增洗炼石与素材包"
+      ],
+      "announcementNumber": 40,
+      "status": "已发布 · 五语",
+      "body": "各位要塞主好。这次更新让试炼塔可以一路自动推关,调整了几位五星战士与银狐夜爵,并把套装换成专属徽章;地狱远征与战报也变得更顺。\n试炼塔\n\n• 开塔后就能「自动推关」:选好编队和目标层,胜利会继续往上挑战,战败则退回最高已通关的楼层挂机。\n• 不设目标层也可以,会一路推到目前开放的楼层。\n\n英雄调整\n\n• 银狐夜爵「夜爵敕令」:现在只会挑招牌技有伤害的队友重放,不会再点到辅助或治疗而落空。\n• 被点名的队友会实际亮招出手,头上显示「夜爵敕令·故技重施」,战斗中看得出是谁被重放。\n• 孤胆猛将、王旗武圣、霜脊督军、赤镰收割:各自在一格被动多加一条效果(原本的减伤全部保留),分别是受到治疗提高、招牌技士气消耗降低、普攻后回士气、吸血。\n• 不破盾侯「先发壁垒」普攻回复的士气略为下调。\n\n地狱远征\n\n• 地狱敌人的开场速度降低,不会再远远快过玩家;敌人之间原本的快慢顺序不变,技能加速照常生效。\n• 载入地狱关卡与开战前的等待缩短。\n\n套装徽章\n\n• 角色装备页魔法阵中央、铁匠铺定向打造卡,原本显示套装名第一个字的地方,改成各套装的专属徽章。\n• 同时凑齐两套时,会显示两套合并的徽章。\n\nSteam 补给箱\n\n• 补给箱新增「洗炼石」与「素材包」,可交易、可上市集。\n• 素材包在仓库按「使用」,可从武魂或自选一章的章材中任选一种。\n\n流畅度\n\n• 手动开战时更早显示双方阵容,战报开播等待缩短。\n• 试炼塔与重播的摘要改在后台计算,多场战斗与回放更顺。",
+      "translations": {
+        "schinese": {
+          "title": "【v1.1.2 更新】试炼塔自动推关、五星战士调整、套装徽章",
+          "body": "各位要塞主好。这次更新让试炼塔可以一路自动推关,调整了几位五星战士与银狐夜爵,并把套装换成专属徽章;地狱远征与战报也变得更顺。\n试炼塔\n\n• 开塔后就能「自动推关」:选好编队和目标层,胜利会继续往上挑战,战败则退回最高已通关的楼层挂机。\n• 不设目标层也可以,会一路推到目前开放的楼层。\n\n英雄调整\n\n• 银狐夜爵「夜爵敕令」:现在只会挑招牌技有伤害的队友重放,不会再点到辅助或治疗而落空。\n• 被点名的队友会实际亮招出手,头上显示「夜爵敕令·故技重施」,战斗中看得出是谁被重放。\n• 孤胆猛将、王旗武圣、霜脊督军、赤镰收割:各自在一格被动多加一条效果(原本的减伤全部保留),分别是受到治疗提高、招牌技士气消耗降低、普攻后回士气、吸血。\n• 不破盾侯「先发壁垒」普攻回复的士气略为下调。\n\n地狱远征\n\n• 地狱敌人的开场速度降低,不会再远远快过玩家;敌人之间原本的快慢顺序不变,技能加速照常生效。\n• 载入地狱关卡与开战前的等待缩短。\n\n套装徽章\n\n• 角色装备页魔法阵中央、铁匠铺定向打造卡,原本显示套装名第一个字的地方,改成各套装的专属徽章。\n• 同时凑齐两套时,会显示两套合并的徽章。\n\nSteam 补给箱\n\n• 补给箱新增「洗炼石」与「素材包」,可交易、可上市集。\n• 素材包在仓库按「使用」,可从武魂或自选一章的章材中任选一种。\n\n流畅度\n\n• 手动开战时更早显示双方阵容,战报开播等待缩短。\n• 试炼塔与重播的摘要改在后台计算,多场战斗与回放更顺。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=schinese"
+        },
+        "tchinese": {
+          "title": "【v1.1.2 更新】試煉塔自動推關、五星戰士調整、套裝徽章",
+          "body": "各位要塞主好。這次更新讓試煉塔可以一路自動推關,調整了幾位五星戰士與銀狐夜爵,並把套裝換成專屬徽章;地獄遠征與戰報也變得更順。\n試煉塔\n\n• 開塔後就能「自動推關」:選好編隊和目標層,勝利會繼續往上挑戰,戰敗則退回最高已通關的樓層掛機。\n• 不設目標層也可以,會一路推到目前開放的樓層。\n\n英雄調整\n\n• 銀狐夜爵「夜爵敕令」:現在只會挑招牌技有傷害的隊友重放,不會再點到輔助或治療而落空。\n• 被點名的隊友會實際亮招出手,頭上顯示「夜爵敕令·故技重施」,戰鬥中看得出是誰被重放。\n• 孤膽猛將、王旗武聖、霜脊督軍、赤鐮收割:各自在一格被動多加一條效果(原本的減傷全部保留),分別是受到治療提高、招牌技士氣消耗降低、普攻後回士氣、吸血。\n• 不破盾侯「先發壁壘」普攻回復的士氣略為下調。\n\n地獄遠征\n\n• 地獄敵人的開場速度降低,不會再遠遠快過玩家;敵人之間原本的快慢順序不變,技能加速照常生效。\n• 載入地獄關卡與開戰前的等待縮短。\n\n套裝徽章\n\n• 角色裝備頁魔法陣中央、鐵匠鋪定向打造卡,原本顯示套裝名第一個字的地方,改成各套裝的專屬徽章。\n• 同時湊齊兩套時,會顯示兩套合併的徽章。\n\nSteam 補給箱\n\n• 補給箱新增「洗鍊石」與「素材包」,可交易、可上市集。\n• 素材包在倉庫按「使用」,可從武魂或自選一章的章材中任選一種。\n\n流暢度\n\n• 手動開戰時更早顯示雙方陣容,戰報開播等待縮短。\n• 試煉塔與重播的摘要改在背景計算,多場戰鬥與回放更順。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=tchinese"
+        },
+        "english": {
+          "title": "[v1.1.2 Update] Trial Tower Auto-Advance, 5-Star Warrior Tuning, Set Emblems",
+          "body": "Hello, Fortress Lords! This update lets you climb the Trial Tower automatically, adjusts several 5-star warriors and the Silver Fox Viscount, and replaces set labels with dedicated emblems. Hell Expedition and battle reports also run more smoothly.\nTrial Tower\n\n• Once the tower is open you can use Auto-Advance: pick a formation and a target floor. Wins keep climbing; a loss drops you back to your highest cleared floor to idle.\n• You can also leave the target floor empty and it will keep climbing to the highest floor currently open.\n\nHero Adjustments\n\n• Silver Fox Viscount, Viscount's Decree: now only picks allies whose signature skill deals damage, so it no longer whiffs on supports or healers.\n• The chosen ally actually performs the skill, with \"Viscount's Decree · Encore\" shown overhead, so you can see who was recast mid-battle.\n• Forlorn Champion, Royal-Banner War-Saint, Frostridge Warlord and Crimson Scythe Reaper each gain one extra effect on a passive (all existing damage reduction is kept): more healing received, lower morale cost for the signature skill, morale gain after basic attacks, and lifesteal, respectively.\n• Unbroken Marquis, Early Rampart: morale gained from basic attacks slightly reduced.\n\nHell Expedition\n\n• Hell enemies start battles slower and no longer vastly outpace your team. Their speed order relative to each other is unchanged, and skill-based speed boosts still apply.\n• Shorter loading for Hell stages and shorter waits before battle.\n\nSet Emblems\n\n• The spot that used to show the first character of a set name, in the center of the character gear page's magic circle and on Blacksmith Craft cards, now shows each set's own emblem.\n• With two sets completed at once, a combined emblem of both sets is shown.\n\nSteam Supply Box\n\n• Supply Boxes can now contain Refining Stones and Material Packs. Both are tradable and can be listed on the Market.\n• Use a Material Pack from the warehouse to pick one reward: Warsoul, or Chapter Materials from a chapter of your choice.\n\nPerformance\n\n• Manual battles show both lineups sooner, and battle reports start playing with less waiting.\n• Trial Tower and replay summaries are now calculated in the background, making back-to-back battles and replays smoother.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=english"
+        },
+        "japanese": {
+          "title": "【v1.1.2 アップデート】試練の塔の自動進行、★5戦士の調整、セット紋章",
+          "body": "要塞主の皆さま、こんにちは。今回のアップデートでは、試練の塔を自動で登り続けられるようになったほか、★5戦士数名と銀狐の夜爵を調整し、セット表示を専用の紋章に変更しました。地獄遠征と戦闘レポートの動作も軽くなっています。\n試練の塔\n\n• 塔を開放すると「自動進行」が使えます。編成と目標階層を選ぶと、勝利すれば上の階へ挑戦を続け、敗北すると最高クリア階層に戻って放置します。\n• 目標階層を設定しなくても、現在開放されている階層まで進み続けます。\n\n英雄の調整\n\n• 銀狐の夜爵「夜爵の勅令」:十八番がダメージを与える味方だけを再発動の対象に選ぶようになり、支援や回復役を選んで空振りすることがなくなりました。\n• 選ばれた味方は実際に技を繰り出し、頭上に「夜爵の勅令·十八番」と表示されるので、誰が再発動したか戦闘中に分かります。\n• 孤胆の猛将、王旗の武聖、霜脊の督軍、赤鎌の刈り手:それぞれパッシブ1枠に効果が1つ追加されました(既存のダメージ軽減はすべてそのまま)。順に、受ける回復量アップ、十八番の士気消費ダウン、通常攻撃後に士気回復、吸血です。\n• 不破の盾侯「先手の壁塁」の通常攻撃による士気回復を少し下げました。\n\n地獄遠征\n\n• 地獄の敵の開幕速度を下げ、プレイヤーより大幅に速くなることはなくなりました。敵同士の速さの順番は変わらず、スキルによる加速もこれまで通り有効です。\n• 地獄ステージの読み込みと戦闘開始前の待ち時間を短縮しました。\n\nセット紋章\n\n• キャラクター装備画面の魔法陣の中央と、鍛冶屋の指定鍛造カードで、セット名の1文字目を表示していた場所が各セット専用の紋章になりました。\n• 2つのセットを同時にそろえると、2セットを組み合わせた紋章が表示されます。\n\nSteam 補給箱\n\n• 補給箱に「洗錬石」と「素材パック」が追加されました。取引・マーケット出品が可能です。\n• 素材パックは倉庫で「使用」を押すと、武魂か、選んだ1章の章素材から1つを選べます。\n\n動作の軽さ\n\n• 手動で戦闘を始めるとき、双方の編成をより早く表示し、戦闘レポートの再生開始までの待ち時間を短縮しました。\n• 試練の塔とリプレイの集計をバックグラウンドで行うようにし、連続戦闘や再生がよりスムーズになりました。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=japanese"
+        },
+        "korean": {
+          "title": "【v1.1.2 업데이트】시련의 탑 자동 진행, 5성 전사 조정, 세트 문장",
+          "body": "요새주 여러분, 안녕하세요. 이번 업데이트로 시련의 탑을 자동으로 계속 오를 수 있게 되었고, 5성 전사 몇 명과 은여우 밤의 자작을 조정했으며, 세트 표시를 전용 문장으로 바꿨습니다. 지옥 원정과 전투 보고서도 더 매끄러워졌습니다.\n시련의 탑\n\n• 탑을 열면 \"자동 진행\"을 사용할 수 있습니다. 편성과 목표 층을 고르면 승리 시 계속 위층에 도전하고, 패배하면 최고 클리어 층으로 돌아가 방치합니다.\n• 목표 층을 정하지 않아도 현재 열린 층까지 계속 진행합니다.\n\n영웅 조정\n\n• 은여우 밤의 자작 \"밤의 자작 칙령\": 이제 주특기가 피해를 주는 아군만 골라 재시전하며, 지원·치유 아군을 골라 허탕 치는 일이 없어졌습니다.\n• 선택된 아군은 실제로 기술을 펼치고 머리 위에 \"밤의 자작 칙령·주특기\"가 표시되어, 전투 중 누가 재시전했는지 알 수 있습니다.\n• 고독한 맹장, 왕기 무신, 서리등성이 군벌, 붉은 낫 수확자: 각자 패시브 한 칸에 효과가 하나씩 추가되었습니다(기존 피해 감소는 모두 유지). 순서대로 받는 치유량 증가, 주특기 사기 소모 감소, 일반 공격 후 사기 회복, 흡혈입니다.\n• 깨지지 않는 방패 후작 \"선제 방벽\"의 일반 공격 사기 회복량을 조금 낮췄습니다.\n\n지옥 원정\n\n• 지옥 적의 개전 속도를 낮춰 더 이상 플레이어보다 훨씬 빠르지 않습니다. 적끼리의 빠르기 순서는 그대로이며, 스킬 가속도 평소처럼 적용됩니다.\n• 지옥 스테이지 로딩과 전투 시작 전 대기 시간을 줄였습니다.\n\n세트 문장\n\n• 캐릭터 장비 화면 마법진 중앙과 대장간 지정 제작 카드에서 세트 이름 첫 글자를 보여 주던 자리가 각 세트 전용 문장으로 바뀌었습니다.\n• 두 세트를 동시에 맞추면 두 세트를 합친 문장이 표시됩니다.\n\nSteam 보급 상자\n\n• 보급 상자에 \"재련석\"과 \"자재 꾸러미\"가 추가되었습니다. 거래와 장터 등록이 가능합니다.\n• 자재 꾸러미는 창고에서 \"사용\"을 누르면 무혼 또는 직접 고른 한 챕터의 챕터 재료 중 하나를 선택할 수 있습니다.\n\n쾌적함\n\n• 수동으로 전투를 시작할 때 양측 편성을 더 빨리 보여 주고, 전투 보고서 재생 대기 시간을 줄였습니다.\n• 시련의 탑과 리플레이 요약을 백그라운드에서 계산해 연속 전투와 재생이 더 매끄러워졌습니다.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=koreana"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文公告原文.txt",
+          "url": "assets/330592ccc531.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文公告原文.txt",
+          "url": "assets/e4aad5d13be9.txt",
+          "type": "text"
+        },
+        {
+          "name": "English公告原文.txt",
+          "url": "assets/efc89e996900.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語公告原文.txt",
+          "url": "assets/582a7b863997.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어公告原文.txt",
+          "url": "assets/19eff47c00e9.txt",
+          "type": "text"
+        }
+      ],
+      "source": "https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=schinese",
+      "links": [
+        {
+          "platform": "Steam 公告原文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=schinese",
+          "date": "2026-12-15",
+          "status": "已发布"
+        }
+      ],
+      "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。上方内容要点为归档摘要。"
     },
     {
       "id": "steam-701035659504125681",

@@ -1,0 +1,37 @@
+[v1.1.2 Update] Trial Tower Auto-Advance, 5-Star Warrior Tuning, Set Emblems
+发布日期：2026-12-15 12:23（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/701035659504125986?l=english
+
+Hello, Fortress Lords! This update lets you climb the Trial Tower automatically, adjusts several 5-star warriors and the Silver Fox Viscount, and replaces set labels with dedicated emblems. Hell Expedition and battle reports also run more smoothly.
+[h2]Trial Tower[/h2]
+[list]
+[*]Once the tower is open you can use Auto-Advance: pick a formation and a target floor. Wins keep climbing; a loss drops you back to your highest cleared floor to idle.
+[*]You can also leave the target floor empty and it will keep climbing to the highest floor currently open.
+[/list]
+[h2]Hero Adjustments[/h2]
+[list]
+[*]Silver Fox Viscount, Viscount's Decree: now only picks allies whose signature skill deals damage, so it no longer whiffs on supports or healers.
+[*]The chosen ally actually performs the skill, with "Viscount's Decree · Encore" shown overhead, so you can see who was recast mid-battle.
+[*]Forlorn Champion, Royal-Banner War-Saint, Frostridge Warlord and Crimson Scythe Reaper each gain one extra effect on a passive (all existing damage reduction is kept): more healing received, lower morale cost for the signature skill, morale gain after basic attacks, and lifesteal, respectively.
+[*]Unbroken Marquis, Early Rampart: morale gained from basic attacks slightly reduced.
+[/list]
+[h2]Hell Expedition[/h2]
+[list]
+[*]Hell enemies start battles slower and no longer vastly outpace your team. Their speed order relative to each other is unchanged, and skill-based speed boosts still apply.
+[*]Shorter loading for Hell stages and shorter waits before battle.
+[/list]
+[h2]Set Emblems[/h2]
+[list]
+[*]The spot that used to show the first character of a set name, in the center of the character gear page's magic circle and on Blacksmith Craft cards, now shows each set's own emblem.
+[*]With two sets completed at once, a combined emblem of both sets is shown.
+[/list]
+[h2]Steam Supply Box[/h2]
+[list]
+[*]Supply Boxes can now contain Refining Stones and Material Packs. Both are tradable and can be listed on the Market.
+[*]Use a Material Pack from the warehouse to pick one reward: Warsoul, or Chapter Materials from a chapter of your choice.
+[/list]
+[h2]Performance[/h2]
+[list]
+[*]Manual battles show both lineups sooner, and battle reports start playing with less waiting.
+[*]Trial Tower and replay summaries are now calculated in the background, making back-to-back battles and replays smoother.
+[/list]
