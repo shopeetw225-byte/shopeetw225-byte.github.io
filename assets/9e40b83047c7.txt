@@ -1,0 +1,34 @@
+[v1.1.3 Update] Trial Tower Past 600, Battle Retreat, Predictable Enemies
+发布日期：2026-12-16 17:58（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=english
+
+Hello, Fortress Lords! This update lets you keep climbing the Trial Tower past floor 600, lets you retreat from a lost battle and retry right away, and makes enemy targeting fixed and easier to read.
+[h2]Trial Tower[/h2]
+[list]
+[*]Floor 600 is no longer the end. If you have reached floor 600 you can now challenge floor 601, and if your progress was already higher you continue from where you were.
+[*]From floor 601 on, enemies rotate through Hell Expedition tactics. The tower page shows each floor's opponents and a hint on how to counter them.
+[/list]
+[h2]Battle[/h2]
+[list]
+[*]Enemies no longer single out the hero with the lowest HP, highest attack or highest morale. They now attack the front hero in the same column. Hero targeting is unchanged.
+[*]You can now Retreat from a lost battle. Once the battle is lost and one of your heroes has fallen, a Retreat button appears under the Back button; it takes you straight to the results so you can adjust your formation and try again. Won battles are not affected.
+[*]Front-line heroes under focused attack now show their own attack animation instead of having it covered by the hit animation.
+[/list]
+[h2]Names and Descriptions[/h2]
+[list]
+[*]Gear that can be upgraded to Rank VI (Legendary Singles and Legendary Set Pieces) is now consistently called "Legendary": text that said "Rank-V pieces" or "Rank-V pity" now says "legendary pieces" and "legendary pity". Names only; rules and drops are unchanged.
+[*]Range wording in skill, aura and class descriptions is now consistent (for example, "Row Aura" is now "Same-Row Aura").
+[/list]
+[h2]Fixes[/h2]
+[list]
+[*]The character page now correctly includes stats shared by Aides, borrowed passives and power.
+[*]Fixed an occasional error when collecting from the Workshop.
+[*]Hero cards without an Aide now wrap the name instead of shrinking it; the two buttons in the skill book's left column stay visible; foreign-language text on the Guardian upgrade page and Trial Tower floor plaques no longer spills past the wooden sign.
+[*]The 5-star token on idle reward cards now follows its reveal state instead of always showing a black silhouette.
+[/list]
+[h2]Performance[/h2]
+[list]
+[*]Long battle reports, the warehouse, formation sorting, Guardian feeding and offline drops calculate faster, so pages and results feel smoother.
+[*]Ultimate effects are now fully cleaned up when they finish, so back-to-back battles no longer slow down over time.
+[*]Less stutter when several characters fall at once.
+[/list]

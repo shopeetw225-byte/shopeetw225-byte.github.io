@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
@@ -24290,6 +24290,88 @@
       ],
       "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
       "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
+    },
+    {
+      "id": "steam-716798804316127420",
+      "title": "【v1.1.3 更新】试炼塔突破 600 层、败场可撤退、敌人出手更好预判",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "date": "2026-12-16",
+      "dateBasis": "Steam 公开公告 posttime（北京时间）",
+      "publishedAt": "2026-12-16 17:58",
+      "summary": "试炼塔开放第 601 层及以上楼层，挑战前可以查看敌人的战术和应对方式",
+      "highlights": [
+        "试炼塔开放第 601 层及以上楼层，挑战前可以查看敌人的战术和应对方式",
+        "敌人固定攻击同列最前方的英雄，确定会战败且已有我方英雄倒下时可以撤退重打",
+        "角色页修正副将共享属性、借用被动和战力的计算，改善长战报与连战表现"
+      ],
+      "announcementNumber": 41,
+      "status": "已发布 · 五语",
+      "body": "各位要塞主好。这次更新让试炼塔可以继续往 600 层以上推进，战败时可以直接撤退重打，敌人选目标的方式也变得固定好预判。\n试炼塔\n\n• 第 600 层不再是终点：已爬到 600 层的要塞主可以接着挑战第 601 层，之前进度更高的也能从原处续爬。\n• 第 601 层起，敌人会轮流使出地狱远征的战术，塔页会先提示这层的对手与应对方式。\n\n战斗\n\n• 敌人不再专挑血最少、攻击最高或士气最高的英雄下手，一律攻击同一列最前面的英雄，排阵更好预判。英雄的选目标方式不变。\n• 战败时可以「撤退」：这场会输、且我方已有英雄倒下时，战斗页返回钮下方会出现撤退钮，按下直接看结算、马上改编队再打。胜场不受影响。\n• 前排英雄被集中攻击时，自己出手的动作不再被受击动作盖掉，看得到出招。\n\n名称与说明\n\n• 能升到六品的装备(传说散件、传说套件)名称统一为「传说」，原本写「五品件」「五品保底」的地方都改成「传说件」「传说保底」。只改名称，规则与掉落不变。\n• 技能、光环与职业说明的范围用词统一(例如「横排光环」改为「同排光环」)，读起来更一致。\n\n修正\n\n• 角色页会正确算进副将共享的属性、借用的被动与战力。\n• 修正加工坊收取时偶尔出错的问题。\n• 英雄卡没有副将时名字改为换行显示、不再缩小；技能书左栏的两颗按钮一直看得到；守护灵升级页与试炼塔层名牌的外语文字不再超出木牌。\n• 挂机入手小卡的五星信物会依揭露状态显示，不再固定是黑色剪影。\n\n流畅度\n\n• 长战报、仓库、编队排序、守护灵喂养与离线掉落的计算更省，翻页与结算更顺。\n• 大招特效播完会确实收干净，连打多场不再越来越卡。\n• 多名角色同时倒地时的卡顿减少。",
+      "translations": {
+        "schinese": {
+          "title": "【v1.1.3 更新】试炼塔突破 600 层、败场可撤退、敌人出手更好预判",
+          "body": "各位要塞主好。这次更新让试炼塔可以继续往 600 层以上推进，战败时可以直接撤退重打，敌人选目标的方式也变得固定好预判。\n试炼塔\n\n• 第 600 层不再是终点：已爬到 600 层的要塞主可以接着挑战第 601 层，之前进度更高的也能从原处续爬。\n• 第 601 层起，敌人会轮流使出地狱远征的战术，塔页会先提示这层的对手与应对方式。\n\n战斗\n\n• 敌人不再专挑血最少、攻击最高或士气最高的英雄下手，一律攻击同一列最前面的英雄，排阵更好预判。英雄的选目标方式不变。\n• 战败时可以「撤退」：这场会输、且我方已有英雄倒下时，战斗页返回钮下方会出现撤退钮，按下直接看结算、马上改编队再打。胜场不受影响。\n• 前排英雄被集中攻击时，自己出手的动作不再被受击动作盖掉，看得到出招。\n\n名称与说明\n\n• 能升到六品的装备(传说散件、传说套件)名称统一为「传说」，原本写「五品件」「五品保底」的地方都改成「传说件」「传说保底」。只改名称，规则与掉落不变。\n• 技能、光环与职业说明的范围用词统一(例如「横排光环」改为「同排光环」)，读起来更一致。\n\n修正\n\n• 角色页会正确算进副将共享的属性、借用的被动与战力。\n• 修正加工坊收取时偶尔出错的问题。\n• 英雄卡没有副将时名字改为换行显示、不再缩小；技能书左栏的两颗按钮一直看得到；守护灵升级页与试炼塔层名牌的外语文字不再超出木牌。\n• 挂机入手小卡的五星信物会依揭露状态显示，不再固定是黑色剪影。\n\n流畅度\n\n• 长战报、仓库、编队排序、守护灵喂养与离线掉落的计算更省，翻页与结算更顺。\n• 大招特效播完会确实收干净，连打多场不再越来越卡。\n• 多名角色同时倒地时的卡顿减少。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=schinese"
+        },
+        "tchinese": {
+          "title": "【v1.1.3 更新】試煉塔突破 600 層、敗場可撤退、敵人出手更好預判",
+          "body": "各位要塞主好。這次更新讓試煉塔可以繼續往 600 層以上推進，戰敗時可以直接撤退重打，敵人選目標的方式也變得固定好預判。\n試煉塔\n\n• 第 600 層不再是終點：已爬到 600 層的要塞主可以接著挑戰第 601 層，之前進度更高的也能從原處續爬。\n• 第 601 層起，敵人會輪流使出地獄遠征的戰術，塔頁會先提示這層的對手與應對方式。\n\n戰鬥\n\n• 敵人不再專挑血最少、攻擊最高或士氣最高的英雄下手，一律攻擊同一欄最前面的英雄，排陣更好預判。英雄的選目標方式不變。\n• 戰敗時可以「撤退」：這場會輸、且我方已有英雄倒下時，戰鬥頁返回鈕下方會出現撤退鈕，按下直接看結算、馬上改編隊再打。勝場不受影響。\n• 前排英雄被集中攻擊時，自己出手的動作不再被受擊動作蓋掉，看得到出招。\n\n名稱與說明\n\n• 能升到六品的裝備(傳說散件、傳說套件)名稱統一為「傳說」，原本寫「五品件」「五品保底」的地方都改成「傳說件」「傳說保底」。只改名稱，規則與掉落不變。\n• 技能、光環與職業說明的範圍用詞統一(例如「橫排光環」改為「同排光環」),讀起來更一致。\n\n修正\n\n• 角色頁會正確算進副將共享的屬性、借用的被動與戰力。\n• 修正加工坊收取時偶爾出錯的問題。\n• 英雄卡沒有副將時名字改為換行顯示、不再縮小；技能書左欄的兩顆按鈕一直看得到；守護靈升級頁與試煉塔層名牌的外語文字不再超出木牌。\n• 掛機入手小卡的五星信物會依揭露狀態顯示，不再固定是黑色剪影。\n\n流暢度\n\n• 長戰報、倉庫、編隊排序、守護靈餵養與離線掉落的計算更省，翻頁與結算更順。\n• 大招特效播完會確實收乾淨，連打多場不再越來越卡。\n• 多名角色同時倒地時的卡頓減少。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=tchinese"
+        },
+        "english": {
+          "title": "[v1.1.3 Update] Trial Tower Past 600, Battle Retreat, Predictable Enemies",
+          "body": "Hello, Fortress Lords! This update lets you keep climbing the Trial Tower past floor 600, lets you retreat from a lost battle and retry right away, and makes enemy targeting fixed and easier to read.\nTrial Tower\n\n• Floor 600 is no longer the end. If you have reached floor 600 you can now challenge floor 601, and if your progress was already higher you continue from where you were.\n• From floor 601 on, enemies rotate through Hell Expedition tactics. The tower page shows each floor's opponents and a hint on how to counter them.\n\nBattle\n\n• Enemies no longer single out the hero with the lowest HP, highest attack or highest morale. They now attack the front hero in the same column. Hero targeting is unchanged.\n• You can now Retreat from a lost battle. Once the battle is lost and one of your heroes has fallen, a Retreat button appears under the Back button; it takes you straight to the results so you can adjust your formation and try again. Won battles are not affected.\n• Front-line heroes under focused attack now show their own attack animation instead of having it covered by the hit animation.\n\nNames and Descriptions\n\n• Gear that can be upgraded to Rank VI (Legendary Singles and Legendary Set Pieces) is now consistently called \"Legendary\": text that said \"Rank-V pieces\" or \"Rank-V pity\" now says \"legendary pieces\" and \"legendary pity\". Names only; rules and drops are unchanged.\n• Range wording in skill, aura and class descriptions is now consistent (for example, \"Row Aura\" is now \"Same-Row Aura\").\n\nFixes\n\n• The character page now correctly includes stats shared by Aides, borrowed passives and power.\n• Fixed an occasional error when collecting from the Workshop.\n• Hero cards without an Aide now wrap the name instead of shrinking it; the two buttons in the skill book's left column stay visible; foreign-language text on the Guardian upgrade page and Trial Tower floor plaques no longer spills past the wooden sign.\n• The 5-star token on idle reward cards now follows its reveal state instead of always showing a black silhouette.\n\nPerformance\n\n• Long battle reports, the warehouse, formation sorting, Guardian feeding and offline drops calculate faster, so pages and results feel smoother.\n• Ultimate effects are now fully cleaned up when they finish, so back-to-back battles no longer slow down over time.\n• Less stutter when several characters fall at once.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=english"
+        },
+        "japanese": {
+          "title": "【v1.1.3 アップデート】試練の塔 600 階突破、敗戦時の撤退、敵の狙いが読みやすく",
+          "body": "要塞主の皆さま、こんにちは。今回のアップデートで、試練の塔を 600 階より先へ進められるようになり、負け戦はすぐ撤退してやり直せるようになりました。敵の狙う相手も一定になり、読みやすくなっています。\n試練の塔\n\n• 600 階は終点ではなくなりました。600 階に到達済みの方は 601 階から挑戦でき、それ以上の進行状況がある方は元の階から再開できます。\n• 601 階以降は、敵が地獄遠征の戦術を順番に使ってきます。塔の画面で、その階の相手と対処のヒントを先に確認できます。\n\n戦闘\n\n• 敵が HP の最も低い英雄・攻撃力の最も高い英雄・士気の最も高い英雄を狙い撃ちすることはなくなり、同じ列の最前の英雄を攻撃するようになりました。英雄の狙い方は変わりません。\n• 敗戦時に「撤退」できるようになりました。負けが決まり、味方の英雄が倒れた後は、戦闘画面の戻るボタンの下に撤退ボタンが表示され、押すとすぐ結果画面へ進み、編成を変えて再挑戦できます。勝利した戦闘には影響しません。\n• 前列の英雄が集中攻撃を受けていても、自分の攻撃モーションが被弾モーションに上書きされなくなり、技を出す姿が見えるようになりました。\n\n名称と説明\n\n• 六品まで品階を上げられる装備(伝説単品・伝説セット品)の名称を「伝説」に統一し、「五品装備」「五品天井」と書かれていた箇所を「伝説装備」「伝説天井」に改めました。名称のみの変更で、ルールやドロップは変わりません。\n• スキル・オーラ・職業説明の範囲の言い方を統一しました(例：「横列オーラ」→「同列オーラ」)。\n\n修正\n\n• キャラクター画面で、副将から共有される能力値・借りたパッシブ・戦力が正しく反映されるようになりました。\n• 加工場で受け取る際にまれにエラーが出る問題を修正しました。\n• 副将のいない英雄カードの名前が縮小せず改行で表示されるように、スキルブック左欄の 2 つのボタンが常に見えるようにしました。守護霊の強化画面と試練の塔の階層札で、外国語の文字が木札からはみ出さなくなりました。\n• 放置入手カードの★5 信物が、公開状況に応じて表示されるようになりました(黒いシルエット固定ではなくなりました)。\n\n動作の軽さ\n\n• 長い戦闘レポート・倉庫・編成の並べ替え・守護霊の育成・オフライン報酬の計算を軽くし、ページ切り替えや精算がスムーズになりました。\n• 必殺技エフェクトが終わった後に確実に片付けられるようになり、連戦で徐々に重くなることがなくなりました。\n• 複数のキャラクターが同時に倒れたときのカクつきを減らしました。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=japanese"
+        },
+        "korean": {
+          "title": "【v1.1.3 업데이트】시련의 탑 600층 돌파, 패배 시 후퇴, 더 읽기 쉬운 적의 공격",
+          "body": "요새주 여러분, 안녕하세요. 이번 업데이트로 시련의 탑을 600층 너머까지 오를 수 있게 되었고, 질 전투는 바로 후퇴해 다시 도전할 수 있습니다. 적이 노리는 대상도 일정해져 예측하기 쉬워졌습니다.\n시련의 탑\n\n• 600층이 더 이상 끝이 아닙니다. 600층에 도달한 분은 601층에 이어서 도전할 수 있고, 그보다 높은 진행도가 있는 분은 원래 층부터 이어서 오를 수 있습니다.\n• 601층부터는 적이 지옥 원정의 전술을 번갈아 사용합니다. 탑 화면에서 해당 층의 상대와 대응 방법을 먼저 확인할 수 있습니다.\n\n전투\n\n• 적이 체력이 가장 낮은 영웅, 공격력이 가장 높은 영웅, 사기가 가장 높은 영웅을 골라 노리지 않고, 같은 열의 맨 앞 영웅을 공격합니다. 영웅이 대상을 고르는 방식은 바뀌지 않습니다.\n• 패배할 때 \"후퇴\"할 수 있습니다. 질 전투에서 아군 영웅이 쓰러진 뒤에는 전투 화면의 돌아가기 버튼 아래에 후퇴 버튼이 나타나며, 누르면 바로 결과 화면으로 넘어가 편성을 바꿔 다시 도전할 수 있습니다. 승리한 전투에는 영향이 없습니다.\n• 앞줄 영웅이 집중 공격을 받아도 자신의 공격 동작이 피격 동작에 가려지지 않아, 기술을 쓰는 모습이 보입니다.\n\n명칭과 설명\n\n• 6품까지 올릴 수 있는 장비(전설 단품, 전설 세트품)의 이름을 \"전설\"로 통일하고, \"오품 장비\", \"오품 천장\"으로 적혀 있던 곳을 \"전설 장비\", \"전설 천장\"으로 바꿨습니다. 이름만 바뀌었으며 규칙과 드롭은 그대로입니다.\n• 스킬, 오라, 직업 설명의 범위 표현을 통일했습니다(예: \"가로줄 오라\" → \"같은 줄 오라\").\n\n수정\n\n• 캐릭터 화면에 부장이 공유하는 능력치, 빌린 패시브와 전투력이 올바르게 반영됩니다.\n• 가공소에서 수령할 때 가끔 오류가 나던 문제를 수정했습니다.\n• 부장이 없는 영웅 카드의 이름이 줄어들지 않고 줄바꿈으로 표시되며, 스킬북 왼쪽의 두 버튼이 항상 보입니다. 수호령 강화 화면과 시련의 탑 층 명패의 외국어 글자가 나무 명패 밖으로 넘치지 않습니다.\n• 방치 획득 카드의 5성 신물이 공개 상태에 따라 표시되며, 더 이상 검은 실루엣으로 고정되지 않습니다.\n\n쾌적함\n\n• 긴 전투 보고서, 창고, 편성 정렬, 수호령 육성, 오프라인 보상 계산을 가볍게 해 페이지 전환과 정산이 더 매끄러워졌습니다.\n• 필살기 이펙트가 끝난 뒤 깔끔하게 정리되어, 연속 전투에서 점점 느려지는 일이 없어졌습니다.\n• 여러 캐릭터가 동시에 쓰러질 때의 끊김을 줄였습니다.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=koreana"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文公告原文.txt",
+          "url": "assets/045ce26aebd8.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文公告原文.txt",
+          "url": "assets/4703ec9c699d.txt",
+          "type": "text"
+        },
+        {
+          "name": "English公告原文.txt",
+          "url": "assets/9e40b83047c7.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語公告原文.txt",
+          "url": "assets/03add9e75897.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어公告原文.txt",
+          "url": "assets/5eb8b45f3631.txt",
+          "type": "text"
+        }
+      ],
+      "source": "https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=schinese",
+      "links": [
+        {
+          "platform": "Steam 公告原文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/716798804316127420?l=schinese",
+          "date": "2026-12-16",
+          "status": "已发布"
+        }
+      ],
+      "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。上方内容要点为归档摘要。"
     },
     {
       "id": "steam-701035659504125986",
