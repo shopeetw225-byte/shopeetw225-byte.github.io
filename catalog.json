@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
@@ -24290,6 +24290,88 @@
       ],
       "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
       "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
+    },
+    {
+      "id": "steam-430820323235987748",
+      "title": "【v1.1.4 更新】竞技场与排行榜开放、地狱战斗看得更清楚、塔匣收获一目了然",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "date": "2026-12-17",
+      "dateBasis": "Steam 公开公告 posttime（北京时间）",
+      "publishedAt": "2026-12-17 20:24",
+      "summary": "竞技场与试炼塔排行榜开放，可查看全服、附近和好友排名",
+      "highlights": [
+        "竞技场与试炼塔排行榜开放，可查看全服、附近和好友排名",
+        "个人成绩在战斗结束后记录，排行榜每天北京时间下午两点核对后公布",
+        "手动挑战地狱时，敌人的连击和群体技能之间留出更多时间，自动战斗和减少动态模式不变"
+      ],
+      "announcementNumber": 42,
+      "status": "已发布 · 五语",
+      "body": "各位要塞主好。这次更新正式开放竞技场与试炼塔排行榜，手动打地狱时敌人的连击与群体技能也更容易看清楚。\n竞技场与排行榜\n\n• 竞技场正式开放，可以和其他要塞主的队伍及擂台首领交手。\n• 竞技场与试炼塔排行榜同步开放，有全服、附近与好友页。\n• 个人成绩打完就记，排行榜每天 14:00(北京时间)核对后公布。成绩核对有疑问的账号，那一期先不上榜，核对通过后下一期恢复。\n\n战斗\n\n• 手动打地狱时，敌方多人连击和打到一大片的技能之间会多留一点时间，看得清楚谁打了谁。自动战斗与开启「减少动态」时不变。\n• 一击打倒多名敌人时，同种素材的掉落数字合成一行，不再和伤害、士气数字叠在一起；画面右边的掉落金额也会完整显示。\n\n界面\n\n• 试炼塔的塔匣按「全部开启」后，会弹出「恭喜获得」窗口，列出这次开到的所有东西，鼠标移上去可看详情。\n• 英雄技能页的「精通 +1」只剩一块木牌，不再看起来像两颗按钮叠在一起。\n• 英雄战力上升时有新演出：涨很多会有墨条横扫、数字滚到新值；涨一点则在原地滚动并冒出小墨签。开启「减少动态」时不演墨条。\n\n流畅度\n\n• 多人同时倒地、技能密集、多人同时破甲与大招特写时更顺，长时间连打也比较不卡。",
+      "translations": {
+        "schinese": {
+          "title": "【v1.1.4 更新】竞技场与排行榜开放、地狱战斗看得更清楚、塔匣收获一目了然",
+          "body": "各位要塞主好。这次更新正式开放竞技场与试炼塔排行榜，手动打地狱时敌人的连击与群体技能也更容易看清楚。\n竞技场与排行榜\n\n• 竞技场正式开放，可以和其他要塞主的队伍及擂台首领交手。\n• 竞技场与试炼塔排行榜同步开放，有全服、附近与好友页。\n• 个人成绩打完就记，排行榜每天 14:00(北京时间)核对后公布。成绩核对有疑问的账号，那一期先不上榜，核对通过后下一期恢复。\n\n战斗\n\n• 手动打地狱时，敌方多人连击和打到一大片的技能之间会多留一点时间，看得清楚谁打了谁。自动战斗与开启「减少动态」时不变。\n• 一击打倒多名敌人时，同种素材的掉落数字合成一行，不再和伤害、士气数字叠在一起；画面右边的掉落金额也会完整显示。\n\n界面\n\n• 试炼塔的塔匣按「全部开启」后，会弹出「恭喜获得」窗口，列出这次开到的所有东西，鼠标移上去可看详情。\n• 英雄技能页的「精通 +1」只剩一块木牌，不再看起来像两颗按钮叠在一起。\n• 英雄战力上升时有新演出：涨很多会有墨条横扫、数字滚到新值；涨一点则在原地滚动并冒出小墨签。开启「减少动态」时不演墨条。\n\n流畅度\n\n• 多人同时倒地、技能密集、多人同时破甲与大招特写时更顺，长时间连打也比较不卡。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=schinese"
+        },
+        "tchinese": {
+          "title": "【v1.1.4 更新】競技場與排行榜開放、地獄戰鬥看得更清楚、塔匣收穫一目了然",
+          "body": "各位要塞主好。這次更新正式開放競技場與試煉塔排行榜，手動打地獄時敵人的連擊與群體技能也更好看清楚。\n競技場與排行榜\n\n• 競技場正式開放，可以和其他要塞主的隊伍及擂臺首領交手。\n• 競技場與試煉塔排行榜同步開放，有全服、附近與好友頁。\n• 個人成績打完就記，排行榜每天 14:00(UTC+8)核對後公布。成績核對有疑問的帳號，那一期先不上榜，核對通過後下一期恢復。\n\n戰鬥\n\n• 手動打地獄時，敵方多人連擊和打到一大片的技能之間會多留一點時間，看得清楚誰打了誰。自動戰鬥與開啟「減少動態」時不變。\n• 一擊打倒多名敵人時，同種素材的掉落數字合成一行，不再和傷害、士氣數字疊在一起；畫面右邊的掉落金額也會完整顯示。\n\n介面\n\n• 試煉塔的塔匣按「全部開啟」後，會跳出「恭喜獲得」視窗，列出這次開到的所有東西，滑鼠移上去可看詳情。\n• 英雄技能頁的「精通 +1」只剩一塊木牌，不再看起來像兩顆按鈕疊在一起。\n• 英雄戰力上升時有新演出：漲很多會有墨條橫掃、數字滾到新值；漲一點則在原地滾動並冒出小墨籤。開啟「減少動態」時不演墨條。\n\n流暢度\n\n• 多人同時倒地、技能密集、多人同時破甲與大招特寫時更順，長時間連打也比較不卡。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=tchinese"
+        },
+        "english": {
+          "title": "[v1.1.4 Update] Arena & Leaderboards Open, Clearer Hell Battles",
+          "body": "Hello, Fortress Lords! The Arena and the Trial Tower leaderboards are now open, and enemy combos and area skills are easier to follow when you fight Hell stages manually.\nArena and Leaderboards\n\n• The Arena is now open. Take on other Fortress Lords' teams and the Arena Boss.\n• Arena and Trial Tower leaderboards open at the same time, with Global, Nearby and Friends pages.\n• Your personal results are recorded as soon as a battle ends. Leaderboards are checked and published every day at 14:00 (UTC+8). If an account's results need a closer look, it is left off that day's board and returns on the next one once the check passes.\n\nBattle\n\n• In manual Hell battles, enemy multi-hit combos and wide-area skills now leave a short pause between them, so you can see who hit whom. Auto battles and Reduce motion are unchanged.\n• When one hit defeats several enemies, drops of the same material are combined into one line and no longer overlap damage or morale numbers. Drop amounts at the right edge of the screen are no longer cut off.\n\nInterface\n\n• Choosing Open All on Trial Tower caches now opens a \"You got\" window listing everything you received. Hover over an item for details.\n• The Mastery +1 button on the hero skill page is now a single wooden plank and no longer looks like two stacked buttons.\n• New animation when a hero's Power goes up: a big jump sweeps an ink stroke across the panel and rolls the number up to the new value; a small gain rolls the number in place with a small ink tag. The ink stroke is skipped with Reduce motion on.\n\nPerformance\n\n• Smoother when several characters fall at once, when skills pile up, when several units break armor together, and during ultimate close-ups. Long back-to-back sessions slow down less.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=english"
+        },
+        "japanese": {
+          "title": "【v1.1.4 アップデート】闘技場とランキング開放、地獄の戦闘が見やすく、塔の匣の中身がひと目で",
+          "body": "要塞主の皆さま、こんにちは。今回のアップデートで闘技場と試練の塔のランキングが正式に開放され、地獄を手動で戦うときの敵の連続攻撃や範囲スキルも見やすくなりました。\n闘技場とランキング\n\n• 闘技場が正式に開放され、ほかの要塞主の編成や闘技場ボスと戦えるようになりました。\n• 闘技場と試練の塔のランキングも同時に開放されます。全サーバー・近い順位・フレンドのページがあります。\n• 個人の成績は戦闘直後に記録され、ランキングは毎日 14:00(UTC+8)に確認のうえ公開されます。成績の確認に疑問があるアカウントはその回は掲載されず、確認が済み次第、次回から掲載されます。\n\n戦闘\n\n• 地獄を手動で戦うとき、敵の複数人による連続攻撃や広範囲スキルの間に少し間を取り、誰が誰を攻撃したか分かりやすくしました。オート戦闘と「モーション軽減」オン時は変わりません。\n• 一撃で複数の敵を倒したとき、同じ素材のドロップ数値を 1 行にまとめ、ダメージや士気の数字と重ならないようにしました。画面右端のドロップ数量も欠けずに表示されます。\n\n画面\n\n• 試練の塔の匣を「すべて開く」と「獲得しました」ウィンドウが開き、今回手に入れたものを一覧で表示します。マウスを乗せると詳細を確認できます。\n• 英雄スキル画面の「熟練 +1」を木札 1 枚だけにし、ボタンが 2 つ重なって見えないようにしました。\n• 英雄の戦力が上がったときの演出を新しくしました。大きく上がると墨の帯が横切って数字が新しい値まで回り、少しだけ上がったときはその場で数字が回って小さな墨札が出ます。「モーション軽減」オン時は墨の帯は出ません。\n\n動作の軽さ\n\n• 複数のキャラクターが同時に倒れたとき、スキルが密集したとき、複数人が同時に破甲したとき、必殺技のカットインの動作を軽くし、長時間の連戦でも重くなりにくくなりました。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=japanese"
+        },
+        "korean": {
+          "title": "【v1.1.4 업데이트】투기장과 랭킹 오픈, 더 잘 보이는 지옥 전투, 한눈에 보는 탑 상자 보상",
+          "body": "요새주 여러분, 안녕하세요. 이번 업데이트로 투기장과 시련의 탑 랭킹이 정식으로 열리며, 지옥을 수동으로 싸울 때 적의 연속 공격과 광역 스킬도 더 잘 보이게 되었습니다.\n투기장과 랭킹\n\n• 투기장이 정식으로 열려 다른 요새주의 편성, 투기장 보스와 겨룰 수 있습니다.\n• 투기장과 시련의 탑 랭킹도 함께 열립니다. 전체, 근처 순위, 친구 페이지가 있습니다.\n• 개인 성적은 전투가 끝나는 즉시 기록되며, 랭킹은 매일 14:00(UTC+8)에 확인을 거쳐 공개됩니다. 성적 확인에 의문이 있는 계정은 해당 회차에 표시되지 않으며, 확인이 끝나면 다음 회차부터 다시 표시됩니다.\n\n전투\n\n• 지옥을 수동으로 싸울 때 적 여러 명의 연속 공격과 넓은 범위를 치는 스킬 사이에 약간의 간격을 두어, 누가 누구를 공격했는지 알아보기 쉬워졌습니다. 자동 전투와 \"모션 줄이기\"를 켠 경우는 바뀌지 않습니다.\n• 한 번의 공격으로 여러 적을 쓰러뜨렸을 때 같은 재료의 드롭 숫자를 한 줄로 합쳐, 피해량·사기 숫자와 겹치지 않게 했습니다. 화면 오른쪽 끝의 드롭 수량도 잘리지 않고 표시됩니다.\n\n화면\n\n• 시련의 탑 상자를 \"모두 열기\"하면 \"획득 완료\" 창이 열리고 이번에 얻은 모든 것을 보여줍니다. 마우스를 올리면 자세한 내용을 볼 수 있습니다.\n• 영웅 스킬 화면의 \"숙련 +1\"을 나무 명패 하나로 정리해, 버튼 두 개가 겹쳐 보이지 않게 했습니다.\n• 영웅 전투력이 오를 때의 연출이 새로워졌습니다. 크게 오르면 먹 띠가 가로질러 지나가며 숫자가 새 값까지 굴러가고, 조금 오르면 제자리에서 숫자가 굴러가며 작은 먹 쪽지가 나타납니다. \"모션 줄이기\"를 켜면 먹 띠는 나오지 않습니다.\n\n쾌적함\n\n• 여러 캐릭터가 동시에 쓰러질 때, 스킬이 몰릴 때, 여러 명이 동시에 파갑될 때, 필살기 컷인이 더 매끄러워졌고 오래 연속으로 싸워도 덜 느려집니다.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=koreana"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文公告原文.txt",
+          "url": "assets/f91365f81ba9.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文公告原文.txt",
+          "url": "assets/1c338c9a0e2d.txt",
+          "type": "text"
+        },
+        {
+          "name": "English公告原文.txt",
+          "url": "assets/3e4cf01e56ab.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語公告原文.txt",
+          "url": "assets/94f53b8318c8.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어公告原文.txt",
+          "url": "assets/2d08ae643349.txt",
+          "type": "text"
+        }
+      ],
+      "source": "https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=schinese",
+      "links": [
+        {
+          "platform": "Steam 公告原文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=schinese",
+          "date": "2026-12-17",
+          "status": "已发布"
+        }
+      ],
+      "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。上方内容要点为归档摘要。"
     },
     {
       "id": "steam-716798804316127420",

@@ -1,0 +1,26 @@
+[v1.1.4 Update] Arena & Leaderboards Open, Clearer Hell Battles
+发布日期：2026-12-17 20:24（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/430820323235987748?l=english
+
+Hello, Fortress Lords! The Arena and the Trial Tower leaderboards are now open, and enemy combos and area skills are easier to follow when you fight Hell stages manually.
+[h2]Arena and Leaderboards[/h2]
+[list]
+[*]The Arena is now open. Take on other Fortress Lords' teams and the Arena Boss.
+[*]Arena and Trial Tower leaderboards open at the same time, with Global, Nearby and Friends pages.
+[*]Your personal results are recorded as soon as a battle ends. Leaderboards are checked and published every day at 14:00 (UTC+8). If an account's results need a closer look, it is left off that day's board and returns on the next one once the check passes.
+[/list]
+[h2]Battle[/h2]
+[list]
+[*]In manual Hell battles, enemy multi-hit combos and wide-area skills now leave a short pause between them, so you can see who hit whom. Auto battles and Reduce motion are unchanged.
+[*]When one hit defeats several enemies, drops of the same material are combined into one line and no longer overlap damage or morale numbers. Drop amounts at the right edge of the screen are no longer cut off.
+[/list]
+[h2]Interface[/h2]
+[list]
+[*]Choosing Open All on Trial Tower caches now opens a "You got" window listing everything you received. Hover over an item for details.
+[*]The Mastery +1 button on the hero skill page is now a single wooden plank and no longer looks like two stacked buttons.
+[*]New animation when a hero's Power goes up: a big jump sweeps an ink stroke across the panel and rolls the number up to the new value; a small gain rolls the number in place with a small ink tag. The ink stroke is skipped with Reduce motion on.
+[/list]
+[h2]Performance[/h2]
+[list]
+[*]Smoother when several characters fall at once, when skills pile up, when several units break armor together, and during ultimate close-ups. Long back-to-back sessions slow down less.
+[/list]
