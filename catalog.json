@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-24",
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
@@ -24290,6 +24290,86 @@
       ],
       "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
       "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
+    },
+    {
+      "id": "steam-430820323235988822",
+      "title": "【v1.1.5 更新】图鉴全面改版、竞技场一键连战、传说散件升六品修正",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "date": "2026-12-22",
+      "dateBasis": "发布日期",
+      "publishedAt": "2026-12-22 01:05",
+      "summary": "各位要塞主好。这次更新把图鉴整个翻新，竞技场加入一键连战，也修正了传说散件升六品与竞技场的几个问题。",
+      "highlights": [
+        "图鉴全面改版，竞技场新增一键连战，修正传说散件升六品与竞技场问题"
+      ],
+      "announcementNumber": 43,
+      "status": "已发布 · 五语",
+      "body": "各位要塞主好。这次更新把图鉴整个翻新，竞技场加入一键连战，也修正了传说散件升六品与竞技场的几个问题。\n图鉴\n\n• 图鉴全面改版：军备分成三区，套装改用徽章显示，已停用的旧制图纸不再列出。\n• 详情页重新排版：标题附小图与名称，数据直接写出，套装六件一次看完，不用再另外点「详情」。\n• 每样东西都标出「获得途径」，可以一键前往取得的地方；还没拿到的传说散件点开就能看到怎么取得。\n• 收集奖励改成蜡封刻度加纸卡的样式，进度一目了然。\n• 战技分成「我方招牌技」与「敌方技能」两页。敌方技能改成只要打败过会施放它的敌人，就算发现。\n\n竞技场与排行榜\n\n• 竞技场新增「一键连战」：用当前的进攻队自动连打全服计分对手，跳过演出，可随时停止；原本的「手动选人」照旧保留。\n• 修正竞技场与试炼塔战报偶尔和实际战斗对不上的问题（与主角职业有关）。\n• 修正在赛季总览还没加载完成时打开全服榜或附近榜，会加载失败的问题。\n• 修正部分穿着六品传说散件或专武的队伍，在竞技场被误判、无法提交的问题。\n• 修正试炼塔排行榜按钮被导航旗挡住的问题。\n\n装备\n\n• 修正传说散件升到六品后，多出来的重复份数没有被用掉的问题：现在升六品时，剩下的份数会转成副属性成长。\n• 传说装备盖满塔印后，之后再拿到的塔印会保留下来。\n• 仓库与装备卡上的传说散件说明补齐，写清楚实际效果与叠加方式。\n\n其他\n\n• 副将借来的被动，减伤与招牌技士气消耗原本显示成「+」看起来像减益，现在改为正确的「−」。战斗效果本来就是对的，只修显示。\n• 市场的 Steam 开箱页新增刷新按钮，不用离开分页就能更新箱子与物品数量。\n• 多名敌人同时被连击时，伤害数字分开显示，不再叠成一团。\n• 技能特效密集时更顺。",
+      "translations": {
+        "schinese": {
+          "title": "【v1.1.5 更新】图鉴全面改版、竞技场一键连战、传说散件升六品修正",
+          "body": "各位要塞主好。这次更新把图鉴整个翻新，竞技场加入一键连战，也修正了传说散件升六品与竞技场的几个问题。\n图鉴\n\n• 图鉴全面改版：军备分成三区，套装改用徽章显示，已停用的旧制图纸不再列出。\n• 详情页重新排版：标题附小图与名称，数据直接写出，套装六件一次看完，不用再另外点「详情」。\n• 每样东西都标出「获得途径」，可以一键前往取得的地方；还没拿到的传说散件点开就能看到怎么取得。\n• 收集奖励改成蜡封刻度加纸卡的样式，进度一目了然。\n• 战技分成「我方招牌技」与「敌方技能」两页。敌方技能改成只要打败过会施放它的敌人，就算发现。\n\n竞技场与排行榜\n\n• 竞技场新增「一键连战」：用当前的进攻队自动连打全服计分对手，跳过演出，可随时停止；原本的「手动选人」照旧保留。\n• 修正竞技场与试炼塔战报偶尔和实际战斗对不上的问题（与主角职业有关）。\n• 修正在赛季总览还没加载完成时打开全服榜或附近榜，会加载失败的问题。\n• 修正部分穿着六品传说散件或专武的队伍，在竞技场被误判、无法提交的问题。\n• 修正试炼塔排行榜按钮被导航旗挡住的问题。\n\n装备\n\n• 修正传说散件升到六品后，多出来的重复份数没有被用掉的问题：现在升六品时，剩下的份数会转成副属性成长。\n• 传说装备盖满塔印后，之后再拿到的塔印会保留下来。\n• 仓库与装备卡上的传说散件说明补齐，写清楚实际效果与叠加方式。\n\n其他\n\n• 副将借来的被动，减伤与招牌技士气消耗原本显示成「+」看起来像减益，现在改为正确的「−」。战斗效果本来就是对的，只修显示。\n• 市场的 Steam 开箱页新增刷新按钮，不用离开分页就能更新箱子与物品数量。\n• 多名敌人同时被连击时，伤害数字分开显示，不再叠成一团。\n• 技能特效密集时更顺。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=schinese"
+        },
+        "tchinese": {
+          "title": "【v1.1.5 更新】圖鑑全面改版、競技場一鍵連戰、傳說散件升六品修正",
+          "body": "各位要塞主好。這次更新把圖鑑整個翻新，競技場加入一鍵連戰，也修正了傳說散件升六品與競技場的幾個問題。\n圖鑑\n\n• 圖鑑全面改版：軍備分成三區，套裝改用徽章顯示，已停用的舊制圖紙不再列出。\n• 詳情頁重新排版：標題附小圖與名稱，數據直接寫出，套裝六件一次看完，不用再另外點「詳情」。\n• 每樣東西都標出「獲得途徑」，可以一鍵前往取得的地方；還沒拿到的傳說散件點開就能看到怎麼取得。\n• 收集獎勵改成蠟封刻度加紙卡的樣式，進度一目了然。\n• 戰技分成「我方招牌技」與「敵方技能」兩頁。敵方技能改成只要打敗過會施放它的敵人，就算發現。\n\n競技場與排行榜\n\n• 競技場新增「一鍵連戰」：用目前的進攻隊自動連打全服計分對手，跳過演出，可隨時停止；原本的「手動選人」照舊保留。\n• 修正競技場與試煉塔戰報偶爾和實際戰鬥對不上的問題（與主角職業有關）。\n• 修正在賽季總覽還沒載入完成時打開全服榜或附近榜，會載入失敗的問題。\n• 修正部分穿著六品傳說散件或專武的隊伍，在競技場被誤判、無法送出的問題。\n• 修正試煉塔排行榜按鈕被導航旗擋住的問題。\n\n裝備\n\n• 修正傳說散件升到六品後，多出來的重複份數沒有被用掉的問題：現在升六品時，剩下的份數會轉成副屬性成長。\n• 傳說裝備蓋滿塔印後，之後再拿到的塔印會保留下來。\n• 倉庫與裝備卡上的傳說散件說明補齊，寫清楚實際效果與疊加方式。\n\n其他\n\n• 副將借來的被動，減傷與招牌技士氣消耗原本顯示成「+」看起來像減益，現在改為正確的「−」。戰鬥效果本來就是對的，只修顯示。\n• 市場的 Steam 開箱頁新增刷新按鈕，不用離開分頁就能更新箱子與物品數量。\n• 多名敵人同時被連擊時，傷害數字分開顯示，不再疊成一團。\n• 技能特效密集時更順。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=tchinese"
+        },
+        "english": {
+          "title": "[v1.1.5 Update] Codex Overhaul, Arena Auto Battle, Legendary Piece Fix",
+          "body": "Hello, Fortress Lords! This update rebuilds the Codex from the ground up, adds Auto Battle to the Arena, and fixes several issues with Legendary pieces and the Arena.\nCodex\n\n• The Codex has been fully redesigned. Armament is split into three sections, Sets are shown as badges, and retired old-style blueprints are no longer listed.\n• Detail pages have a new layout: the title shows an icon and name, stats are written out directly, and all six Set pieces fit on one page, so there is no separate \"Details\" button anymore.\n• Every entry now lists its Sources, with a shortcut that takes you straight there. Legendary pieces you have not found yet show how to get them as soon as you open them.\n• Collection rewards now use a wax-seal track and paper cards, so your progress is easy to read.\n• Battle Arts is split into two pages: Our Signatures and Enemy Skills. An enemy skill now counts as discovered once you have defeated an enemy that uses it.\n\nArena and Leaderboards\n\n• New Arena option: Auto Battle. It fights global ranked opponents back to back with your current attack team, skipping replays, and you can stop at any time. Pick Rival is still available.\n• Fixed Arena and Trial Tower battle reports sometimes not matching the actual fight (related to the hero's class).\n• Fixed the Global and Nearby boards failing to load when opened before the season overview finished loading.\n• Fixed some teams wearing tier-6 Legendary pieces or signature weapons being wrongly rejected in the Arena.\n• Fixed the Trial Tower leaderboard button being hidden behind the navigation flag.\n\nEquipment\n\n• Fixed leftover duplicate copies going unused after raising a Legendary piece to tier 6. Leftover copies now turn into sub-stat growth when the piece reaches tier 6.\n• Tower Seals you earn after a Legendary item is fully sealed are now kept.\n• Legendary piece descriptions in the storehouse and on equipment cards are now complete, spelling out the actual effects and how they stack.\n\nOther\n\n• Borrowed Aide passives for damage reduction and Signature morale cost were shown with a \"+\" and looked like debuffs. They now correctly show \"−\". The in-battle effect was always correct; only the display changed.\n• The Steam case page in the Market now has a refresh button, so you can update case and item counts without leaving the page.\n• When several enemies are hit by a combo at once, their damage numbers are now shown separately instead of piling up.\n• Smoother performance when skill effects pile up.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=english"
+        },
+        "japanese": {
+          "title": "【v1.1.5 アップデート】図鑑を全面リニューアル、闘技場に「一括連戦」、伝説パーツの六品昇格を修正",
+          "body": "要塞主の皆さま、こんにちは。今回のアップデートで図鑑を全面的に作り直し、闘技場に一括連戦を追加しました。あわせて伝説パーツの六品昇格と闘技場のいくつかの不具合を修正しています。\n図鑑\n\n• 図鑑を全面リニューアルしました。軍備は 3 つのエリアに分かれ、セットはバッジで表示し、使われなくなった旧設計図は表示しなくなりました。\n• 詳細ページを再構成しました。タイトルにアイコンと名前を表示し、数値を直接記載、セット 6 部位もひと目で確認でき、「詳細」を別に押す必要はありません。\n• すべての項目に「入手方法」を表示し、入手場所へワンタップで移動できます。未入手の伝説パーツも、開くだけで入手方法がわかります。\n• 収集報酬を封蝋の目盛りと紙カードのデザインに変更し、進み具合が見やすくなりました。\n• 戦技を「味方の看板技」と「敵のスキル」の 2 ページに分けました。敵のスキルは、そのスキルを使う敵を一度倒せば発見扱いになります。\n\n闘技場とランキング\n\n• 闘技場に「一括連戦」を追加しました。現在の攻撃編成で全サーバーのランク戦相手と演出なしで連続して戦い、いつでも停止できます。これまでの「手動で選ぶ」もそのまま使えます。\n• 闘技場と試練の塔の戦闘記録が、実際の戦闘と食い違うことがある不具合を修正しました（主人公の職業に関係するもの）。\n• シーズン概要の読み込みが終わる前に全サーバーまたは近い順位のランキングを開くと、読み込みに失敗する不具合を修正しました。\n• 六品の伝説パーツや専用武器を装備した一部の編成が、闘技場で不正と誤判定され送信できない不具合を修正しました。\n• 試練の塔のランキングボタンがナビゲーション旗に隠れる不具合を修正しました。\n\n装備\n\n• 伝説パーツを六品に上げた後、余った重複分が使われずに残る不具合を修正しました。六品に上げたとき、余った分はサブ能力の成長に変換されます。\n• 伝説装備に塔の印を押し切った後、その後に入手した塔の印は手元に残るようになりました。\n• 倉庫と装備カードの伝説パーツ説明を補い、実際の効果と重ね方をわかりやすく記載しました。\n\nその他\n\n• 副将から借りたパッシブのうち、被ダメージ軽減と看板技の士気消費が「+」と表示され弱体効果のように見えていたため、正しく「−」と表示するようにしました。戦闘中の効果はもともと正しく、表示のみの修正です。\n• マーケットの Steam 開封ページに更新ボタンを追加し、ページを離れずに箱とアイテムの数を更新できるようになりました。\n• 複数の敵が同時に連続攻撃を受けたとき、ダメージ数値を分けて表示し、重ならないようにしました。\n• スキル演出が密集したときの動作を軽くしました。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=japanese"
+        },
+        "korean": {
+          "title": "【v1.1.5 업데이트】도감 전면 개편, 투기장 \"일괄 연전\", 전설 파츠 6품 승급 수정",
+          "body": "요새주 여러분, 안녕하세요. 이번 업데이트로 도감을 전면 개편하고 투기장에 일괄 연전을 추가했습니다. 또한 전설 파츠 6품 승급과 투기장의 몇 가지 문제를 수정했습니다.\n도감\n\n• 도감을 전면 개편했습니다. 군비는 세 구역으로 나뉘고, 세트는 휘장으로 표시하며, 더 이상 쓰이지 않는 구식 설계도는 표시하지 않습니다.\n• 상세 페이지를 새로 구성했습니다. 제목에 아이콘과 이름이 붙고, 수치를 바로 보여 주며, 세트 6부위를 한 번에 볼 수 있어 \"상세\"를 따로 누를 필요가 없습니다.\n• 모든 항목에 \"획득 경로\"를 표시하고, 획득 장소로 바로 이동할 수 있습니다. 아직 얻지 못한 전설 파츠도 열기만 하면 획득 방법을 볼 수 있습니다.\n• 수집 보상을 밀랍 봉인 눈금과 종이 카드 디자인으로 바꿔 진행도를 한눈에 볼 수 있습니다.\n• 전기를 \"아군 간판기\"와 \"적 스킬\" 두 페이지로 나눴습니다. 적 스킬은 그 스킬을 쓰는 적을 한 번이라도 쓰러뜨리면 발견한 것으로 처리됩니다.\n\n투기장과 랭킹\n\n• 투기장에 \"일괄 연전\"을 추가했습니다. 현재 공격 편성으로 전체 서버 점수전 상대와 연출 없이 연속으로 싸우며, 언제든 멈출 수 있습니다. 기존의 \"직접 고르기\"도 그대로 쓸 수 있습니다.\n• 투기장과 시련의 탑 전투 기록이 실제 전투와 가끔 맞지 않던 문제를 수정했습니다(주인공 직업 관련).\n• 시즌 개요가 다 불러와지기 전에 전체 또는 근처 순위 랭킹을 열면 불러오기에 실패하던 문제를 수정했습니다.\n• 6품 전설 파츠나 전용 무기를 착용한 일부 편성이 투기장에서 잘못 판정되어 제출되지 않던 문제를 수정했습니다.\n• 시련의 탑 랭킹 버튼이 내비게이션 깃발에 가려지던 문제를 수정했습니다.\n\n장비\n\n• 전설 파츠를 6품으로 올린 뒤 남은 중복분이 쓰이지 않던 문제를 수정했습니다. 이제 6품으로 올릴 때 남은 분량은 부옵션 성장으로 전환됩니다.\n• 전설 장비에 탑 인장을 모두 찍은 뒤에도 이후에 얻은 탑 인장이 그대로 남습니다.\n• 창고와 장비 카드의 전설 파츠 설명을 보완해 실제 효과와 중첩 방식을 명확히 적었습니다.\n\n기타\n\n• 부장에게서 빌린 패시브 중 받는 피해 감소와 간판기 사기 소모가 \"+\"로 표시되어 약화 효과처럼 보이던 것을 올바른 \"−\"로 고쳤습니다. 전투 효과는 원래 정상이었고 표시만 수정했습니다.\n• 마켓의 Steam 상자 열기 페이지에 새로고침 버튼을 추가해, 페이지를 떠나지 않고 상자와 아이템 수를 갱신할 수 있습니다.\n• 여러 적이 동시에 연속 공격을 받을 때 피해 숫자를 따로 표시해 겹치지 않게 했습니다.\n• 스킬 연출이 몰릴 때 더 매끄러워졌습니다.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=koreana"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文公告原文.txt",
+          "url": "assets/28bab873b80a.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文公告原文.txt",
+          "url": "assets/5650f90d28ca.txt",
+          "type": "text"
+        },
+        {
+          "name": "English公告原文.txt",
+          "url": "assets/b1584ad808a9.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語公告原文.txt",
+          "url": "assets/fd7a2d037de8.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어公告原文.txt",
+          "url": "assets/22eff1b32ea3.txt",
+          "type": "text"
+        }
+      ],
+      "source": "https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=schinese",
+      "links": [
+        {
+          "platform": "Steam 公告原文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=schinese",
+          "date": "2026-12-22",
+          "status": "已发布"
+        }
+      ],
+      "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。上方内容要点为归档摘要。"
     },
     {
       "id": "steam-430820323235987748",

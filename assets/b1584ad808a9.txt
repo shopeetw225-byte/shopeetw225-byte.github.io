@@ -1,0 +1,34 @@
+[v1.1.5 Update] Codex Overhaul, Arena Auto Battle, Legendary Piece Fix
+发布日期：2026-12-22 01:05（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/430820323235988822?l=english
+
+Hello, Fortress Lords! This update rebuilds the Codex from the ground up, adds Auto Battle to the Arena, and fixes several issues with Legendary pieces and the Arena.
+[h3]Codex[/h3]
+[list]
+[*]The Codex has been fully redesigned. Armament is split into three sections, Sets are shown as badges, and retired old-style blueprints are no longer listed.
+[*]Detail pages have a new layout: the title shows an icon and name, stats are written out directly, and all six Set pieces fit on one page, so there is no separate "Details" button anymore.
+[*]Every entry now lists its Sources, with a shortcut that takes you straight there. Legendary pieces you have not found yet show how to get them as soon as you open them.
+[*]Collection rewards now use a wax-seal track and paper cards, so your progress is easy to read.
+[*]Battle Arts is split into two pages: Our Signatures and Enemy Skills. An enemy skill now counts as discovered once you have defeated an enemy that uses it.
+[/list]
+[h3]Arena and Leaderboards[/h3]
+[list]
+[*]New Arena option: Auto Battle. It fights global ranked opponents back to back with your current attack team, skipping replays, and you can stop at any time. Pick Rival is still available.
+[*]Fixed Arena and Trial Tower battle reports sometimes not matching the actual fight (related to the hero's class).
+[*]Fixed the Global and Nearby boards failing to load when opened before the season overview finished loading.
+[*]Fixed some teams wearing tier-6 Legendary pieces or signature weapons being wrongly rejected in the Arena.
+[*]Fixed the Trial Tower leaderboard button being hidden behind the navigation flag.
+[/list]
+[h3]Equipment[/h3]
+[list]
+[*]Fixed leftover duplicate copies going unused after raising a Legendary piece to tier 6. Leftover copies now turn into sub-stat growth when the piece reaches tier 6.
+[*]Tower Seals you earn after a Legendary item is fully sealed are now kept.
+[*]Legendary piece descriptions in the storehouse and on equipment cards are now complete, spelling out the actual effects and how they stack.
+[/list]
+[h3]Other[/h3]
+[list]
+[*]Borrowed Aide passives for damage reduction and Signature morale cost were shown with a "+" and looked like debuffs. They now correctly show "−". The in-battle effect was always correct; only the display changed.
+[*]The Steam case page in the Market now has a refresh button, so you can update case and item counts without leaving the page.
+[*]When several enemies are hit by a combo at once, their damage numbers are now shown separately instead of piling up.
+[*]Smoother performance when skill effects pile up.
+[/list]
