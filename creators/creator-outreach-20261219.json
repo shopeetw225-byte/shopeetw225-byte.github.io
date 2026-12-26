@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-19",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "456778280",
+      "name": "煤炭有点慌",
+      "profile_url": "https://space.bilibili.com/456778280",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:19:05.387000+08:00"
+    },
+    {
+      "uid": "184411",
+      "name": "辰也说",
+      "profile_url": "https://space.bilibili.com/184411",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:19:36.745000+08:00"
+    },
+    {
+      "uid": "1736709880",
+      "name": "黎鸥袅垩廖玥",
+      "profile_url": "https://space.bilibili.com/1736709880",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:20:05.331000+08:00"
+    },
+    {
+      "uid": "249091664",
+      "name": "阿黎ALIALI",
+      "profile_url": "https://space.bilibili.com/249091664",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:20:35.629000+08:00"
+    },
+    {
+      "uid": "42910480",
+      "name": "雪落掌心化成线",
+      "profile_url": "https://space.bilibili.com/42910480",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:21:09.303000+08:00"
+    },
+    {
+      "uid": "259437394",
+      "name": "きじんせいじゃ",
+      "profile_url": "https://space.bilibili.com/259437394",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:21:37.073000+08:00"
+    },
+    {
+      "uid": "516832473",
+      "name": "明知山求关注谢谢",
+      "profile_url": "https://space.bilibili.com/516832473",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:22:04.854000+08:00"
+    },
+    {
+      "uid": "287882802",
+      "name": "柯柯QWAQ",
+      "profile_url": "https://space.bilibili.com/287882802",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:22:34.951000+08:00"
+    },
+    {
+      "uid": "6814066",
+      "name": "乐杯酒",
+      "profile_url": "https://space.bilibili.com/6814066",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:23:04.810000+08:00"
+    },
+    {
+      "uid": "457332988",
+      "name": "墨离轩轩",
+      "profile_url": "https://space.bilibili.com/457332988",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:24:07.611000+08:00"
+    },
+    {
+      "uid": "1861472575",
+      "name": "月光将军",
+      "profile_url": "https://space.bilibili.com/1861472575",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:24:36.663000+08:00"
+    },
+    {
+      "uid": "191064174",
+      "name": "凌绮梦镇长",
+      "profile_url": "https://space.bilibili.com/191064174",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:26:16.423000+08:00"
+    },
+    {
+      "uid": "8017981",
+      "name": "蔚佳Enderwei",
+      "profile_url": "https://space.bilibili.com/8017981",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:26:44.734000+08:00"
+    },
+    {
+      "uid": "49487198",
+      "name": "桃幻食研",
+      "profile_url": "https://space.bilibili.com/49487198",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:27:12.439000+08:00"
+    },
+    {
+      "uid": "442126887",
+      "name": "凉拌牛皮纸",
+      "profile_url": "https://space.bilibili.com/442126887",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:27:42.739000+08:00"
+    },
+    {
+      "uid": "20553233",
+      "name": "GoldKnight",
+      "profile_url": "https://space.bilibili.com/20553233",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:28:11.864000+08:00"
+    },
+    {
+      "uid": "388435211",
+      "name": "瓶装小饼干",
+      "profile_url": "https://space.bilibili.com/388435211",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:28:39.179000+08:00"
+    },
+    {
+      "uid": "40751594",
+      "name": "黑羽灼眠",
+      "profile_url": "https://space.bilibili.com/40751594",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:29:08.390000+08:00"
+    },
+    {
+      "uid": "34533688",
+      "name": "来点榴莲千层",
+      "profile_url": "https://space.bilibili.com/34533688",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:29:38.411000+08:00"
+    },
+    {
+      "uid": "351230051",
+      "name": "曦鱼飞鸟",
+      "profile_url": "https://space.bilibili.com/351230051",
+      "status": "sent",
+      "sent_at": "2026-12-19T06:30:17.275000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}

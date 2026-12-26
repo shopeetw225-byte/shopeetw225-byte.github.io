@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-20",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "2378691",
+      "name": "小花卬心Roku",
+      "profile_url": "https://space.bilibili.com/2378691",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:11:33.664000+08:00"
+    },
+    {
+      "uid": "291840917",
+      "name": "充满智慧的糖醋鱼头QAQ",
+      "profile_url": "https://space.bilibili.com/291840917",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:12:04.367000+08:00"
+    },
+    {
+      "uid": "238243338",
+      "name": "starry_sky_il",
+      "profile_url": "https://space.bilibili.com/238243338",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:12:34.583000+08:00"
+    },
+    {
+      "uid": "1114068220",
+      "name": "是努努鴨",
+      "profile_url": "https://space.bilibili.com/1114068220",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:14:04.953000+08:00"
+    },
+    {
+      "uid": "42377731",
+      "name": "野风过境丶",
+      "profile_url": "https://space.bilibili.com/42377731",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:14:36.940000+08:00"
+    },
+    {
+      "uid": "610691318",
+      "name": "是逸君丫",
+      "profile_url": "https://space.bilibili.com/610691318",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:15:05.767000+08:00"
+    },
+    {
+      "uid": "344093429",
+      "name": "幻剑侠客-剑仙",
+      "profile_url": "https://space.bilibili.com/344093429",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:15:34.709000+08:00"
+    },
+    {
+      "uid": "98443223",
+      "name": "8度不见你",
+      "profile_url": "https://space.bilibili.com/98443223",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:16:06.803000+08:00"
+    },
+    {
+      "uid": "1706082380",
+      "name": "玥玥不喝椰汁一",
+      "profile_url": "https://space.bilibili.com/1706082380",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:16:54.323000+08:00"
+    },
+    {
+      "uid": "1029318816",
+      "name": "水星成员",
+      "profile_url": "https://space.bilibili.com/1029318816",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:17:23.292000+08:00"
+    },
+    {
+      "uid": "272936431",
+      "name": "世难盈",
+      "profile_url": "https://space.bilibili.com/272936431",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:18:19.477000+08:00"
+    },
+    {
+      "uid": "3546926865713205",
+      "name": "九九喵Yuu",
+      "profile_url": "https://space.bilibili.com/3546926865713205",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:18:50.952000+08:00"
+    },
+    {
+      "uid": "490238559",
+      "name": "初心-游戏实况",
+      "profile_url": "https://space.bilibili.com/490238559",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:19:20.443000+08:00"
+    },
+    {
+      "uid": "378819841",
+      "name": "千路代人",
+      "profile_url": "https://space.bilibili.com/378819841",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:19:52.633000+08:00"
+    },
+    {
+      "uid": "295680355",
+      "name": "王大白116",
+      "profile_url": "https://space.bilibili.com/295680355",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:21:35.841000+08:00"
+    },
+    {
+      "uid": "86704826",
+      "name": "又菜又爱玩的阿熊啊",
+      "profile_url": "https://space.bilibili.com/86704826",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:22:04.566000+08:00"
+    },
+    {
+      "uid": "3461582057114053",
+      "name": "明明很纯",
+      "profile_url": "https://space.bilibili.com/3461582057114053",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:22:40.565000+08:00"
+    },
+    {
+      "uid": "398269609",
+      "name": "OAMDO",
+      "profile_url": "https://space.bilibili.com/398269609",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:23:07.075000+08:00"
+    },
+    {
+      "uid": "393019189",
+      "name": "-彼岸阳光-",
+      "profile_url": "https://space.bilibili.com/393019189",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:23:36.260000+08:00"
+    },
+    {
+      "uid": "163710609",
+      "name": "Redoner红一",
+      "profile_url": "https://space.bilibili.com/163710609",
+      "status": "sent",
+      "sent_at": "2026-12-20T06:24:03.807000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}

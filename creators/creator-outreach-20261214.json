@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-14",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "1017490052",
+      "name": "bb-砖游攻略",
+      "profile_url": "https://space.bilibili.com/1017490052",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:13:03.549000+08:00"
+    },
+    {
+      "uid": "1608563",
+      "name": "云聆听雪",
+      "profile_url": "https://space.bilibili.com/1608563",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:14:05.669000+08:00"
+    },
+    {
+      "uid": "10166911",
+      "name": "冰霖Rin",
+      "profile_url": "https://space.bilibili.com/10166911",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:15:50.350000+08:00"
+    },
+    {
+      "uid": "172447618",
+      "name": "阿银紫",
+      "profile_url": "https://space.bilibili.com/172447618",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:16:32.316000+08:00"
+    },
+    {
+      "uid": "3747577673550985",
+      "name": "疯狗游戏-Husky",
+      "profile_url": "https://space.bilibili.com/3747577673550985",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:17:24.094000+08:00"
+    },
+    {
+      "uid": "4565006",
+      "name": "会飞的蒸饼儿",
+      "profile_url": "https://space.bilibili.com/4565006",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:17:59.823000+08:00"
+    },
+    {
+      "uid": "8329808",
+      "name": "有点躺平够了的老丁",
+      "profile_url": "https://space.bilibili.com/8329808",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:18:35.950000+08:00"
+    },
+    {
+      "uid": "67988364",
+      "name": "田小田-",
+      "profile_url": "https://space.bilibili.com/67988364",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:19:13.948000+08:00"
+    },
+    {
+      "uid": "36839020",
+      "name": "Loth_A_Rio",
+      "profile_url": "https://space.bilibili.com/36839020",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:20:44.653000+08:00"
+    },
+    {
+      "uid": "38602397",
+      "name": "一颗辣鸡树",
+      "profile_url": "https://space.bilibili.com/38602397",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:21:20.008000+08:00"
+    },
+    {
+      "uid": "31344670",
+      "name": "种北瓜的幽灵",
+      "profile_url": "https://space.bilibili.com/31344670",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:21:57.124000+08:00"
+    },
+    {
+      "uid": "38832747",
+      "name": "coolbreeze青林",
+      "profile_url": "https://space.bilibili.com/38832747",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:23:45.294000+08:00"
+    },
+    {
+      "uid": "1532985109",
+      "name": "年年糕_糰子",
+      "profile_url": "https://space.bilibili.com/1532985109",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:24:27.255000+08:00"
+    },
+    {
+      "uid": "383622812",
+      "name": "雪莉梨sherry",
+      "profile_url": "https://space.bilibili.com/383622812",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:25:02.217000+08:00"
+    },
+    {
+      "uid": "17635886",
+      "name": "老表测游戏",
+      "profile_url": "https://space.bilibili.com/17635886",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:25:36.699000+08:00"
+    },
+    {
+      "uid": "11202802",
+      "name": "QQ感嘆符",
+      "profile_url": "https://space.bilibili.com/11202802",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:26:12.971000+08:00"
+    },
+    {
+      "uid": "409647289",
+      "name": "麻雀IO懂格调",
+      "profile_url": "https://space.bilibili.com/409647289",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:26:52.044000+08:00"
+    },
+    {
+      "uid": "351175342",
+      "name": "在下老繁",
+      "profile_url": "https://space.bilibili.com/351175342",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:27:53.149000+08:00"
+    },
+    {
+      "uid": "40668004",
+      "name": "牛蛙呱呱_",
+      "profile_url": "https://space.bilibili.com/40668004",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:29:41.640000+08:00"
+    },
+    {
+      "uid": "171477608",
+      "name": "电竞小黄鸭",
+      "profile_url": "https://space.bilibili.com/171477608",
+      "status": "sent",
+      "sent_at": "2026-12-14T06:30:43.242000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}

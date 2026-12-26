@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-15",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "6138237",
+      "name": "啵蛙Bowah",
+      "profile_url": "https://space.bilibili.com/6138237",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:16:13.043000+08:00"
+    },
+    {
+      "uid": "273811531",
+      "name": "小盒丞相",
+      "profile_url": "https://space.bilibili.com/273811531",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:17:45.162000+08:00"
+    },
+    {
+      "uid": "442405426",
+      "name": "奶柚饱饱",
+      "profile_url": "https://space.bilibili.com/442405426",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:18:15.189000+08:00"
+    },
+    {
+      "uid": "669972526",
+      "name": "传说级高手",
+      "profile_url": "https://space.bilibili.com/669972526",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:28:28.559000+08:00"
+    },
+    {
+      "uid": "1973028014",
+      "name": "元气爆米花吖",
+      "profile_url": "https://space.bilibili.com/1973028014",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:29:11.026000+08:00"
+    },
+    {
+      "uid": "3537119383390240",
+      "name": "灾变杰克游戏频道",
+      "profile_url": "https://space.bilibili.com/3537119383390240",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:29:44.351000+08:00"
+    },
+    {
+      "uid": "87119333",
+      "name": "菇菇人栗子",
+      "profile_url": "https://space.bilibili.com/87119333",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:32:06.382000+08:00"
+    },
+    {
+      "uid": "39898148",
+      "name": "高董实况",
+      "profile_url": "https://space.bilibili.com/39898148",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:32:33.663000+08:00"
+    },
+    {
+      "uid": "3632307619498808",
+      "name": "水镜今天努力了吗",
+      "profile_url": "https://space.bilibili.com/3632307619498808",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:33:01.528000+08:00"
+    },
+    {
+      "uid": "57170832",
+      "name": "天才玩家-W",
+      "profile_url": "https://space.bilibili.com/57170832",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:33:29.483000+08:00"
+    },
+    {
+      "uid": "44719616",
+      "name": "拉普_lapu",
+      "profile_url": "https://space.bilibili.com/44719616",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:34:00.142000+08:00"
+    },
+    {
+      "uid": "200579761",
+      "name": "不长鳍的鱼",
+      "profile_url": "https://space.bilibili.com/200579761",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:34:57.218000+08:00"
+    },
+    {
+      "uid": "310735343",
+      "name": "穷月傀偶",
+      "profile_url": "https://space.bilibili.com/310735343",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:35:24.253000+08:00"
+    },
+    {
+      "uid": "1463161852",
+      "name": "zzj_501",
+      "profile_url": "https://space.bilibili.com/1463161852",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:35:53.139000+08:00"
+    },
+    {
+      "uid": "346003536",
+      "name": "princejmg",
+      "profile_url": "https://space.bilibili.com/346003536",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:36:23.605000+08:00"
+    },
+    {
+      "uid": "21554781",
+      "name": "先电攻",
+      "profile_url": "https://space.bilibili.com/21554781",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:36:55.812000+08:00"
+    },
+    {
+      "uid": "404480887",
+      "name": "贤者桃客",
+      "profile_url": "https://space.bilibili.com/404480887",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:38:06.274000+08:00"
+    },
+    {
+      "uid": "50020709",
+      "name": "叶叶喵OvO",
+      "profile_url": "https://space.bilibili.com/50020709",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:39:20.875000+08:00"
+    },
+    {
+      "uid": "87822749",
+      "name": "虎宝琉璃心",
+      "profile_url": "https://space.bilibili.com/87822749",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:39:54.310000+08:00"
+    },
+    {
+      "uid": "26500852",
+      "name": "战帅Wayne",
+      "profile_url": "https://space.bilibili.com/26500852",
+      "status": "sent",
+      "sent_at": "2026-12-15T06:40:30.473000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}

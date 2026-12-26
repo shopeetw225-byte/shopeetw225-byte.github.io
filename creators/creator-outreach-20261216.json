@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-16",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "25991848",
+      "name": "幻光杰圣",
+      "profile_url": "https://space.bilibili.com/25991848",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:20:04.385000+08:00"
+    },
+    {
+      "uid": "362769172",
+      "name": "赛博马喽喽",
+      "profile_url": "https://space.bilibili.com/362769172",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:20:34.026000+08:00"
+    },
+    {
+      "uid": "3698893",
+      "name": "最後l最後",
+      "profile_url": "https://space.bilibili.com/3698893",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:21:13.816000+08:00"
+    },
+    {
+      "uid": "3747588316597579",
+      "name": "苏澄澜",
+      "profile_url": "https://space.bilibili.com/3747588316597579",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:21:42.205000+08:00"
+    },
+    {
+      "uid": "1702293608",
+      "name": "辞吾夕尘",
+      "profile_url": "https://space.bilibili.com/1702293608",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:22:13.454000+08:00"
+    },
+    {
+      "uid": "12859126",
+      "name": "沈一一丶",
+      "profile_url": "https://space.bilibili.com/12859126",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:25:50.103000+08:00"
+    },
+    {
+      "uid": "41785590",
+      "name": "伊戈锡山",
+      "profile_url": "https://space.bilibili.com/41785590",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:26:38.552000+08:00"
+    },
+    {
+      "uid": "477077",
+      "name": "ryan4237",
+      "profile_url": "https://space.bilibili.com/477077",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:27:28.238000+08:00"
+    },
+    {
+      "uid": "1898801263",
+      "name": "我是shy哥小迷弟",
+      "profile_url": "https://space.bilibili.com/1898801263",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:28:00.446000+08:00"
+    },
+    {
+      "uid": "352398956",
+      "name": "X两颗冰淇淋球X",
+      "profile_url": "https://space.bilibili.com/352398956",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:28:30.387000+08:00"
+    },
+    {
+      "uid": "3537109340129398",
+      "name": "西瓜别玩了",
+      "profile_url": "https://space.bilibili.com/3537109340129398",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:29:02.842000+08:00"
+    },
+    {
+      "uid": "297993336",
+      "name": "山海之花",
+      "profile_url": "https://space.bilibili.com/297993336",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:30:02.693000+08:00"
+    },
+    {
+      "uid": "477224730",
+      "name": "北北包",
+      "profile_url": "https://space.bilibili.com/477224730",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:30:31.746000+08:00"
+    },
+    {
+      "uid": "2361097",
+      "name": "战火联盟",
+      "profile_url": "https://space.bilibili.com/2361097",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:31:16.411000+08:00"
+    },
+    {
+      "uid": "4162287",
+      "name": "渗透之C君",
+      "profile_url": "https://space.bilibili.com/4162287",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:31:52.619000+08:00"
+    },
+    {
+      "uid": "2036863303",
+      "name": "星羽若梦",
+      "profile_url": "https://space.bilibili.com/2036863303",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:33:40.884000+08:00"
+    },
+    {
+      "uid": "382064094",
+      "name": "夏项琪",
+      "profile_url": "https://space.bilibili.com/382064094",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:34:14.300000+08:00"
+    },
+    {
+      "uid": "302568558",
+      "name": "沐心的里拉琴",
+      "profile_url": "https://space.bilibili.com/302568558",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:34:45.749000+08:00"
+    },
+    {
+      "uid": "234490532",
+      "name": "DG-徐天",
+      "profile_url": "https://space.bilibili.com/234490532",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:35:14.576000+08:00"
+    },
+    {
+      "uid": "95782337",
+      "name": "摸鱼的鲸贞姑",
+      "profile_url": "https://space.bilibili.com/95782337",
+      "status": "sent",
+      "sent_at": "2026-12-16T06:35:49.406000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}

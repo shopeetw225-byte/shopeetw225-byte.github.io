@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-18",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "95419339",
+      "name": "北风OVO_",
+      "profile_url": "https://space.bilibili.com/95419339",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:18:53.483000+08:00"
+    },
+    {
+      "uid": "259472138",
+      "name": "主播20投",
+      "profile_url": "https://space.bilibili.com/259472138",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:19:21.209000+08:00"
+    },
+    {
+      "uid": "424706376",
+      "name": "端木卿cc",
+      "profile_url": "https://space.bilibili.com/424706376",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:20:07.392000+08:00"
+    },
+    {
+      "uid": "454184203",
+      "name": "_码头的薯条_",
+      "profile_url": "https://space.bilibili.com/454184203",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:20:35.292000+08:00"
+    },
+    {
+      "uid": "2903441",
+      "name": "森下Undermori",
+      "profile_url": "https://space.bilibili.com/2903441",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:21:16.978000+08:00"
+    },
+    {
+      "uid": "8098037",
+      "name": "土味老爹",
+      "profile_url": "https://space.bilibili.com/8098037",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:22:19.562000+08:00"
+    },
+    {
+      "uid": "1718366032",
+      "name": "zlingfy",
+      "profile_url": "https://space.bilibili.com/1718366032",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:22:46.272000+08:00"
+    },
+    {
+      "uid": "165570509",
+      "name": "Junfrau",
+      "profile_url": "https://space.bilibili.com/165570509",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:23:14.061000+08:00"
+    },
+    {
+      "uid": "1554542910",
+      "name": "我起名好多年",
+      "profile_url": "https://space.bilibili.com/1554542910",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:23:43.957000+08:00"
+    },
+    {
+      "uid": "399459",
+      "name": "正在摸鱼的小田",
+      "profile_url": "https://space.bilibili.com/399459",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:24:12.145000+08:00"
+    },
+    {
+      "uid": "403266164",
+      "name": "he_henry",
+      "profile_url": "https://space.bilibili.com/403266164",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:24:41.746000+08:00"
+    },
+    {
+      "uid": "1216107320",
+      "name": "yekucmai",
+      "profile_url": "https://space.bilibili.com/1216107320",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:25:11.326000+08:00"
+    },
+    {
+      "uid": "35853691",
+      "name": "爱游戏的立人",
+      "profile_url": "https://space.bilibili.com/35853691",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:26:24.489000+08:00"
+    },
+    {
+      "uid": "391216010",
+      "name": "我还是送钱那个少年33",
+      "profile_url": "https://space.bilibili.com/391216010",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:27:16.430000+08:00"
+    },
+    {
+      "uid": "3747585114245562",
+      "name": "游戏热GameHot",
+      "profile_url": "https://space.bilibili.com/3747585114245562",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:27:46.038000+08:00"
+    },
+    {
+      "uid": "10573889",
+      "name": "Aqua压缩包",
+      "profile_url": "https://space.bilibili.com/10573889",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:28:18.059000+08:00"
+    },
+    {
+      "uid": "1252113252",
+      "name": "真业月式Nocturne",
+      "profile_url": "https://space.bilibili.com/1252113252",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:29:01.164000+08:00"
+    },
+    {
+      "uid": "673440809",
+      "name": "瑟西莉亞",
+      "profile_url": "https://space.bilibili.com/673440809",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:29:29.441000+08:00"
+    },
+    {
+      "uid": "55376022",
+      "name": "MeltiCore",
+      "profile_url": "https://space.bilibili.com/55376022",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:30:17.615000+08:00"
+    },
+    {
+      "uid": "3546729190263093",
+      "name": "墨狐染柒",
+      "profile_url": "https://space.bilibili.com/3546729190263093",
+      "status": "sent",
+      "sent_at": "2026-12-18T06:30:55.030000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}

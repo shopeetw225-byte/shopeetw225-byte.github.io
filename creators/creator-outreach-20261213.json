@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "26398586",
+      "name": "寒笑不会玩",
+      "profile_url": "https://space.bilibili.com/26398586",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:17:06.314000+08:00"
+    },
+    {
+      "uid": "483412051",
+      "name": "唯心Wilson",
+      "profile_url": "https://space.bilibili.com/483412051",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:18:21.801000+08:00"
+    },
+    {
+      "uid": "2532461",
+      "name": "儿熊游悠",
+      "profile_url": "https://space.bilibili.com/2532461",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:19:35.844000+08:00"
+    },
+    {
+      "uid": "32048607",
+      "name": "老白ya-游戏",
+      "profile_url": "https://space.bilibili.com/32048607",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:21:08.782000+08:00"
+    },
+    {
+      "uid": "30998094",
+      "name": "水子哥的综合游戏室",
+      "profile_url": "https://space.bilibili.com/30998094",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:25:43.406000+08:00"
+    },
+    {
+      "uid": "19238036",
+      "name": "暴雨无声",
+      "profile_url": "https://space.bilibili.com/19238036",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:26:29.602000+08:00"
+    },
+    {
+      "uid": "21344505",
+      "name": "侃大山玩游戏",
+      "profile_url": "https://space.bilibili.com/21344505",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:27:08.538000+08:00"
+    },
+    {
+      "uid": "94360081",
+      "name": "一条小神棍",
+      "profile_url": "https://space.bilibili.com/94360081",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:28:59.460000+08:00"
+    },
+    {
+      "uid": "321774909",
+      "name": "大辉Hikaru",
+      "profile_url": "https://space.bilibili.com/321774909",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:29:42.340000+08:00"
+    },
+    {
+      "uid": "452955696",
+      "name": "某位熊姓男子",
+      "profile_url": "https://space.bilibili.com/452955696",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:31:32.632000+08:00"
+    },
+    {
+      "uid": "1097927383",
+      "name": "洛恩佐Lorenzo",
+      "profile_url": "https://space.bilibili.com/1097927383",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:32:12.302000+08:00"
+    },
+    {
+      "uid": "3493137005677523",
+      "name": "Will游戏堂",
+      "profile_url": "https://space.bilibili.com/3493137005677523",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:32:51.360000+08:00"
+    },
+    {
+      "uid": "543903466",
+      "name": "蛋壳玩家分享好游戏",
+      "profile_url": "https://space.bilibili.com/543903466",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:34:31.537000+08:00"
+    },
+    {
+      "uid": "70666",
+      "name": "舍长驾到",
+      "profile_url": "https://space.bilibili.com/70666",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:35:18.480000+08:00"
+    },
+    {
+      "uid": "286896221",
+      "name": "德印小馆长",
+      "profile_url": "https://space.bilibili.com/286896221",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:36:00.585000+08:00"
+    },
+    {
+      "uid": "208012760",
+      "name": "Miko-丶",
+      "profile_url": "https://space.bilibili.com/208012760",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:36:47.288000+08:00"
+    },
+    {
+      "uid": "7947131",
+      "name": "影佑",
+      "profile_url": "https://space.bilibili.com/7947131",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:37:45.418000+08:00"
+    },
+    {
+      "uid": "17724471",
+      "name": "吾桐凰栖",
+      "profile_url": "https://space.bilibili.com/17724471",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:38:29.910000+08:00"
+    },
+    {
+      "uid": "3493114079611822",
+      "name": "水獭小子X",
+      "profile_url": "https://space.bilibili.com/3493114079611822",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:39:24.599000+08:00"
+    },
+    {
+      "uid": "94594858",
+      "name": "不懂寂寞の猪",
+      "profile_url": "https://space.bilibili.com/94594858",
+      "status": "sent",
+      "sent_at": "2026-12-13T06:40:04.784000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}

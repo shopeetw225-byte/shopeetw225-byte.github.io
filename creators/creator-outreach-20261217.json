@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-17",
+  "bilibili_sent": 20,
+  "bilibili_failed": 0,
+  "youtube_email_sent": 0,
+  "email_failed": 0,
+  "pending": 0,
+  "bilibili": [
+    {
+      "uid": "327149797",
+      "name": "阿牛游戏探客",
+      "profile_url": "https://space.bilibili.com/327149797",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:20:53.859000+08:00"
+    },
+    {
+      "uid": "6507269",
+      "name": "白光咖啡",
+      "profile_url": "https://space.bilibili.com/6507269",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:22:59.538000+08:00"
+    },
+    {
+      "uid": "95258572",
+      "name": "封颜忘",
+      "profile_url": "https://space.bilibili.com/95258572",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:23:32.488000+08:00"
+    },
+    {
+      "uid": "244770232",
+      "name": "瞎玩游戏的汪哥",
+      "profile_url": "https://space.bilibili.com/244770232",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:24:18.006000+08:00"
+    },
+    {
+      "uid": "22452905",
+      "name": "欧西在此",
+      "profile_url": "https://space.bilibili.com/22452905",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:24:55.903000+08:00"
+    },
+    {
+      "uid": "12916933",
+      "name": "逆风局守卫者-老穆",
+      "profile_url": "https://space.bilibili.com/12916933",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:25:29.427000+08:00"
+    },
+    {
+      "uid": "261399",
+      "name": "潘多拉Pikiyo",
+      "profile_url": "https://space.bilibili.com/261399",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:26:05.449000+08:00"
+    },
+    {
+      "uid": "11247975",
+      "name": "夜之城传奇",
+      "profile_url": "https://space.bilibili.com/11247975",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:26:38.710000+08:00"
+    },
+    {
+      "uid": "491388799",
+      "name": "浪言のXY",
+      "profile_url": "https://space.bilibili.com/491388799",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:27:09.878000+08:00"
+    },
+    {
+      "uid": "490560322",
+      "name": "回凌",
+      "profile_url": "https://space.bilibili.com/490560322",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:27:45.784000+08:00"
+    },
+    {
+      "uid": "197448079",
+      "name": "老喵海子",
+      "profile_url": "https://space.bilibili.com/197448079",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:29:53.549000+08:00"
+    },
+    {
+      "uid": "1772434",
+      "name": "暮思橙月",
+      "profile_url": "https://space.bilibili.com/1772434",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:30:29.845000+08:00"
+    },
+    {
+      "uid": "402449260",
+      "name": "极风SK",
+      "profile_url": "https://space.bilibili.com/402449260",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:31:19.479000+08:00"
+    },
+    {
+      "uid": "295977450",
+      "name": "可乐城堡奇遇记",
+      "profile_url": "https://space.bilibili.com/295977450",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:31:50.763000+08:00"
+    },
+    {
+      "uid": "435636052",
+      "name": "亿丁点丶",
+      "profile_url": "https://space.bilibili.com/435636052",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:32:28.825000+08:00"
+    },
+    {
+      "uid": "291012141",
+      "name": "Huge-Gigantacus",
+      "profile_url": "https://space.bilibili.com/291012141",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:33:08.216000+08:00"
+    },
+    {
+      "uid": "3707011864725570",
+      "name": "却坐",
+      "profile_url": "https://space.bilibili.com/3707011864725570",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:33:43.505000+08:00"
+    },
+    {
+      "uid": "1384779634",
+      "name": "Ling-NAI",
+      "profile_url": "https://space.bilibili.com/1384779634",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:34:15.362000+08:00"
+    },
+    {
+      "uid": "549196618",
+      "name": "维吉尔游戏解说",
+      "profile_url": "https://space.bilibili.com/549196618",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:34:56.932000+08:00"
+    },
+    {
+      "uid": "1735661914",
+      "name": "一个1145先辈",
+      "profile_url": "https://space.bilibili.com/1735661914",
+      "status": "sent",
+      "sent_at": "2026-12-17T06:36:28.743000+08:00"
+    }
+  ],
+  "youtube": [],
+  "time_note": "北京时间；时间取实际发送调用证据。送达不表示已读或同意试玩。"
+}
