@@ -1,0 +1,25 @@
+[v1.1.6 Update] Supply Box Fix, Smoother Battles and Menus
+发布日期：2026-12-26 16:39（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=english
+
+Hello, Fortress Lords! This update focuses on fixes and smoother performance.
+[h3]Steam Supply Boxes[/h3]
+[list]
+[*]Fixed an unfinished box opening blocking every later attempt with "stopped at 0 opened". Opening again now completes the earlier one first, then carries on with the rest.
+[*]Opening boxes no longer fails right away when the connection is unstable.
+[*]When a box really cannot be opened, the game now tells you why.
+[*]Opening many boxes at once is smoother.
+[/list]
+[h3]Smoother Battles and Menus[/h3]
+[list]
+[*]Fewer hitches when battles start, when scenes change, when enemies fall, and when Signatures are used.
+[*]The Formation page no longer stutters after you swap members, move them, or change gear. While the opening forecast is being calculated, light ink bars are shown in its place.
+[*]Taking on the Trial Tower, a boss, or an Era Trial during Auto Battle no longer freezes the screen.
+[*]Stopping Auto Battle responds faster.
+[/list]
+[h3]Other Fixes[/h3]
+[list]
+[*]Fixed a very rare crash when several Nightmare battles were being calculated at the same time.
+[*]Returning to the Academy from an Era Trial now takes you back to the page you were on.
+[*]When stacked damage reduction goes over the cap, the description now shows the value that actually applies.
+[/list]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
@@ -24290,6 +24290,86 @@
       ],
       "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
       "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
+    },
+    {
+      "id": "steam-430820323235990306",
+      "title": "【v1.1.6 更新】修正开箱卡在 0 箱、战斗与切页更顺",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "date": "2026-12-26",
+      "dateBasis": "发布日期",
+      "publishedAt": "2026-12-26 16:39",
+      "summary": "各位要塞主好。这次更新以修正问题和减少卡顿为主。",
+      "highlights": [
+        "修正 Steam 补给箱开箱卡住，改善战斗和编队切页的流畅度，并修复几处显示与崩溃问题"
+      ],
+      "announcementNumber": 44,
+      "status": "已发布 · 五语",
+      "body": "各位要塞主好。这次更新以修正问题和减少卡顿为主。\nSteam 补给箱\n\n• 修正上一次开箱没有收尾时，之后会一直显示「开了 0 箱就停了」的问题。现在再按一次开箱，会先完成上一次的，再继续开其他箱子。\n• 连接不稳时，开箱不再直接失败。\n• 真的开不了时，会说明原因。\n• 一次开很多箱时更顺。\n\n更顺的战斗与界面\n\n• 开战、换场、击倒敌人和施放招牌技时的停顿减少。\n• 编队页换人、换位、换装后不再顿一下；开场预估还在计算时，会先显示淡墨条。\n• 自动连战期间挑战试炼塔、首领或纪元试炼，画面不再卡住。\n• 按停止连战的反应更快。\n\n其他修正\n\n• 修正恶梦关同时进行多场战斗计算时，极少数情况可能闪退的问题。\n• 从纪元试炼返回学院时，会回到原本那一页。\n• 减伤叠加超过上限时，说明改为显示实际生效的数值。",
+      "translations": {
+        "schinese": {
+          "title": "【v1.1.6 更新】修正开箱卡在 0 箱、战斗与切页更顺",
+          "body": "各位要塞主好。这次更新以修正问题和减少卡顿为主。\nSteam 补给箱\n\n• 修正上一次开箱没有收尾时，之后会一直显示「开了 0 箱就停了」的问题。现在再按一次开箱，会先完成上一次的，再继续开其他箱子。\n• 连接不稳时，开箱不再直接失败。\n• 真的开不了时，会说明原因。\n• 一次开很多箱时更顺。\n\n更顺的战斗与界面\n\n• 开战、换场、击倒敌人和施放招牌技时的停顿减少。\n• 编队页换人、换位、换装后不再顿一下；开场预估还在计算时，会先显示淡墨条。\n• 自动连战期间挑战试炼塔、首领或纪元试炼，画面不再卡住。\n• 按停止连战的反应更快。\n\n其他修正\n\n• 修正恶梦关同时进行多场战斗计算时，极少数情况可能闪退的问题。\n• 从纪元试炼返回学院时，会回到原本那一页。\n• 减伤叠加超过上限时，说明改为显示实际生效的数值。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=schinese"
+        },
+        "tchinese": {
+          "title": "【v1.1.6 更新】修正開箱卡在 0 箱、戰鬥與切頁更順",
+          "body": "各位要塞主好。這次更新以修正問題和減少卡頓為主。\nSteam 補給箱\n\n• 修正上一次開箱沒有收尾時，之後會一直顯示「開了 0 箱就停了」的問題。現在再按一次開箱，會先完成上一次的，再繼續開其他箱子。\n• 連線不穩時，開箱不再直接失敗。\n• 真的開不了時，會說明原因。\n• 一次開很多箱時更順。\n\n更順的戰鬥與介面\n\n• 開戰、換場、擊倒敵人和施放招牌技時的停頓減少。\n• 編隊頁換人、換位、換裝後不再頓一下；開場預估還在計算時，會先顯示淡墨條。\n• 自動連戰期間挑戰試煉塔、首領或紀元試煉，畫面不再卡住。\n• 按停止連戰的反應更快。\n\n其他修正\n\n• 修正惡夢關同時進行多場戰鬥計算時，極少數情況可能閃退的問題。\n• 從紀元試煉返回學院時，會回到原本那一頁。\n• 減傷疊加超過上限時，說明改為顯示實際生效的數值。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=tchinese"
+        },
+        "english": {
+          "title": "[v1.1.6 Update] Supply Box Fix, Smoother Battles and Menus",
+          "body": "Hello, Fortress Lords! This update focuses on fixes and smoother performance.\nSteam Supply Boxes\n\n• Fixed an unfinished box opening blocking every later attempt with \"stopped at 0 opened\". Opening again now completes the earlier one first, then carries on with the rest.\n• Opening boxes no longer fails right away when the connection is unstable.\n• When a box really cannot be opened, the game now tells you why.\n• Opening many boxes at once is smoother.\n\nSmoother Battles and Menus\n\n• Fewer hitches when battles start, when scenes change, when enemies fall, and when Signatures are used.\n• The Formation page no longer stutters after you swap members, move them, or change gear. While the opening forecast is being calculated, light ink bars are shown in its place.\n• Taking on the Trial Tower, a boss, or an Era Trial during Auto Battle no longer freezes the screen.\n• Stopping Auto Battle responds faster.\n\nOther Fixes\n\n• Fixed a very rare crash when several Nightmare battles were being calculated at the same time.\n• Returning to the Academy from an Era Trial now takes you back to the page you were on.\n• When stacked damage reduction goes over the cap, the description now shows the value that actually applies.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=english"
+        },
+        "japanese": {
+          "title": "【v1.1.6 アップデート】箱が 1 つも開かない不具合を修正、戦闘と画面切り替えを軽量化",
+          "body": "要塞主の皆さま、こんにちは。今回は不具合の修正と動作の改善が中心です。\nSteam 補給箱\n\n• 前回の開封が完了しないまま残っていると、その後ずっと「0 箱で停止」と表示される不具合を修正しました。もう一度開封すると、前回の分を先に済ませてから残りの箱を開けます。\n• 接続が不安定なときも、すぐに失敗しなくなりました。\n• どうしても開けられないときは、理由を表示します。\n• まとめて開けるときの動作を軽くしました。\n\n戦闘と画面の動作改善\n\n• 戦闘開始、場面の切り替え、敵を倒した瞬間、看板技の発動時の引っかかりを減らしました。\n• 編成ページで入れ替え、移動、装備変更をした後に止まらなくなりました。開幕の予測を計算している間は、薄い墨の線を表示します。\n• 自動連戦中に試練の塔、ボス、紀元の試練へ挑戦しても、画面が止まらなくなりました。\n• 連戦の停止ボタンの反応が速くなりました。\n\nその他の修正\n\n• ナイトメア層で複数の戦闘を同時に計算しているとき、ごくまれに強制終了することがある不具合を修正しました。\n• 紀元の試練から学院に戻ると、元のページに戻るようになりました。\n• 被ダメージ軽減の合計が上限を超えたとき、実際に適用される数値を表示するようにしました。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=japanese"
+        },
+        "korean": {
+          "title": "【v1.1.6 업데이트】상자가 하나도 열리지 않던 문제 수정, 전투와 화면 전환 개선",
+          "body": "요새주 여러분, 안녕하세요. 이번 업데이트는 문제 수정과 끊김 개선이 중심입니다.\nSteam 보급 상자\n\n• 이전 상자 열기가 마무리되지 않으면 이후 계속 \"0개에서 멈춤\"으로 표시되던 문제를 수정했습니다. 다시 열기를 누르면 이전 분량을 먼저 끝낸 뒤 나머지 상자를 엽니다.\n• 연결이 불안정할 때도 바로 실패하지 않습니다.\n• 정말 열 수 없을 때는 이유를 알려 줍니다.\n• 한 번에 많이 열 때 더 매끄러워졌습니다.\n\n더 매끄러운 전투와 화면\n\n• 전투 시작, 장면 전환, 적 처치, 대표 스킬 사용 시의 끊김을 줄였습니다.\n• 편성 페이지에서 교체, 이동, 장비 변경 후 멈칫하지 않습니다. 개막 예측을 계산하는 동안에는 옅은 먹선을 먼저 보여 줍니다.\n• 자동 연전 중 시련의 탑, 보스, 시대 시련에 도전해도 화면이 멈추지 않습니다.\n• 연전 중지 버튼의 반응이 빨라졌습니다.\n\n기타 수정\n\n• 악몽 단계에서 여러 전투를 동시에 계산할 때 아주 드물게 강제 종료될 수 있던 문제를 수정했습니다.\n• 시대 시련에서 학원으로 돌아오면 원래 보던 페이지로 돌아갑니다.\n• 피해 감소 합계가 상한을 넘으면 실제로 적용되는 수치를 표시합니다.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=koreana"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文公告原文.txt",
+          "url": "assets/21532953e225.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文公告原文.txt",
+          "url": "assets/e2502f4d0ee5.txt",
+          "type": "text"
+        },
+        {
+          "name": "English公告原文.txt",
+          "url": "assets/db17cbaaabab.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語公告原文.txt",
+          "url": "assets/03a4305960a1.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어公告原文.txt",
+          "url": "assets/b454609975ef.txt",
+          "type": "text"
+        }
+      ],
+      "source": "https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=schinese",
+      "links": [
+        {
+          "platform": "Steam 公告原文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235990306?l=schinese",
+          "date": "2026-12-26",
+          "status": "已发布"
+        }
+      ],
+      "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。上方内容要点为归档摘要。"
     },
     {
       "id": "steam-430820323235988822",
