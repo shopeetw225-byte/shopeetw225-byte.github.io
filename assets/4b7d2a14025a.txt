@@ -1,0 +1,91 @@
+[From the Developer] 2.0: I Want Your Heroes to Be More Worth Training
+发布日期：2026-12-27 13:53（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/430820323235990402?l=english
+
+Hi shareholders, I'm Juanmao.
+
+It's been almost a month since launch. Thanks for sticking with it this far. Last time I said I'd make the Nightmare tier, the Deputy system, the Trial Tower and the Arena, and they're all in the game now. As for gems, gear refining, synergy skills and separate growth for the protagonist, I'm still thinking those over, so no promises on them this time.
+
+This post is about where 2.0 is headed. It's a bit long, so feel free to just read the parts you're interested in.
+
+[h2][color=yellow]First, the most pressing thing: the stutter[/color][/h2]
+A lot of you have said the game gets choppier the longer you leave it idling. I've seen all of it. v1.1.6, which just went out, was a first round of fixes, and it's not enough. Fixing this comes ahead of everything new in 2.0. [b]I'll get the stutter sorted out first, and only then put out the rest.[/b] The game's core code is being rewritten to run faster, and that work has already started. For a while you may not be able to tell what I'm busy with, so I'm giving you a heads-up.
+
+Next, I have two problems to own up to.
+
+First, there are so many heroes that it's hard to choose. You open the roster, and every step takes forever to think through: who to train first, who to field, who gets the gear. There'll still be new heroes later on, but in 2.0 I want to work on the ones you already have first and make them fun to play.
+
+Second, a lot of heroes go straight to the bench once you get them. It's always the same few who make the team. Everyone else gets to be a deputy or run Commissions at most, and when it's time to really fight, there's no spot for them. I've also been told that some heroes play too much alike. That one's on me. With this many heroes, I can't fix them all in one go, so I'm starting with star upgrades.
+
+So there are four things I want to do in 2.0: [b]hero star upgrades, more useful gear, clearer hero picks, and a new mode called Lane Defense.[/b] I'm still trying all of these out, and what's in them may change.
+
+[h2][color=yellow]1. Hero star upgrades[/color][/h2]
+5-star heroes you get in the game will be able to reach 6 stars, and Steam-exclusive 6-star heroes will be able to reach 7.
+
+What I want is that once you've trained a hero far enough, they really do fight differently than before, not just with bigger numbers. After a star upgrade, a hero's ultimate gets a new follow-up move, and the hero gets a new skin too. The follow-up won't necessarily come with every ultimate. I'm still tuning how often it happens.
+
+Take Oathbreaker Marquis, for example. Right now, his ultimate guards your front two ranks against physical damage and puts a shield on himself. In the version I'm testing, he then goes on to shield whichever ally is hurt the worst as well. (He's just the one I'm testing with. It doesn't mean the list of heroes is settled.)
+
+[list]
+[*]How do you upgrade? By hunting loot. Get the hero Awakened, and collect the full number of shares for the one Legendary Single assigned to their class. Once you've done both, you can upgrade, and it doesn't matter which you finish first. Each one that drops counts as one share, duplicates included.
+[*]What about the ones you've already found? They won't go to waste. You'll get some progress credited for them up front. The gear itself stays as it is, and it won't be taken away.
+[*]Do you have to pull for it? Not for the star upgrade part. You don't have to trade in duplicate heroes either. The progress comes from hunting loot. Steam-exclusive heroes still come from Supply Boxes or the Steam Market, and that hasn't changed. Even without them, you can still upgrade your in-game 5-star heroes just the same.
+[*]Who goes first? It'll open up in batches. For the first batch I'll pick one or two heroes from each class, and the in-game ones and the Steam ones will open together. 2- to 4-star heroes still can't be upgraded this time around. Sorry about that. I'll announce the list once it's settled.
+[/list]
+
+[h2][color=yellow]2. Gear: finding loot should give you something to do[/color][/h2]
+When you come back after idling all night, I want you to see what dropped and actually stop to look, not clear it all out with one click.
+
+[list]
+[*]Duplicates are useful too. Duplicate Legendary Singles go toward Grade Up, and the ones assigned to a class will also count toward hero star upgrades. The two are counted separately.
+[*]The Trial Tower will get Legendary Singles that are truly its own. Quite a few of the ones you get in the tower now also drop in the main campaign, and I didn't make that clear before. The 2.0 ones will only drop in the tower.
+[*]These tower pieces will be picky about who wears them. Give one to the right hero and you'll really feel it. Give it to the wrong one and it's just okay. When one drops, it should make you think for a second: who should get this?
+[/list]
+
+Here's the kind of thing I'm testing now: a weapon that gets in one more hit after a basic attack, for heroes who use basic attacks a lot, and an Amulet that passes whatever a Healer overheals on to the next wounded ally. I'm still trying these effects out, and if one doesn't work, I won't put it in.
+
+[h2][color=yellow]3. Clearer hero picks[/color][/h2]
+[list]
+[*]Right now, when you click an empty cell on the board, the whole roster opens up and you have to find someone yourself. Later on, the game will suggest three heroes first, each with a one-line reason, like "covers the healing you're missing." If you'd rather pick for yourself, you can expand it and see everyone.
+[*]The roster will be split up: the ones you field a lot, the ones worth training, and the ones to set aside for now.
+[*]When you find loot, the game currently only tells you whose Power would go up the most from wearing it. Later on, it'll also tell you whose playstyle can really make use of it.
+[*]One-click Auto Formation will also take star upgrades and the new gear into account. Right now it only tells you how many heroes are in front and how many are healers. Later on, it'll say why it picked each one.
+[/list]
+
+[h2][color=yellow]4. A new mode: Lane Defense[/color][/h2]
+This is the one I most want to talk about.
+
+Enemies will split up into several lanes and march on your Fortress, wave after wave. Each lane here is a whole battlefield, not one of the lanes on the usual board. So you're not sending out one team. You're sending [b]several teams, each guarding one lane[/b], and every team has its own 4×4 grid, which you arrange the same way you do in Formation now.
+
+Here's an example. This time there are three lanes: the ones on the left are fast, the ones in the middle are really tanky, and there's a boss on the right.
+
+[list]
+[*][b]Before the fight[/b], you can see what's coming down all three lanes. Which team guards which lane, and where each hero stands, is up to you.
+[*][b]Once it starts[/b], it's fully automatic, and you can just watch. The enemies move forward step by step, and your heroes have to take them out before they reach the end.
+[*][b]If the left team clears its lane first[/b], it runs over to help the middle.
+[*][b]If the right doesn't hold[/b] and enemies reach the end, the right lane falls, and all the enemies that are left crowd into the middle.
+[*][b]The battle only ends when all three lanes have fallen.[/b] Afterward, it'll tell you which team couldn't hold and on which wave, so you'll know what to shore up next time.
+[/list]
+
+Since you'll need several teams at once, there'll be a place for the heroes on your bench. Will the ones you haven't trained much fall over at the first touch? That's the first thing I'll check once it's built.
+
+You can leave it idling, same as usual. Set up your teams, let them hold on their own, and come back to see which wave they made it to. You don't have to show up every day, and you don't have to race the clock. I haven't figured out the rewards yet, so I'm not going to say anything I'm not sure of.
+
+Honestly, I've only just started on a small prototype of Lane Defense. I'll play it myself first. The rules may change, and if it isn't fun, it's not going in. (If you want to yell at me, you can start now 0.0)
+
+[h2][color=yellow]A few things I want to make clear[/color][/h2]
+[list]
+[*]You won't lose your progress. 2.0 is an update to this game, and you'll keep your progress, your heroes and your gear.
+[*]Every hero you have stays with you. I won't delete them or take them back. The ones who haven't had their turn at star upgrades yet can still be fielded and can still be deputies.
+[*]None of these 2.0 additions will add daily quests. Just leave the game idling. You don't need to check in every day.
+[*]When is it coming out? Not decided yet. I don't want to give you a date now and then have to say sorry later. (Please don't rush me yet 233333)
+[/list]
+
+[h2][color=yellow]Questions or problems? Tell me directly[/color][/h2]
+You can post in the QQ group, on Discord or in the Steam Discussions. You'll find the QQ group and Discord on the game's title screen. There'll be an AI dedicated to sorting through these messages for me, so I don't miss anything.
+
+I really do want to make this a good game. If it stutters somewhere, if it gets dull somewhere, if something doesn't make sense, just say so.
+
+Star upgrades, gear, hero picks, Lane Defense: which one do you most want to see first? And which heroes would you send into Lane Defense? Tell me in the comments.
+
+— Juanmao
