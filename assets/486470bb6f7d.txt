@@ -1,0 +1,39 @@
+[v1.1.7 Update] Locked Supply Boxes, Gear and Hero Changes, Smoother Market
+发布日期：2026-12-30 11:46（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=english
+
+Hello, Fortress Lords! This update tackles the issues you reported most, along with changes to a number of gear pieces and heroes.
+[h3]Steam Supply Boxes[/h3]
+[list]
+[*]A locked stack no longer stops you from opening your other boxes.
+[*]After you restart the game, a locked stack first tries opening 1 box. If that works, the stack unlocks, and opening again carries on with the rest.
+[*]If a box is used but nothing arrives, the game now tells you why right away.
+[/list]
+[h3]Gear[/h3]
+[list]
+[*]Auto Salvage and bulk salvage now keep class-set gear for the heroes in your team. The hero page shows how many pieces you have and can take you straight to crafting.
+[*]At Grade 6, Blackshield Requiem Helm, Mirrormoon Mantle, and Red-Iron Edict Blade now work together with the Signatures of allies in the same row.
+[*]Reworked the 4-piece effects of six sets and adjusted a number of Legendary pieces.
+[*]Adjusted the 10th-seal bonuses on Steam gear so that each set has a clearer role.
+[*]Rewrote the descriptions of many Legendary pieces. Long descriptions in the Codex are no longer cut off.
+[/list]
+[h3]Heroes[/h3]
+[list]
+[*]Once awakened, Ember Oracle strengthens the damage over time dealt by allies in the same row.
+[*]Bloodpact Steward now links enemies in the front two ranks and also slows enemies at the start of battle.
+[*]Peakbearer, Bonepipe Shaman-Lord, Colossus Warden-Lord, and Stained-Glass Saintess have also been adjusted.
+[/list]
+[h3]Formation and Arena[/h3]
+[list]
+[*]Pressing "Undo" after Auto Formation now brings your deputies back too, and you are told when a deputy is removed.
+[*]Hero cards you don't have enough cost for are dimmed and show the reason.
+[*]When the Arena rejects a team, it now tells you what kind of mismatch caused it.
+[*]If you have points but ranks have not been published yet, you will see "Rank pending".
+[/list]
+[h3]Smoother and Clearer[/h3]
+[list]
+[*]The Steam Market page, the Academy page, and language switching are smoother.
+[*]When you are short of tokens for a seal, the game tells you where to get them and can take you straight to the ones you can farm.
+[*]The pity page and the overflow price of trade goods now state when counting starts and when it resets.
+[*]"Climb" no longer switches back to parking right after you press it in the Trial Tower's own window.
+[/list]

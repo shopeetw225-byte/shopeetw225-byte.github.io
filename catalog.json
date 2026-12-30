@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "hero": "assets/07851087f62e.jpg",
   "items": [
     {
@@ -24290,6 +24290,86 @@
       ],
       "source": "视频制作/其他/宣传PV/成片/待挑选/宣传PV_详情页全补_市场换de87实录_74秒.mp4",
       "sourceSha256": "2e80554fb0e4aa43ae50788ed411c574c7e7374d1a3acd125ebde62f55015125"
+    },
+    {
+      "id": "steam-430820323235991210",
+      "title": "【v1.1.7 更新】补给箱被锁住有解、装备与英雄调整、市场页更顺",
+      "category": "Steam 公告",
+      "group": "已发布公告",
+      "date": "2026-12-30",
+      "dateBasis": "发布日期",
+      "publishedAt": "2026-12-30 11:46",
+      "summary": "各位要塞主好。这次先处理大家反馈最多的问题，也调整了一批装备和英雄。",
+      "highlights": [
+        "处理补给箱锁住的问题，调整装备与英雄效果，优化编队、竞技场和市场提示"
+      ],
+      "announcementNumber": 46,
+      "status": "已发布 · 五语",
+      "body": "各位要塞主好。这次先处理大家反馈最多的问题，也调整了一批装备和英雄。\nSteam 补给箱\n\n• 有一叠箱子被锁住时，不再挡住其他箱子。\n• 被锁住的那叠，重开游戏后会先试开 1 箱。开成功就解锁，再按一次就能继续整批开。\n• 扣了箱子却没拿到东西时，当下就会说明原因。\n\n装备\n\n• 自动分解和一键分解会替出战英雄留下职业套。英雄页会显示凑到几件，也能直接前往打造。\n• 玄盾镇魂盔、镜月披肩、赤铁军令剑升到六品后，会和同排队友的招牌技联动。\n• 重做六套套装的四件效果，并调整多件传说散件。\n• 调整 Steam 装备第 10 印的加成，让各套定位更清楚。\n• 改写多件传说散件的说明，图鉴里的长说明不再被切掉。\n\n英雄\n\n• 余烬卜圣觉醒后，会强化同排队友造成的持续伤害。\n• 血契执事改为连接前两排的敌人，开场还会让敌人减速。\n• 负岳刀仙、骨笛巫尊、巨像镇守、琉璃圣姬也有调整。\n\n编队与竞技场\n\n• 推荐上阵后按「退回」，副将会一起回来；副将被卸下时会提示。\n• 费用不够的英雄卡会变暗并说明原因。\n• 竞技场退回队伍时，会说明是哪一类不符。\n• 有积分但名次还没公布时，显示「名次待公布」。\n\n更顺、更清楚\n\n• Steam 市场页、学院页和切换语言更顺。\n• 盖印缺信物时会说明去哪里刷，刷得到的可以直接前往。\n• 保底页和交易货的超额价，写明什么时候开始累计、什么时候恢复。\n• 在试炼塔独立窗口刚按下的「自动推关」，不会再被改回驻层。",
+      "translations": {
+        "schinese": {
+          "title": "【v1.1.7 更新】补给箱被锁住有解、装备与英雄调整、市场页更顺",
+          "body": "各位要塞主好。这次先处理大家反馈最多的问题，也调整了一批装备和英雄。\nSteam 补给箱\n\n• 有一叠箱子被锁住时，不再挡住其他箱子。\n• 被锁住的那叠，重开游戏后会先试开 1 箱。开成功就解锁，再按一次就能继续整批开。\n• 扣了箱子却没拿到东西时，当下就会说明原因。\n\n装备\n\n• 自动分解和一键分解会替出战英雄留下职业套。英雄页会显示凑到几件，也能直接前往打造。\n• 玄盾镇魂盔、镜月披肩、赤铁军令剑升到六品后，会和同排队友的招牌技联动。\n• 重做六套套装的四件效果，并调整多件传说散件。\n• 调整 Steam 装备第 10 印的加成，让各套定位更清楚。\n• 改写多件传说散件的说明，图鉴里的长说明不再被切掉。\n\n英雄\n\n• 余烬卜圣觉醒后，会强化同排队友造成的持续伤害。\n• 血契执事改为连接前两排的敌人，开场还会让敌人减速。\n• 负岳刀仙、骨笛巫尊、巨像镇守、琉璃圣姬也有调整。\n\n编队与竞技场\n\n• 推荐上阵后按「退回」，副将会一起回来；副将被卸下时会提示。\n• 费用不够的英雄卡会变暗并说明原因。\n• 竞技场退回队伍时，会说明是哪一类不符。\n• 有积分但名次还没公布时，显示「名次待公布」。\n\n更顺、更清楚\n\n• Steam 市场页、学院页和切换语言更顺。\n• 盖印缺信物时会说明去哪里刷，刷得到的可以直接前往。\n• 保底页和交易货的超额价，写明什么时候开始累计、什么时候恢复。\n• 在试炼塔独立窗口刚按下的「自动推关」，不会再被改回驻层。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=schinese"
+        },
+        "tchinese": {
+          "title": "【v1.1.7 更新】補給箱被鎖住有解、裝備與英雄調整、市場頁更順",
+          "body": "各位要塞主好。這次先處理大家回報最多的問題，也調整了一批裝備和英雄。\nSteam 補給箱\n\n• 有一疊箱子被鎖住時，不再擋住其他箱子。\n• 被鎖住的那疊，重開遊戲後會先試開 1 箱。開成功就解鎖，再按一次就能繼續整批開。\n• 扣了箱子卻沒拿到東西時，當下就會說明原因。\n\n裝備\n\n• 自動分解和一鍵分解會替出戰英雄留下職業套。英雄頁會顯示湊到幾件，也能直接前往打造。\n• 玄盾鎮魂盔、鏡月披肩、赤鐵軍令劍升到六品後，會和同排隊友的招牌技連動。\n• 重做六套套裝的四件效果，並調整多件傳說散件。\n• 調整 Steam 裝備第 10 印的加成，讓各套定位更清楚。\n• 改寫多件傳說散件的說明，圖鑑裡的長說明不再被切掉。\n\n英雄\n\n• 餘燼卜聖覺醒後，會強化同排隊友造成的持續傷害。\n• 血契執事改為連結前兩排的敵人，開場還會讓敵人減速。\n• 負嶽刀仙、骨笛巫尊、巨像鎮守、琉璃聖姬也有調整。\n\n編隊與競技場\n\n• 推薦上陣後按「退回」，副將會一起回來；副將被卸下時會提示。\n• 費用不夠的英雄卡會變暗並說明原因。\n• 競技場退回隊伍時，會說明是哪一類不符。\n• 有積分但名次還沒公布時，顯示「名次待公布」。\n\n更順、更清楚\n\n• Steam 市場頁、學院頁和切換語言更順。\n• 蓋印缺信物時會說明去哪裡刷，刷得到的可以直接前往。\n• 保底頁和交易貨的超額價，寫明什麼時候開始累計、什麼時候恢復。\n• 在試煉塔獨立視窗剛按下的「自動推關」，不會再被改回駐層。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=tchinese"
+        },
+        "english": {
+          "title": "[v1.1.7 Update] Locked Supply Boxes, Gear and Hero Changes, Smoother Market",
+          "body": "Hello, Fortress Lords! This update tackles the issues you reported most, along with changes to a number of gear pieces and heroes.\nSteam Supply Boxes\n\n• A locked stack no longer stops you from opening your other boxes.\n• After you restart the game, a locked stack first tries opening 1 box. If that works, the stack unlocks, and opening again carries on with the rest.\n• If a box is used but nothing arrives, the game now tells you why right away.\n\nGear\n\n• Auto Salvage and bulk salvage now keep class-set gear for the heroes in your team. The hero page shows how many pieces you have and can take you straight to crafting.\n• At Grade 6, Blackshield Requiem Helm, Mirrormoon Mantle, and Red-Iron Edict Blade now work together with the Signatures of allies in the same row.\n• Reworked the 4-piece effects of six sets and adjusted a number of Legendary pieces.\n• Adjusted the 10th-seal bonuses on Steam gear so that each set has a clearer role.\n• Rewrote the descriptions of many Legendary pieces. Long descriptions in the Codex are no longer cut off.\n\nHeroes\n\n• Once awakened, Ember Oracle strengthens the damage over time dealt by allies in the same row.\n• Bloodpact Steward now links enemies in the front two ranks and also slows enemies at the start of battle.\n• Peakbearer, Bonepipe Shaman-Lord, Colossus Warden-Lord, and Stained-Glass Saintess have also been adjusted.\n\nFormation and Arena\n\n• Pressing \"Undo\" after Auto Formation now brings your deputies back too, and you are told when a deputy is removed.\n• Hero cards you don't have enough cost for are dimmed and show the reason.\n• When the Arena rejects a team, it now tells you what kind of mismatch caused it.\n• If you have points but ranks have not been published yet, you will see \"Rank pending\".\n\nSmoother and Clearer\n\n• The Steam Market page, the Academy page, and language switching are smoother.\n• When you are short of tokens for a seal, the game tells you where to get them and can take you straight to the ones you can farm.\n• The pity page and the overflow price of trade goods now state when counting starts and when it resets.\n• \"Climb\" no longer switches back to parking right after you press it in the Trial Tower's own window.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=english"
+        },
+        "japanese": {
+          "title": "【v1.1.7 アップデート】ロックされた補給箱の解除、装備と英雄の調整、市場ページの軽量化",
+          "body": "要塞主の皆さま、こんにちは。今回は、ご報告の多かった問題への対応を優先し、あわせて一部の装備と英雄を調整しました。\nSteam 補給箱\n\n• ロックされたスタックがあっても、ほかの箱を開けられるようになりました。\n• ロックされたスタックは、ゲームを再起動すると、まず 1 箱だけ試しに開けます。成功するとロックが解除され、もう一度押すとまとめて開けられます。\n• 箱が消費されたのに中身が届かなかったときは、その場で理由を表示します。\n\n装備\n\n• 自動分解と一括分解で、出撃中の英雄が使う職業セットを残すようになりました。英雄ページでは何点そろったかを確認でき、そのまま鍛造へ移動できます。\n• 玄盾の鎮魂兜、鏡月の肩掛け、赤鉄の軍令剣は、品質 6 になると同列の味方の看板技と連動します。\n• 6 種類のセットの 4 セット効果を作り直し、複数の伝説単品を調整しました。\n• Steam 装備の 10 個目の印のボーナスを調整し、各セットの役割をわかりやすくしました。\n• 複数の伝説単品の説明を書き直しました。図鑑の長い説明が途中で切れることもなくなりました。\n\n英雄\n\n• 余燼の卜聖は、覚醒すると同列の味方が与える継続ダメージを強化します。\n• 血契の執事は、敵の前方 2 列をつなぐようになり、開幕時に敵の速度も下げます。\n• 負岳の刀仙、骨笛の巫尊、巨像の鎮守、瑠璃の聖姫も調整しました。\n\n編成と闘技場\n\n• おすすめ編成のあとに「戻す」を押すと、副将も元に戻ります。副将が外れたときはお知らせします。\n• コストが足りない英雄カードは暗く表示し、理由も示します。\n• 闘技場で編成が差し戻されたとき、どの種類の条件に合わなかったかを表示します。\n• ポイントがあっても順位がまだ公開されていないときは、「順位は公開待ち」と表示します。\n\nより軽く、よりわかりやすく\n\n• Steam マーケットのページ、学院のページ、言語の切り替えが軽くなりました。\n• 押印に必要な証が足りないとき、入手場所を表示します。周回で入手できるものは、そのまま移動できます。\n• 天井のページと交易品の超過価格に、いつから数え始め、いつ元に戻るかを明記しました。\n• 試練の塔の独立ウィンドウで「自動登頂」を押した直後に、駐留へ戻されることがなくなりました。",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=japanese"
+        },
+        "korean": {
+          "title": "【v1.1.7 업데이트】잠긴 보급 상자 해결, 장비와 영웅 조정, 장터 페이지 개선",
+          "body": "요새주 여러분, 안녕하세요. 이번에는 가장 많이 제보해 주신 문제를 먼저 해결하고, 일부 장비와 영웅도 조정했습니다.\nSteam 보급 상자\n\n• 잠긴 상자 묶음이 있어도 다른 상자를 열 수 있습니다.\n• 잠긴 묶음은 게임을 다시 시작하면 먼저 1개만 시험 삼아 엽니다. 성공하면 잠금이 풀리고, 한 번 더 누르면 나머지를 한꺼번에 열 수 있습니다.\n• 상자가 소모됐는데 아이템을 받지 못했을 때는 그 자리에서 이유를 알려 줍니다.\n\n장비\n\n• 자동 분해와 일괄 분해가 출전 영웅이 쓸 직업 세트를 남겨 둡니다. 영웅 페이지에서 몇 개를 모았는지 확인하고 바로 제작하러 갈 수도 있습니다.\n• 흑방패 진혼 투구, 거울달 숄, 적철 군령검은 6품이 되면 같은 열 아군의 대표 스킬과 연동됩니다.\n• 세트 6종의 4세트 효과를 새로 만들고, 여러 전설 단품을 조정했습니다.\n• Steam 장비의 10번째 날인 보너스를 조정해 세트마다 역할이 더 뚜렷해졌습니다.\n• 여러 전설 단품의 설명을 다시 썼으며, 도감의 긴 설명이 더는 잘리지 않습니다.\n\n영웅\n\n• 잔불의 대점술사는 각성하면 같은 열 아군이 주는 지속 피해를 강화합니다.\n• 피의 계약 집사는 이제 적 전방 2열을 연결하고, 전투 시작 시 적의 속도도 낮춥니다.\n• 산을 진 검선, 뼈피리 대무당, 거상 수호군주, 유리빛 성녀도 조정했습니다.\n\n편성과 투기장\n\n• 추천 출전 후 \"되돌리기\"를 누르면 부장도 함께 돌아옵니다. 부장이 해제되면 알려 줍니다.\n• 코스트가 부족한 영웅 카드는 어둡게 표시되고 이유도 함께 나옵니다.\n• 투기장에서 편성이 반려되면 어떤 종류의 조건이 맞지 않는지 알려 줍니다.\n• 점수는 있지만 순위가 아직 공개되지 않았을 때는 \"순위 공개 대기\"로 표시합니다.\n\n더 매끄럽고 더 알기 쉽게\n\n• Steam 장터 페이지, 학원 페이지, 언어 전환이 더 매끄러워졌습니다.\n• 날인에 필요한 증표가 부족하면 어디서 얻는지 알려 주고, 반복 전투로 얻을 수 있는 것은 바로 이동할 수 있습니다.\n• 천장 페이지와 교역품 초과 가격에 언제부터 누적되고 언제 원래대로 돌아오는지 표시합니다.\n• 시련의 탑 독립 창에서 \"자동 등반\"을 누른 직후 주둔으로 되돌아가던 문제를 수정했습니다.",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=koreana"
+        }
+      },
+      "files": [
+        {
+          "name": "简体中文公告原文.txt",
+          "url": "assets/5fb9e37946f4.txt",
+          "type": "text"
+        },
+        {
+          "name": "繁體中文公告原文.txt",
+          "url": "assets/044262277828.txt",
+          "type": "text"
+        },
+        {
+          "name": "English公告原文.txt",
+          "url": "assets/486470bb6f7d.txt",
+          "type": "text"
+        },
+        {
+          "name": "日本語公告原文.txt",
+          "url": "assets/34a99dcd2e31.txt",
+          "type": "text"
+        },
+        {
+          "name": "한국어公告原文.txt",
+          "url": "assets/32da9927ff68.txt",
+          "type": "text"
+        }
+      ],
+      "source": "https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=schinese",
+      "links": [
+        {
+          "platform": "Steam 公告原文",
+          "url": "https://store.steampowered.com/news/app/4855890/view/430820323235991210?l=schinese",
+          "date": "2026-12-30",
+          "status": "已发布"
+        }
+      ],
+      "detailNote": "按 Steam 当前公开版本归档；日期采用北京时间。上方内容要点为归档摘要。"
     },
     {
       "id": "steam-430820323235990402",
