@@ -1,0 +1,39 @@
+Vor dem Launch: 2000 Etappen, legendäre Schutzgeister und mehr Komfort
+发布日期：2026-11-30 12:00（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412002724873042?l=german
+
+[b]So wichtig, dass ich es dreimal sage: Der Demo-Fortschritt wird nicht in die Vollversion übernommen! Der Demo-Fortschritt wird nicht in die Vollversion übernommen! Der Demo-Fortschritt wird nicht in die Vollversion übernommen![/b]
+
+Hallo zusammen, hier ist Juanmao.
+
+Die Vollversion erscheint am 3. Dezember! Noch 3 Tage! Mit der Vollversion öffnet der Steam-Community-Markt~ Wenn ihr Gedanken zum Markt habt, schreibt sie gern in die Kommentare.
+
+Vor dem Launch fasse ich alles einmal zusammen: was ihr in der Demo nicht spielen könnt, plus die kleinen Komfort-Änderungen, an denen ich die letzten Wochen gefeilt habe.
+
+[h2][color=yellow]Von der Demo zur Vollversion[/color][/h2]
+
+Bei Etappe 800 in Epoche 4 war Schluss - [color=lightgreen]Insgesamt 10 Epochen und 2000 Etappen[/color]
+Besiegt ihr den Boss am Epochenwall, öffnet sich der Schwer-Grad dieser Epoche; gewinnt ihr dann den Albtraum-Abschnitt der Epochenprüfung, öffnet sich der Albtraum-Grad.
+[img]{STEAM_CLAN_IMAGE}/46216320/e08521cc83f5a69870afcaa5bc5e6ec9f8a59c37.png[/img]
+
+Es gab nur epische Schutzgeister - [color=lightgreen]Legendäre Schutzgeister gibt es erst in der Vollversion, und sie lassen sich erwecken[/color]
+[img]{STEAM_CLAN_IMAGE}/46216320/70ee9a98ca833a9061d1a8b6c156cde0632495f6.png[/img]
+
+Das Tutorial war nur eine Aufgabenliste und ein paar Infokarten - [color=lightgreen]Jede neue Funktion bekommt beim Freischalten eine eigene Lektion[/color]
+[img]{STEAM_CLAN_IMAGE}/46216320/68b26c2e582614e149d15474a6b9bf95555162b8.png[/img]
+
+„Leeren“ und „Auto-Aufstellung“ griffen sofort beim Antippen - [color=lightgreen]Vor „Leeren“, „Auto-Aufstellung“, „Alles ablegen“ und dem Ausgeben seltener Ressourcen wird erst nachgefragt[/color]
+Im Bestätigungsfenster steht, wer ausgewechselt wird, wie sich die Kampfkraft ändert und was ihr wofür ausgebt.
+[img]{STEAM_CLAN_IMAGE}/46216320/44203a4ee6cff11ca784e2cb3b92339816a9c70a.png[/img]
+
+Aufwerten und Forschung einplanen ging nur Klick für Klick - [color=lightgreen]Festungsgebäude, Forschungspfade und Meisterschaft der Signaturfähigkeit lassen sich durch Gedrückthalten am Stück aufwerten, und die Akademie hat jetzt „Alle einreihen“[/color]
+
+Wer eine Seite verließ und zurückkam, landete immer auf der Standardseite - [color=lightgreen]Innerhalb einer Spielsitzung bleiben Tab, Filter und Scrollposition, wie sie waren[/color]
+Auch wenn ihr aus dem Feldzug zurückgeht, bleibt ihr in der Zone, die ihr gerade angeschaut habt.
+
+Das Spiel hat noch einige Schwachstellen, das weiß ich selbst. Wenn sich beim Spielen etwas komisch anfühlt oder ihr etwas nicht versteht, meckert ruhig in den Kommentaren und tretet mir in den Hintern. Ich lese alles.
+[color=lightblue]Kommt auch gern auf unseren [url=https://discord.gg/uEwdWz2h62]Discord[/url].[/color]
+
+Wenn euch das Spiel gefällt, setzt es doch bitte auch auf eure Wunschliste. Danke euch allen – für ein Spiel ist das wirklich wichtig.
+
+[url=https://store.steampowered.com/app/5257220/]Kostenlose Demo spielen[/url] | [url=https://store.steampowered.com/app/4855890/]Vollversion auf die Wunschliste setzen[/url]

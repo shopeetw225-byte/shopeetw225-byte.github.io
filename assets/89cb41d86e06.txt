@@ -1,0 +1,39 @@
+Pre-launch roundup: 2,000 stages, Legendary Guardians, and smoother play
+发布日期：2026-11-30 12:00（北京时间）
+原文：https://store.steampowered.com/news/app/4855890/view/704412002724873042?l=english
+
+[b]Important enough to say three times: Demo progress will NOT carry over to the full game! Demo progress will NOT carry over to the full game! Demo progress will NOT carry over to the full game![/b]
+
+Hi everyone, Juanmao here.
+
+The full game launches on December 3! Just 3 days to go! The Steam Community Market will open with the full game~ If you have any thoughts about the Market, feel free to leave them in the comments.
+
+One last roundup before launch: what the Demo doesn't have, plus all the small quality-of-life fixes I've been polishing these past few weeks.
+
+[h2][color=yellow]From Demo to full game[/color][/h2]
+
+The Demo stopped at stage 800, in Epoch 4 - [color=lightgreen]10 Epochs and 2,000 stages in total[/color]
+Beat an Epoch's wall boss to open its Hard tier, then beat the Nightmare section of the Epoch Trial to open its Nightmare tier.
+[img]{STEAM_CLAN_IMAGE}/46216320/c2bc757151a8c7346d34280d3f60b195ebd9b1d4.png[/img]
+
+Only Epic Guardian Spirits to raise - [color=lightgreen]Legendary Guardian Spirits are full game only, and they can be Awakened[/color]
+[img]{STEAM_CLAN_IMAGE}/46216320/66c67474d4558e45e893361864a6b7812e445a0e.png[/img]
+
+The tutorial was just a quest list and a few tip cards - [color=lightgreen]Each new feature gets its own short lesson when it unlocks[/color]
+[img]{STEAM_CLAN_IMAGE}/46216320/f5cc0b12f111145686eeff306ae9474642ebe591.png[/img]
+
+Clear and Auto Formation took effect the moment you tapped them - [color=lightgreen]Clear, Auto Formation, Unequip All and spending rare resources now all ask first[/color]
+The confirm window shows who gets swapped out, how your Power changes, and what you spend and get.
+[img]{STEAM_CLAN_IMAGE}/46216320/34d8c4304f8faf1ac286f014e5bae890ac8c080e.png[/img]
+
+Upgrades and research had to be clicked one at a time - [color=lightgreen]Fortress buildings, Research Tracks and Signature ability Mastery can all be held to level up, and the Academy gets “Queue All”[/color]
+
+Leave a page and come back, and it reset to the default view - [color=lightgreen]Within the same session, tabs, filters and scroll position stay right where you left them[/color]
+Coming back from the Campaign also keeps you on the zone you were looking at.
+
+There's still plenty in the game that isn't good enough yet, and I know it. If anything feels awkward or confusing while you play, go ahead and roast me in the comments and keep me on my toes. I read them all.
+[color=lightblue]You're also welcome to join us on [url=https://discord.gg/uEwdWz2h62]Discord[/url].[/color]
+
+If you think it's not bad, I'd really appreciate it if you added the game to your wishlist. Thank you all. It genuinely matters for a game.
+
+[url=https://store.steampowered.com/app/5257220/]Play the free Demo[/url] | [url=https://store.steampowered.com/app/4855890/]Wishlist the full game[/url]
